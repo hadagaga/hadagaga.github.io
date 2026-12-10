@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="550" viewBox="0 0 1000 550" role="img" aria-label="任务归属不等于消息时序">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#52667B"/></marker><marker id="tealArrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#147F78"/></marker></defs>
+<rect x="0" y="0" width="1000" height="550" rx="0" fill="#F8FAFC" stroke="none" stroke-width="1.5"/>
+<rect x="28" y="25" width="8" height="52" rx="3" fill="#147F78" stroke="none" stroke-width="1.5"/>
+<text x="50" y="49" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="600" fill="#172B42" text-anchor="start">任务归属不等于消息时序</text>
+<text x="50" y="78" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#52667B" text-anchor="start">从理想语义树到真实交错轨迹</text>
+<text x="950" y="48" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="#52667B" text-anchor="end">机制示意</text>
+<line x1="48" y1="96" x2="952" y2="96" stroke="#DCE5ED" stroke-width="1" stroke-linecap="round"/>
+<rect x="50" y="113" width="900" height="192" rx="9" fill="#FFFFFF" stroke="#DCE5ED" stroke-width="1.5"/>
+<text x="70" y="148" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" fill="#172B42" text-anchor="start">理想：任务可以按阶段递归划分</text>
+<rect x="408" y="153" width="184" height="38" rx="9" fill="#EFF3F6" stroke="#8292A3" stroke-width="1.5"/>
+<text x="500.0" y="178.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#8292A3" text-anchor="middle">主任务</text>
+<path d="M500 191V204H175V216" fill="none" stroke="#52667B" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="103" y="217" width="144" height="40" rx="9" fill="#EAF2FA" stroke="#356FA5" stroke-width="1.5"/>
+<text x="175.0" y="243.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#356FA5" text-anchor="middle">阶段 A</text>
+<path d="M175 257V265H140V271" fill="none" stroke="#52667B" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="110" y="272" width="60" height="25" rx="9" fill="#EAF2FA" stroke="#356FA5" stroke-width="1.5"/>
+<text x="140.0" y="290.5" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#356FA5" text-anchor="middle">A.1</text>
+<path d="M175 257V265H215V271" fill="none" stroke="#52667B" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="185" y="272" width="60" height="25" rx="9" fill="#EAF2FA" stroke="#356FA5" stroke-width="1.5"/>
+<text x="215.0" y="290.5" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#356FA5" text-anchor="middle">A.2</text>
+<path d="M500 191V204H475V216" fill="none" stroke="#52667B" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="403" y="217" width="144" height="40" rx="9" fill="#E6F4F1" stroke="#147F78" stroke-width="1.5"/>
+<text x="475.0" y="243.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#147F78" text-anchor="middle">阶段 B</text>
+<path d="M475 257V265H440V271" fill="none" stroke="#52667B" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="410" y="272" width="60" height="25" rx="9" fill="#E6F4F1" stroke="#147F78" stroke-width="1.5"/>
+<text x="440.0" y="290.5" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#147F78" text-anchor="middle">B.1</text>
+<path d="M475 257V265H515V271" fill="none" stroke="#52667B" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="485" y="272" width="60" height="25" rx="9" fill="#E6F4F1" stroke="#147F78" stroke-width="1.5"/>
+<text x="515.0" y="290.5" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#147F78" text-anchor="middle">B.2</text>
+<path d="M500 191V204H775V216" fill="none" stroke="#52667B" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="703" y="217" width="144" height="40" rx="9" fill="#F0EDF8" stroke="#7963A6" stroke-width="1.5"/>
+<text x="775.0" y="243.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#7963A6" text-anchor="middle">阶段 C</text>
+<path d="M775 257V265H740V271" fill="none" stroke="#52667B" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="710" y="272" width="60" height="25" rx="9" fill="#F0EDF8" stroke="#7963A6" stroke-width="1.5"/>
+<text x="740.0" y="290.5" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#7963A6" text-anchor="middle">C.1</text>
+<path d="M775 257V265H815V271" fill="none" stroke="#52667B" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="785" y="272" width="60" height="25" rx="9" fill="#F0EDF8" stroke="#7963A6" stroke-width="1.5"/>
+<text x="815.0" y="290.5" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#7963A6" text-anchor="middle">C.2</text>
+<rect x="50" y="322" width="900" height="176" rx="9" fill="#FFFFFF" stroke="#DCE5ED" stroke-width="1.5"/>
+<text x="70" y="357" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" fill="#172B42" text-anchor="start">现实：异步任务交错，信息可能跨阶段复用</text>
+<text x="72" y="389" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#172B42" text-anchor="start">A</text>
+<line x1="105" y1="382" x2="922" y2="382" stroke="#DCE5ED" stroke-width="1" stroke-linecap="round"/>
+<text x="72" y="429" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#172B42" text-anchor="start">B</text>
+<line x1="105" y1="422" x2="922" y2="422" stroke="#DCE5ED" stroke-width="1" stroke-linecap="round"/>
+<text x="72" y="469" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#172B42" text-anchor="start">C</text>
+<line x1="105" y1="462" x2="922" y2="462" stroke="#DCE5ED" stroke-width="1" stroke-linecap="round"/>
+<rect x="110" y="368" width="120" height="28" rx="9" fill="#EAF2FA" stroke="#356FA5" stroke-width="1.5"/>
+<text x="170.0" y="388.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#356FA5" text-anchor="middle">发布 A</text>
+<rect x="253" y="408" width="140" height="28" rx="9" fill="#E6F4F1" stroke="#147F78" stroke-width="1.5"/>
+<text x="323.0" y="428.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#147F78" text-anchor="middle">执行 B</text>
+<rect x="410" y="368" width="150" height="28" rx="9" fill="#EAF2FA" stroke="#356FA5" stroke-width="1.5"/>
+<text x="485.0" y="388.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#356FA5" text-anchor="middle">处理 A</text>
+<rect x="585" y="408" width="155" height="28" rx="9" fill="#E6F4F1" stroke="#147F78" stroke-width="1.5"/>
+<text x="662.5" y="428.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#147F78" text-anchor="middle">恢复 B</text>
+<rect x="775" y="448" width="145" height="28" rx="9" fill="#F0EDF8" stroke="#7963A6" stroke-width="1.5"/>
+<text x="847.5" y="468.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#7963A6" text-anchor="middle">执行 C</text>
+<circle cx="540" cy="402" r="5" fill="#B56B28"/>
+<path d="M540 407V462H772" fill="none" stroke="#B56B28" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 5" marker-end="url(#arrow)"/>
+<text x="551" y="452" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="#B56B28" text-anchor="start">信息 X</text>
+<line x1="48" y1="505" x2="952" y2="505" stroke="#DCE5ED" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="532" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="#52667B" text-anchor="start">任务 A 产生的信息可能在 C 中才发挥作用；不要以任务归属替代真实时间顺序。</text>
+</svg>

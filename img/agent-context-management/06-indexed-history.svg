@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="530" viewBox="0 0 1000 530" role="img" aria-label="从递归合并到确定性索引">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#52667B"/></marker><marker id="tealArrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#147F78"/></marker></defs>
+<rect x="0" y="0" width="1000" height="530" rx="0" fill="#F8FAFC" stroke="none" stroke-width="1.5"/>
+<rect x="28" y="25" width="8" height="52" rx="3" fill="#147F78" stroke="none" stroke-width="1.5"/>
+<text x="50" y="49" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="600" fill="#172B42" text-anchor="start">从递归合并到确定性索引</text>
+<text x="50" y="78" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#52667B" text-anchor="start">索引的生成是数据转换，索引的合并是增量追加</text>
+<text x="950" y="48" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="#52667B" text-anchor="end">机制示意</text>
+<line x1="48" y1="96" x2="952" y2="96" stroke="#DCE5ED" stroke-width="1" stroke-linecap="round"/>
+<rect x="50" y="115" width="900" height="102" rx="9" fill="#FFFFFF" stroke="#DCE5ED" stroke-width="1.5"/>
+<text x="70" y="150" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" fill="#172B42" text-anchor="start">最初设想：拆分 → 单元索引化 → 逐层合并</text>
+<rect x="75" y="161" width="190" height="42" rx="9" fill="#EAF2FA" stroke="#356FA5" stroke-width="1.5"/>
+<text x="170.0" y="188.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#356FA5" text-anchor="middle">AT 单元</text>
+<rect x="295" y="161" width="190" height="42" rx="9" fill="#EAF2FA" stroke="#356FA5" stroke-width="1.5"/>
+<text x="390.0" y="188.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#356FA5" text-anchor="middle">局部索引</text>
+<rect x="515" y="161" width="190" height="42" rx="9" fill="#F0EDF8" stroke="#7963A6" stroke-width="1.5"/>
+<text x="610.0" y="188.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#7963A6" text-anchor="middle">递归合并</text>
+<rect x="735" y="161" width="190" height="42" rx="9" fill="#E6F4F1" stroke="#147F78" stroke-width="1.5"/>
+<text x="830.0" y="188.0" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#147F78" text-anchor="middle">历史索引</text>
+<line x1="265" y1="182" x2="293" y2="182" stroke="#8292A3" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="485" y1="182" x2="513" y2="182" stroke="#8292A3" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="705" y1="182" x2="733" y2="182" stroke="#8292A3" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="50" y="232" width="900" height="244" rx="9" fill="#FFFFFF" stroke="#DCE5ED" stroke-width="1.5"/>
+<text x="70" y="267" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" fill="#172B42" text-anchor="start">简化：直接遍历历史消息，生成稳定引用</text>
+<rect x="78" y="290" width="48" height="45" rx="6" fill="#EFF3F6" stroke="#8292A3" stroke-width="1.5"/>
+<text x="102.0" y="319.5" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#8292A3" text-anchor="middle">U</text>
+<rect x="136" y="290" width="48" height="45" rx="6" fill="#EAF2FA" stroke="#356FA5" stroke-width="1.5"/>
+<text x="160.0" y="319.5" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#356FA5" text-anchor="middle">A</text>
+<rect x="194" y="290" width="48" height="45" rx="6" fill="#E6F4F1" stroke="#147F78" stroke-width="1.5"/>
+<text x="218.0" y="319.5" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#147F78" text-anchor="middle">T</text>
+<rect x="252" y="290" width="48" height="45" rx="6" fill="#EAF2FA" stroke="#356FA5" stroke-width="1.5"/>
+<text x="276.0" y="319.5" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#356FA5" text-anchor="middle">A</text>
+<rect x="310" y="290" width="48" height="45" rx="6" fill="#E6F4F1" stroke="#147F78" stroke-width="1.5"/>
+<text x="334.0" y="319.5" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#147F78" text-anchor="middle">T</text>
+<text x="78" y="360" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#52667B" text-anchor="start">持久化消息（稳定 seq）</text>
+<line x1="369" y1="313" x2="424" y2="313" stroke="#52667B" stroke-width="2" stroke-linecap="round" marker-end="url(#arrow)"/>
+<rect x="430" y="277" width="490" height="132" rx="9" fill="#E6F4F1" stroke="#147F78" stroke-width="1.5"/>
+<text x="450" y="302" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="600" fill="#147F78" text-anchor="start">history/index.jsonl</text>
+<text x="450" y="331" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#172B42" text-anchor="start">001  USER    → messages/000001.txt</text>
+<text x="450" y="355" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#172B42" text-anchor="start">002  CALL    → messages/000002.txt</text>
+<text x="450" y="379" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#172B42" text-anchor="start">003  RESULT  → messages/000003.txt</text>
+<path d="M675 409V421H500V430" fill="none" stroke="#147F78" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#tealArrow)"/>
+<rect x="310" y="431" width="380" height="35" rx="9" fill="#E6F4F1" stroke="#147F78" stroke-width="1.5"/>
+<text x="500.0" y="454.5" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="20" font-weight="600" fill="#147F78" text-anchor="middle">工作视图：历史入口 + Recent Tail</text>
+<line x1="48" y1="485" x2="952" y2="485" stroke="#DCE5ED" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="512" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="#52667B" text-anchor="start">示意格式并非真实 JSONL schema；原始消息仍由稳定引用定位，索引可增量补齐。</text>
+</svg>

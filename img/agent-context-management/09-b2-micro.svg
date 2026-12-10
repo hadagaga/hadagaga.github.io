@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="475" viewBox="0 0 1000 475" role="img" aria-label="B2：更多检索能力并不必然更高效">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#52667B"/></marker><marker id="tealArrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#147F78"/></marker></defs>
+<rect x="0" y="0" width="1000" height="475" rx="0" fill="#F8FAFC" stroke="none" stroke-width="1.5"/>
+<rect x="28" y="25" width="8" height="52" rx="3" fill="#147F78" stroke="none" stroke-width="1.5"/>
+<text x="50" y="49" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="600" fill="#172B42" text-anchor="start">B2：更多检索能力并不必然更高效</text>
+<text x="50" y="78" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#52667B" text-anchor="start">保留直接引用，避免不必要的固定检索流程</text>
+<text x="950" y="48" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="#52667B" text-anchor="end">在线行为</text>
+<line x1="48" y1="96" x2="952" y2="96" stroke="#DCE5ED" stroke-width="1" stroke-linecap="round"/>
+<rect x="50" y="115" width="445" height="305" rx="9" fill="#FFFFFF" stroke="#DCE5ED" stroke-width="1.5"/>
+<text x="70" y="150" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" fill="#172B42" text-anchor="start">M0 / M1 / M2（n=6/组）</text>
+<rect x="510" y="115" width="440" height="305" rx="9" fill="#FFFFFF" stroke="#DCE5ED" stroke-width="1.5"/>
+<text x="530" y="150" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" fill="#172B42" text-anchor="start">UUID 提示对照（n=3/组）</text>
+<text x="70" y="165" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600" fill="#172B42" text-anchor="start">M0</text>
+<rect x="70" y="171" width="310" height="25" rx="4" fill="#E9EFF4" stroke="none" stroke-width="1.5"/>
+<rect x="70" y="171" width="221.36201" height="25" rx="4" fill="#8292A3" stroke="none" stroke-width="1.5"/>
+<text x="390" y="191" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600" fill="#172B42" text-anchor="start">1.43M</text>
+<text x="70" y="216" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="#52667B" text-anchor="start">完成 5/6</text>
+<text x="70" y="247" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600" fill="#172B42" text-anchor="start">M1</text>
+<rect x="70" y="253" width="310" height="25" rx="4" fill="#E9EFF4" stroke="none" stroke-width="1.5"/>
+<rect x="70" y="253" width="166.42629" height="25" rx="4" fill="#147F78" stroke="none" stroke-width="1.5"/>
+<text x="390" y="273" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600" fill="#172B42" text-anchor="start">1.07M</text>
+<text x="70" y="298" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="#52667B" text-anchor="start">完成 6/6</text>
+<text x="70" y="329" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600" fill="#172B42" text-anchor="start">M2</text>
+<rect x="70" y="335" width="310" height="25" rx="4" fill="#E9EFF4" stroke="none" stroke-width="1.5"/>
+<rect x="70" y="335" width="304.061485" height="25" rx="4" fill="#B56B28" stroke="none" stroke-width="1.5"/>
+<text x="390" y="355" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600" fill="#172B42" text-anchor="start">1.96M</text>
+<text x="70" y="380" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="#52667B" text-anchor="start">完成 6/6</text>
+<text x="530" y="175" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600" fill="#172B42" text-anchor="start">M2 最小入口</text>
+<rect x="530" y="183" width="305" height="25" rx="4" fill="#E9EFF4" stroke="none" stroke-width="1.5"/>
+<rect x="530" y="183" width="74.62333333333332" height="25" rx="4" fill="#147F78" stroke="none" stroke-width="1.5"/>
+<text x="845" y="203" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600" fill="#172B42" text-anchor="start">3.67</text>
+<text x="530" y="228" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="#52667B" text-anchor="start">完成 3/3</text>
+<text x="530" y="280" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600" fill="#172B42" text-anchor="start">M3 流程引导</text>
+<rect x="530" y="288" width="305" height="25" rx="4" fill="#E9EFF4" stroke="none" stroke-width="1.5"/>
+<rect x="530" y="288" width="257.62333333333333" height="25" rx="4" fill="#B56B28" stroke="none" stroke-width="1.5"/>
+<text x="845" y="308" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600" fill="#172B42" text-anchor="start">12.67</text>
+<text x="530" y="333" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="#52667B" text-anchor="start">完成 3/3</text>
+<text x="530" y="396" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="#52667B" text-anchor="start">平均工具调用次数增加至 3.45 倍</text>
+<line x1="48" y1="430" x2="952" y2="430" stroke="#DCE5ED" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="457" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="#52667B" text-anchor="start">左：累计输入 Token（M = 百万）；右：平均工具调用。M3 未参与其余三类场景。</text>
+</svg>

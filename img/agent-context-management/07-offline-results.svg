@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="495" viewBox="0 0 1000 495" role="img" aria-label="离线实验：减容与可恢复性">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#52667B"/></marker><marker id="tealArrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#147F78"/></marker></defs>
+<rect x="0" y="0" width="1000" height="495" rx="0" fill="#F8FAFC" stroke="none" stroke-width="1.5"/>
+<rect x="28" y="25" width="8" height="52" rx="3" fill="#147F78" stroke="none" stroke-width="1.5"/>
+<text x="50" y="49" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="600" fill="#172B42" text-anchor="start">离线实验：减容与可恢复性</text>
+<text x="50" y="78" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#52667B" text-anchor="start">9 个固定切点 × 4 组；新增模型请求 0 次</text>
+<text x="950" y="48" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="#52667B" text-anchor="end">X0–X4</text>
+<line x1="48" y1="96" x2="952" y2="96" stroke="#DCE5ED" stroke-width="1" stroke-linecap="round"/>
+<rect x="50" y="115" width="445" height="325" rx="9" fill="#FFFFFF" stroke="#DCE5ED" stroke-width="1.5"/>
+<text x="70" y="150" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" fill="#172B42" text-anchor="start">平均压缩后估算 Token</text>
+<rect x="510" y="115" width="440" height="325" rx="9" fill="#FFFFFF" stroke="#DCE5ED" stroke-width="1.5"/>
+<text x="530" y="150" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="21" font-weight="600" fill="#172B42" text-anchor="start">固定检索命中（14 条证据）</text>
+<text x="70" y="195" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#172B42" text-anchor="start">E0</text>
+<rect x="120" y="175" width="282" height="25" rx="4" fill="#E9EFF4" stroke="none" stroke-width="1.5"/>
+<rect x="120" y="175" width="238.008" height="25" rx="4" fill="#8292A3" stroke="none" stroke-width="1.5"/>
+<text x="412" y="195" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600" fill="#172B42" text-anchor="start">4,220</text>
+<text x="70" y="256" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#172B42" text-anchor="start">E1</text>
+<rect x="120" y="236" width="282" height="25" rx="4" fill="#E9EFF4" stroke="none" stroke-width="1.5"/>
+<rect x="120" y="236" width="238.1772" height="25" rx="4" fill="#8292A3" stroke="none" stroke-width="1.5"/>
+<text x="412" y="256" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600" fill="#172B42" text-anchor="start">4,223</text>
+<text x="70" y="317" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#172B42" text-anchor="start">E2</text>
+<rect x="120" y="297" width="282" height="25" rx="4" fill="#E9EFF4" stroke="none" stroke-width="1.5"/>
+<rect x="120" y="297" width="245.904" height="25" rx="4" fill="#147F78" stroke="none" stroke-width="1.5"/>
+<text x="412" y="317" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600" fill="#172B42" text-anchor="start">4,360</text>
+<text x="70" y="378" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#172B42" text-anchor="start">E3</text>
+<rect x="120" y="358" width="282" height="25" rx="4" fill="#E9EFF4" stroke="none" stroke-width="1.5"/>
+<rect x="120" y="358" width="261.6396" height="25" rx="4" fill="#356FA5" stroke="none" stroke-width="1.5"/>
+<text x="412" y="378" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600" fill="#172B42" text-anchor="start">4,639</text>
+<text x="530" y="195" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#172B42" text-anchor="start">E0</text>
+<rect x="580" y="175" width="285" height="25" rx="4" fill="#E9EFF4" stroke="none" stroke-width="1.5"/>
+<rect x="580" y="175" width="0.1" height="25" rx="4" fill="#8292A3" stroke="none" stroke-width="1.5"/>
+<text x="875" y="195" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600" fill="#172B42" text-anchor="start">0/14</text>
+<text x="530" y="256" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#172B42" text-anchor="start">E1</text>
+<rect x="580" y="236" width="285" height="25" rx="4" fill="#E9EFF4" stroke="none" stroke-width="1.5"/>
+<rect x="580" y="236" width="101.78571428571429" height="25" rx="4" fill="#8292A3" stroke="none" stroke-width="1.5"/>
+<text x="875" y="256" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600" fill="#172B42" text-anchor="start">5/14</text>
+<text x="530" y="317" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#172B42" text-anchor="start">E2</text>
+<rect x="580" y="297" width="285" height="25" rx="4" fill="#E9EFF4" stroke="none" stroke-width="1.5"/>
+<rect x="580" y="297" width="285.0" height="25" rx="4" fill="#147F78" stroke="none" stroke-width="1.5"/>
+<text x="875" y="317" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600" fill="#172B42" text-anchor="start">14/14</text>
+<text x="530" y="378" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="600" fill="#172B42" text-anchor="start">E3</text>
+<rect x="580" y="358" width="285" height="25" rx="4" fill="#E9EFF4" stroke="none" stroke-width="1.5"/>
+<rect x="580" y="358" width="285.0" height="25" rx="4" fill="#356FA5" stroke="none" stroke-width="1.5"/>
+<text x="875" y="378" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="600" fill="#172B42" text-anchor="start">14/14</text>
+<text x="70" y="421" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="#52667B" text-anchor="start">压缩前平均：140,418 est. Tokens</text>
+<text x="530" y="421" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="#52667B" text-anchor="start">语义改写探针：E2/E3 均未命中</text>
+<line x1="48" y1="450" x2="952" y2="450" stroke="#DCE5ED" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="477" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="#52667B" text-anchor="start">E0/E1 为固定摘要替身；检索由固定程序完成，不代表 LLM 自主行为。</text>
+</svg>

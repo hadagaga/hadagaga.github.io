@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">从信息压缩到可见性管理</title>
+  <desc id="desc">两层等距视图，以折叠的消息、历史归档与原文引用呈现上下文可见性管理。</desc>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="76%">
+      <stop offset="0" stop-color="#101c30"/>
+      <stop offset="1" stop-color="#080f20"/>
+    </radialGradient>
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="6" markerHeight="6" refX="8" refY="5" orient="auto-start-reverse"><path d="M2 1L8 5 2 9" fill="none" stroke="#50d8ce" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <g id="archive-page" stroke-linejoin="round">
+      <path d="M0 0H106L126 20V79H0Z" fill="#242b49" stroke="#8b7ac9" stroke-width="2.5"/>
+      <path d="M106 0V20H126" fill="none" stroke="#8b7ac9" stroke-width="2"/>
+      <path d="M15 26H86M15 40H108M15 54H76" stroke="#a99ce6" stroke-width="2.5" opacity=".58" stroke-linecap="round"/>
+    </g>
+    <g id="message-card" stroke-linejoin="round">
+      <rect width="146" height="96" rx="8" fill="#142c3b" stroke="#50d8ce" stroke-width="2.8"/>
+      <circle cx="21" cy="22" r="5" fill="#50d8ce"/>
+      <path d="M36 22H113M18 43H127M18 59H107M18 75H85" stroke="#50d8ce" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+    </g>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <g transform="translate(800 450) scale(.94) translate(-800 -450)">
+  <!-- Persistent history: a quiet, lower plane. -->
+  <g id="history-plane" transform="matrix(1 .48 -1 .48 740 321)" stroke-linejoin="round">
+    <path d="M0 0H560V390H0Z" fill="#191d38" stroke="#8272b9" stroke-width="2.5"/>
+    <path d="M0 130H560M0 260H560M140 0V390M280 0V390M420 0V390" fill="none" stroke="#8272b9" stroke-width="1.1" opacity=".19"/>
+    <g id="archived-messages" opacity=".95">
+      <use xlink:href="#archive-page" x="48" y="276"/>
+      <use xlink:href="#archive-page" x="213" y="276"/>
+      <use xlink:href="#archive-page" x="378" y="276"/>
+    </g>
+    <path d="M174 315H213M339 315H378" fill="none" stroke="#a99ce6" stroke-width="2.5" stroke-linecap="round" opacity=".7"/>
+  </g>
+  <!-- Fine vertical guides between the two views. -->
+  <g id="plane-guides" stroke="#7284a8" stroke-width="1.6" stroke-dasharray="5 9" opacity=".33">
+    <path d="M350 333V508M1300 415V590M910 602V777"/>
+  </g>
+  <!-- Working context: one upper plane. -->
+  <g id="working-plane" transform="matrix(1 .48 -1 .48 740 146)" stroke-linejoin="round">
+    <path d="M0 0H560V390H0Z" fill="#112439" fill-opacity=".94" stroke="#638cae" stroke-width="2.6"/>
+    <path d="M0 130H560M0 260H560M140 0V390M280 0V390M420 0V390" fill="none" stroke="#638cae" stroke-width="1.1" opacity=".22"/>
+    <path d="M89 197H477" fill="none" stroke="#6d9fb5" stroke-width="2.6" opacity=".65"/>
+    <!-- First result, expanded. -->
+    <use xlink:href="#message-card" x="37" y="149"/>
+    <!-- Second result, folded to a small immutable reference. -->
+    <g id="folded-reference" transform="translate(222 173)">
+      <rect width="104" height="48" rx="7" fill="#20344e" stroke="#75a8db" stroke-width="2.8"/>
+      <path d="M15 18L23 24 15 30M35 24H87" fill="none" stroke="#a0bce5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <use xlink:href="#message-card" x="365" y="149"/>
+    <g fill="#50d8ce"><circle cx="202" cy="197" r="4"/><circle cx="345" cy="197" r="4"/></g>
+  </g>
+  <!-- A single reference from archive to the folded result, with a return path. -->
+  <g id="reference-link" fill="none" stroke="#50d8ce" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M699 615L658 595V480L804 410" stroke-dasharray="5 8" opacity=".72" marker-end="url(#arrow)"/>
+    <circle cx="699" cy="615" r="5" fill="#50d8ce" stroke="#191d38" stroke-width="2"/>
+  </g>
+  <!-- Sparse peripheral accents echo the reference cover's negative space. -->
+  <g fill="#75a8db" opacity=".43">
+    <circle cx="360" cy="235" r="3"/><circle cx="1124" cy="155" r="4"/><circle cx="1287" cy="694" r="3"/><circle cx="305" cy="626" r="3"/>
+  </g>
+  </g>
+</svg>

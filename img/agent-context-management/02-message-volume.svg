@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="455" viewBox="0 0 1000 455" role="img" aria-label="少量长工具结果占据大量历史空间">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#52667B"/></marker><marker id="tealArrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4L0 8Z" fill="#147F78"/></marker></defs>
+<rect x="0" y="0" width="1000" height="455" rx="0" fill="#F8FAFC" stroke="none" stroke-width="1.5"/>
+<rect x="28" y="25" width="8" height="52" rx="3" fill="#147F78" stroke="none" stroke-width="1.5"/>
+<text x="50" y="49" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="600" fill="#172B42" text-anchor="start">少量长工具结果占据大量历史空间</text>
+<text x="50" y="78" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="17" font-weight="400" fill="#52667B" text-anchor="start">基线会话 #60–#64 ｜ 2,445 条消息，其中 1,278 条为工具结果</text>
+<text x="950" y="48" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="#52667B" text-anchor="end">基线统计</text>
+<line x1="48" y1="96" x2="952" y2="96" stroke="#DCE5ED" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="132" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600" fill="#172B42" text-anchor="start">历史消息字节量构成</text>
+<rect x="50" y="151" width="632.7" height="42" rx="0" fill="#147F78" stroke="none" stroke-width="1.5"/>
+<rect x="682.7" y="151" width="263.7" height="42" rx="0" fill="#356FA5" stroke="none" stroke-width="1.5"/>
+<rect x="946.4000000000001" y="151" width="3.6" height="42" rx="0" fill="#8292A3" stroke="none" stroke-width="1.5"/>
+<text x="366" y="180" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" fill="#FFFFFF" text-anchor="middle">70.3%</text>
+<text x="814" y="180" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="24" font-weight="600" fill="#FFFFFF" text-anchor="middle">29.3%</text>
+<rect x="50" y="213" width="15" height="15" rx="3" fill="#147F78" stroke="none" stroke-width="1.5"/>
+<text x="73" y="226" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="#52667B" text-anchor="start">工具结果</text>
+<rect x="240" y="213" width="15" height="15" rx="3" fill="#356FA5" stroke="none" stroke-width="1.5"/>
+<text x="263" y="226" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="#52667B" text-anchor="start">Assistant 正文与工具参数</text>
+<rect x="620" y="213" width="15" height="15" rx="3" fill="#8292A3" stroke="none" stroke-width="1.5"/>
+<text x="643" y="226" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="16" font-weight="400" fill="#52667B" text-anchor="start">用户输入 0.4%</text>
+<text x="50" y="278" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="22" font-weight="600" fill="#172B42" text-anchor="start">≥ 2 KiB 的工具结果</text>
+<text x="50" y="327" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#52667B" text-anchor="start">按条数</text>
+<rect x="263" y="303" width="687" height="34" rx="4" fill="#DCE5ED" stroke="none" stroke-width="1.5"/>
+<rect x="263" y="303" width="119.538" height="34" rx="4" fill="#147F78" stroke="none" stroke-width="1.5"/>
+<text x="322.769" y="327" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="600" fill="#FFFFFF" text-anchor="middle">17.4%</text>
+<text x="50" y="379" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="18" font-weight="400" fill="#52667B" text-anchor="start">按工具结果字节量</text>
+<rect x="263" y="355" width="687" height="34" rx="4" fill="#DCE5ED" stroke="none" stroke-width="1.5"/>
+<rect x="263" y="355" width="539.295" height="34" rx="4" fill="#147F78" stroke="none" stroke-width="1.5"/>
+<text x="532.6475" y="379" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="19" font-weight="600" fill="#FFFFFF" text-anchor="middle">78.5%</text>
+<line x1="48" y1="410" x2="952" y2="410" stroke="#DCE5ED" stroke-width="1" stroke-linecap="round"/>
+<text x="50" y="437" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" font-size="15" font-weight="400" fill="#52667B" text-anchor="start">分母分别为历史消息字节量、工具结果条数和工具结果字节量；不是 API Token 占比。</text>
+</svg>

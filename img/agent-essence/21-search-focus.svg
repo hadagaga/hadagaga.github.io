@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="618" viewBox="0 0 720 618" role="img" aria-labelledby="title">
+<title id="title">三个空间中的搜索侧重</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="616" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="22" y="22" width="676" height="180" rx="12" fill="#ffffff" stroke="#dae1e5" stroke-width="1.5" />
+<text x="46" y="80" transform="rotate(0 46 80)" dy=".34em" text-anchor="start" font-size="24" font-weight="650" fill="#233141">Cairn</text>
+<text x="46" y="125" transform="rotate(0 46 125)" dy=".34em" text-anchor="start" font-size="17" font-weight="450" fill="#233141">主要改变对问题的认知，并组织探索路径。</text>
+<text x="476" y="47" transform="rotate(0 476 47)" dy=".34em" text-anchor="start" font-size="16" font-weight="500" fill="#637384">解与知识空间</text>
+<rect x="476" y="61" width="190" height="8" rx="4" fill="#dae1e5" stroke="#dae1e5" stroke-width="1.5" />
+<rect x="476" y="61" width="174.8" height="8" rx="4" fill="#196858" stroke="#faf8f4" stroke-width="1.5" />
+<text x="476" y="99" transform="rotate(0 476 99)" dy=".34em" text-anchor="start" font-size="16" font-weight="500" fill="#637384">策略空间</text>
+<rect x="476" y="113" width="190" height="8" rx="4" fill="#dae1e5" stroke="#dae1e5" stroke-width="1.5" />
+<rect x="476" y="113" width="72.2" height="8" rx="4" fill="#2d4e73" stroke="#faf8f4" stroke-width="1.5" />
+<text x="476" y="151" transform="rotate(0 476 151)" dy=".34em" text-anchor="start" font-size="16" font-weight="500" fill="#637384">表征空间</text>
+<rect x="476" y="165" width="190" height="8" rx="4" fill="#dae1e5" stroke="#dae1e5" stroke-width="1.5" />
+<rect x="476" y="165" width="45.6" height="8" rx="4" fill="#2d4e73" stroke="#faf8f4" stroke-width="1.5" />
+<rect x="22" y="218" width="676" height="180" rx="12" fill="#ffffff" stroke="#dae1e5" stroke-width="1.5" />
+<text x="46" y="276" transform="rotate(0 46 276)" dy=".34em" text-anchor="start" font-size="24" font-weight="650" fill="#233141">sapper-v2</text>
+<text x="46" y="321" transform="rotate(0 46 321)" dy=".34em" text-anchor="start" font-size="17" font-weight="450" fill="#233141">在求解过程中调整组织及积累可复用的经验。</text>
+<text x="476" y="243" transform="rotate(0 476 243)" dy=".34em" text-anchor="start" font-size="16" font-weight="500" fill="#637384">解与知识空间</text>
+<rect x="476" y="257" width="190" height="8" rx="4" fill="#dae1e5" stroke="#dae1e5" stroke-width="1.5" />
+<rect x="476" y="257" width="138.7" height="8" rx="4" fill="#2d4e73" stroke="#faf8f4" stroke-width="1.5" />
+<text x="476" y="295" transform="rotate(0 476 295)" dy=".34em" text-anchor="start" font-size="16" font-weight="500" fill="#637384">策略空间</text>
+<rect x="476" y="309" width="190" height="8" rx="4" fill="#dae1e5" stroke="#dae1e5" stroke-width="1.5" />
+<rect x="476" y="309" width="171.0" height="8" rx="4" fill="#196858" stroke="#faf8f4" stroke-width="1.5" />
+<text x="476" y="347" transform="rotate(0 476 347)" dy=".34em" text-anchor="start" font-size="16" font-weight="500" fill="#637384">表征空间</text>
+<rect x="476" y="361" width="190" height="8" rx="4" fill="#dae1e5" stroke="#dae1e5" stroke-width="1.5" />
+<rect x="476" y="361" width="58.9" height="8" rx="4" fill="#2d4e73" stroke="#faf8f4" stroke-width="1.5" />
+<rect x="22" y="414" width="676" height="180" rx="12" fill="#ffffff" stroke="#dae1e5" stroke-width="1.5" />
+<text x="46" y="472" transform="rotate(0 46 472)" dy=".34em" text-anchor="start" font-size="24" font-weight="650" fill="#233141">联合搜索理论</text>
+<text x="46" y="517" transform="rotate(0 46 517)" dy=".34em" text-anchor="start" font-size="17" font-weight="450" fill="#233141">将解、策略、表征都作为可能的探索对象。</text>
+<text x="476" y="439" transform="rotate(0 476 439)" dy=".34em" text-anchor="start" font-size="16" font-weight="500" fill="#637384">解与知识空间</text>
+<rect x="476" y="453" width="190" height="8" rx="4" fill="#dae1e5" stroke="#dae1e5" stroke-width="1.5" />
+<rect x="476" y="453" width="190" height="8" rx="4" fill="#196858" stroke="#faf8f4" stroke-width="1.5" />
+<text x="476" y="491" transform="rotate(0 476 491)" dy=".34em" text-anchor="start" font-size="16" font-weight="500" fill="#637384">策略空间</text>
+<rect x="476" y="505" width="190" height="8" rx="4" fill="#dae1e5" stroke="#dae1e5" stroke-width="1.5" />
+<rect x="476" y="505" width="190" height="8" rx="4" fill="#196858" stroke="#faf8f4" stroke-width="1.5" />
+<text x="476" y="543" transform="rotate(0 476 543)" dy=".34em" text-anchor="start" font-size="16" font-weight="500" fill="#637384">表征空间</text>
+<rect x="476" y="557" width="190" height="8" rx="4" fill="#dae1e5" stroke="#dae1e5" stroke-width="1.5" />
+<rect x="476" y="557" width="190" height="8" rx="4" fill="#196858" stroke="#faf8f4" stroke-width="1.5" />
+</g>
+</svg>

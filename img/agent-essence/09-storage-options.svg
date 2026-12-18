@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="445" viewBox="0 0 720 445" role="img" aria-labelledby="title">
+<title id="title">从需求到存储方案</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="443" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="210.0" y="28.0" width="300" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="360" y="56.0" transform="rotate(0 360 56.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">S₀：存储方案未确定</text>
+<path d="M360 85L360 143" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<text x="432" y="113" transform="rotate(0 432 113)" dy=".34em" text-anchor="middle" font-size="18" font-weight="500" fill="#233141">获取需求</text>
+<rect x="200.0" y="146.0" width="320" height="80" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="360" y="169.5" transform="rotate(0 360 169.5)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">S₁：已知单机部署</text>
+<text x="360" y="202.5" transform="rotate(0 360 202.5)" dy=".34em" text-anchor="middle" font-size="18" font-weight="450" fill="#233141">且数据量较小</text>
+<path d="M360 226V261M136 261H584" fill="none" stroke="#637384" stroke-width="2"/>
+<path d="M136 261L136 335" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="89.0" y="286.5" width="94" height="31" rx="12" fill="#ffffff" stroke="#dae1e5" stroke-width="1.5" />
+<text x="136" y="302.0" transform="rotate(0 136 302.0)" dy=".34em" text-anchor="middle" font-size="16" font-weight="620" fill="#233141">方案 A</text>
+<rect x="37.0" y="338.0" width="198" height="80" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="136" y="361.5" transform="rotate(0 136 361.5)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">JSON 文件</text>
+<text x="136" y="394.5" transform="rotate(0 136 394.5)" dy=".34em" text-anchor="middle" font-size="18" font-weight="450" fill="#233141">S₂</text>
+<path d="M360 261L360 335" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="313.0" y="286.5" width="94" height="31" rx="12" fill="#ffffff" stroke="#dae1e5" stroke-width="1.5" />
+<text x="360" y="302.0" transform="rotate(0 360 302.0)" dy=".34em" text-anchor="middle" font-size="16" font-weight="620" fill="#233141">方案 B</text>
+<rect x="261.0" y="338.0" width="198" height="80" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="360" y="361.5" transform="rotate(0 360 361.5)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">SQLite</text>
+<text x="360" y="394.5" transform="rotate(0 360 394.5)" dy=".34em" text-anchor="middle" font-size="18" font-weight="450" fill="#233141">S₃</text>
+<path d="M584 261L584 335" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="537.0" y="286.5" width="94" height="31" rx="12" fill="#ffffff" stroke="#dae1e5" stroke-width="1.5" />
+<text x="584" y="302.0" transform="rotate(0 584 302.0)" dy=".34em" text-anchor="middle" font-size="16" font-weight="620" fill="#233141">方案 C</text>
+<rect x="485.0" y="338.0" width="198" height="80" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="584" y="361.5" transform="rotate(0 584 361.5)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">PostgreSQL</text>
+<text x="584" y="394.5" transform="rotate(0 584 394.5)" dy=".34em" text-anchor="middle" font-size="18" font-weight="450" fill="#233141">S₄</text>
+</g>
+</svg>

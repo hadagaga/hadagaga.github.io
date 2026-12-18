@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="553" viewBox="0 0 720 553" role="img" aria-labelledby="title">
+<title id="title">具体状态与抽象状态的映射</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="551" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="360" y="38" transform="rotate(0 360 38)" dy=".34em" text-anchor="middle" font-size="22" font-weight="650" fill="#233141">具体状态空间</text>
+<rect x="195" y="81" width="98" height="204" rx="18" fill="#ecf2fa" stroke="#637384" stroke-width="1.5" stroke-dasharray="6 6"/>
+<rect x="415" y="81" width="98" height="204" rx="18" fill="#ecf2fa" stroke="#637384" stroke-width="1.5" stroke-dasharray="6 6"/>
+<path d="M70 183L244 119H464L650 183L464 247H244L70 183M244 119L464 247" fill="none" stroke="#637384" stroke-width="2"/>
+<path d="M70 450L650 450" fill="none" stroke="#196858" stroke-width="4"/>
+<path d="M70 288L70 417" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)" stroke-dasharray="6 6"/>
+<circle cx="70" cy="450" r="29" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<text x="70" y="450" transform="rotate(0 70 450)" dy=".34em" text-anchor="middle" font-size="21" font-weight="500" fill="#ffffff">A</text>
+<path d="M244 288L244 417" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)" stroke-dasharray="6 6"/>
+<circle cx="244" cy="450" r="29" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<text x="244" y="450" transform="rotate(0 244 450)" dy=".34em" text-anchor="middle" font-size="21" font-weight="500" fill="#ffffff">B</text>
+<path d="M464 288L464 417" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)" stroke-dasharray="6 6"/>
+<circle cx="464" cy="450" r="29" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<text x="464" y="450" transform="rotate(0 464 450)" dy=".34em" text-anchor="middle" font-size="21" font-weight="500" fill="#ffffff">C</text>
+<path d="M650 288L650 417" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)" stroke-dasharray="6 6"/>
+<circle cx="650" cy="450" r="29" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<text x="650" y="450" transform="rotate(0 650 450)" dy=".34em" text-anchor="middle" font-size="21" font-weight="500" fill="#ffffff">G</text>
+<circle cx="70" cy="183" r="25" fill="#ffffff" stroke="#2d4e73" stroke-width="2.5"/>
+<text x="70" y="183" transform="rotate(0 70 183)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">s₀</text>
+<circle cx="244" cy="119" r="25" fill="#ffffff" stroke="#2d4e73" stroke-width="2.5"/>
+<text x="244" y="119" transform="rotate(0 244 119)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">s₁</text>
+<circle cx="244" cy="247" r="25" fill="#ffffff" stroke="#2d4e73" stroke-width="2.5"/>
+<text x="244" y="247" transform="rotate(0 244 247)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">s₂</text>
+<circle cx="464" cy="119" r="25" fill="#ffffff" stroke="#2d4e73" stroke-width="2.5"/>
+<text x="464" y="119" transform="rotate(0 464 119)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">s₃</text>
+<circle cx="464" cy="247" r="25" fill="#ffffff" stroke="#2d4e73" stroke-width="2.5"/>
+<text x="464" y="247" transform="rotate(0 464 247)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">s₄</text>
+<circle cx="650" cy="183" r="25" fill="#ffffff" stroke="#196858" stroke-width="2.5"/>
+<text x="650" y="183" transform="rotate(0 650 183)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">s*</text>
+<text x="355" y="351" transform="rotate(0 355 351)" dy=".34em" text-anchor="middle" font-size="18" font-weight="500" fill="#196858">抽象映射 ϕ</text>
+<text x="360" y="514" transform="rotate(0 360 514)" dy=".34em" text-anchor="middle" font-size="22" font-weight="650" fill="#233141">抽象状态空间</text>
+</g>
+</svg>

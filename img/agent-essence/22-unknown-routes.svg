@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="539" viewBox="0 0 720 539" role="img" aria-labelledby="title">
+<title id="title">未知问题空间中的三条路线</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="537" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="360" y="41" transform="rotate(0 360 41)" dy=".34em" text-anchor="middle" font-size="24" font-weight="650" fill="#233141">未知问题空间</text>
+<path d="M182 101L363 252M363 101L505 326M182 252L363 402" fill="none" stroke="#637384" stroke-width="2"/>
+<path d="M363 252L505 235L586 98M182 402L284 455" fill="none" stroke="#637384" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="586" cy="98" r="13" fill="#faf8f4" stroke="#637384" stroke-width="2.5"/>
+<circle cx="284" cy="455" r="13" fill="#faf8f4" stroke="#637384" stroke-width="2.5"/>
+<path d="M61 252L182 101H363L505 175L652 252" fill="none" stroke="#196858" stroke-width="5"/>
+<path d="M117 503L151 503" fill="none" stroke="#196858" stroke-width="4"/>
+<text x="209" y="503" transform="rotate(0 209 503)" dy=".34em" text-anchor="middle" font-size="17" font-weight="500" fill="#233141">可行路线 A</text>
+<path d="M61 252H363L505 326" fill="none" stroke="#4879c6" stroke-width="5"/>
+<path d="M298 503L332 503" fill="none" stroke="#4879c6" stroke-width="4"/>
+<text x="390" y="503" transform="rotate(0 390 503)" dy=".34em" text-anchor="middle" font-size="17" font-weight="500" fill="#233141">可行路线 B</text>
+<path d="M61 252L182 402H363L505 326L652 252" fill="none" stroke="#984919" stroke-width="5"/>
+<path d="M479 503L513 503" fill="none" stroke="#984919" stroke-width="4"/>
+<text x="571" y="503" transform="rotate(0 571 503)" dy=".34em" text-anchor="middle" font-size="17" font-weight="500" fill="#233141">可行路线 C</text>
+<circle cx="182" cy="101" r="13" fill="#637384" stroke="#637384" stroke-width="2.5"/>
+<circle cx="363" cy="101" r="13" fill="#637384" stroke="#637384" stroke-width="2.5"/>
+<circle cx="505" cy="175" r="13" fill="#637384" stroke="#637384" stroke-width="2.5"/>
+<circle cx="182" cy="252" r="13" fill="#637384" stroke="#637384" stroke-width="2.5"/>
+<circle cx="363" cy="252" r="13" fill="#637384" stroke="#637384" stroke-width="2.5"/>
+<circle cx="505" cy="235" r="13" fill="#637384" stroke="#637384" stroke-width="2.5"/>
+<circle cx="182" cy="402" r="13" fill="#637384" stroke="#637384" stroke-width="2.5"/>
+<circle cx="363" cy="402" r="13" fill="#637384" stroke="#637384" stroke-width="2.5"/>
+<circle cx="505" cy="326" r="13" fill="#637384" stroke="#637384" stroke-width="2.5"/>
+<circle cx="61" cy="252" r="21" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="652" cy="252" r="23" fill="#faf8f4" stroke="#196858" stroke-width="2.5"/>
+<circle cx="652" cy="252" r="11" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<text x="61" y="302" transform="rotate(0 61 302)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">Origin</text>
+<text x="652" y="302" transform="rotate(0 652 302)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">Goal</text>
+</g>
+</svg>

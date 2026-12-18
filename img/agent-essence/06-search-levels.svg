@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="410" viewBox="0 0 720 410" role="img" aria-labelledby="title">
+<title id="title">一阶与二阶搜索的反馈</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="408" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="25" y="24" width="670" height="146" rx="12" fill="#ecf2fa" stroke="#dae1e5" stroke-width="1.5" />
+<text x="50" y="54" transform="rotate(0 50 54)" dy=".34em" text-anchor="start" font-size="17" font-weight="500" fill="#2d4e73">二阶搜索 · Meta-level</text>
+<text x="50" y="95" transform="rotate(0 50 95)" dy=".34em" text-anchor="start" font-size="23" font-weight="650" fill="#233141">搜索更好的求解方法</text>
+<text x="50" y="136" transform="rotate(0 50 136)" dy=".34em" text-anchor="start" font-size="18" font-weight="450" fill="#233141">调整策略、工具、规则及组织结构。</text>
+<circle cx="576.0" cy="58" r="7" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M576.0 58L529.0 98" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="529.0" cy="98" r="7" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<path d="M576.0 58L623.0 98" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="623.0" cy="98" r="7" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M529.0 98L505.5 138" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="505.5" cy="138" r="7" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M529.0 98L552.5 138" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="552.5" cy="138" r="7" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M623.0 98L599.5 138" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="599.5" cy="138" r="7" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M623.0 98L646.5 138" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="646.5" cy="138" r="7" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<rect x="25" y="238" width="670" height="146" rx="12" fill="#e4f3ed" stroke="#dae1e5" stroke-width="1.5" />
+<text x="50" y="268" transform="rotate(0 50 268)" dy=".34em" text-anchor="start" font-size="17" font-weight="500" fill="#196858">一阶搜索 · Object-level</text>
+<text x="50" y="309" transform="rotate(0 50 309)" dy=".34em" text-anchor="start" font-size="23" font-weight="650" fill="#233141">搜索问题的解</text>
+<text x="50" y="350" transform="rotate(0 50 350)" dy=".34em" text-anchor="start" font-size="18" font-weight="450" fill="#233141">收集信息、验证假设及执行操作。</text>
+<circle cx="576.0" cy="272" r="7" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M576.0 272L529.0 312" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="529.0" cy="312" r="7" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M576.0 272L623.0 312" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="623.0" cy="312" r="7" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<path d="M529.0 312L505.5 352" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="505.5" cy="352" r="7" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M529.0 312L552.5 352" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="552.5" cy="352" r="7" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M623.0 312L599.5 352" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="599.5" cy="352" r="7" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M623.0 312L646.5 352" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="646.5" cy="352" r="7" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M228 180L228 229" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M492 229L492 180" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<text x="360" y="204" transform="rotate(0 360 204)" dy=".34em" text-anchor="middle" font-size="18" font-weight="500" fill="#233141">策略改善与经验反馈</text>
+</g>
+</svg>

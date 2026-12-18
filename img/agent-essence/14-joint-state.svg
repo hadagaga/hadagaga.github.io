@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="510" viewBox="0 0 720 510" role="img" aria-labelledby="title">
+<title id="title">问题状态与求解方法的联合空间</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="508" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="187" y="42" transform="rotate(0 187 42)" dy=".34em" text-anchor="middle" font-size="21" font-weight="600" fill="#233141">初始状态</text>
+<path d="M187 112L187 360" fill="none" stroke="#196858" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="398" y="42" transform="rotate(0 398 42)" dy=".34em" text-anchor="middle" font-size="21" font-weight="600" fill="#233141">中间状态</text>
+<path d="M398 112L398 360" fill="none" stroke="#196858" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="609" y="42" transform="rotate(0 609 42)" dy=".34em" text-anchor="middle" font-size="21" font-weight="600" fill="#233141">目标状态</text>
+<path d="M609 112L609 360" fill="none" stroke="#196858" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="55" y="112" transform="rotate(0 55 112)" dy=".34em" text-anchor="middle" font-size="18" font-weight="600" fill="#2d4e73">BFS</text>
+<path d="M257 112L325 112" fill="none" stroke="#196858" stroke-width="4" marker-end="url(#tip)"/>
+<path d="M468 112L536 112" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<text x="55" y="236" transform="rotate(0 55 236)" dy=".34em" text-anchor="middle" font-size="18" font-weight="600" fill="#2d4e73">A*</text>
+<path d="M257 236L325 236" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M468 236L536 236" fill="none" stroke="#196858" stroke-width="4" marker-end="url(#tip)"/>
+<text x="55" y="360" transform="rotate(0 55 360)" dy=".34em" text-anchor="middle" font-size="18" font-weight="600" fill="#2d4e73">MCTS</text>
+<path d="M257 360L325 360" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M468 360L536 360" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M398 112L398 236" fill="none" stroke="#196858" stroke-width="4"/>
+<rect x="117.0" y="79.5" width="140" height="65" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="187" y="112.0" transform="rotate(0 187 112.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">S0, H0</text>
+<rect x="328.0" y="79.5" width="140" height="65" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="398" y="112.0" transform="rotate(0 398 112.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">S1, H0</text>
+<rect x="539.0" y="79.5" width="140" height="65" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="609" y="112.0" transform="rotate(0 609 112.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">S2, H0</text>
+<rect x="117.0" y="203.5" width="140" height="65" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="187" y="236.0" transform="rotate(0 187 236.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">S0, H1</text>
+<rect x="328.0" y="203.5" width="140" height="65" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="398" y="236.0" transform="rotate(0 398 236.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">S1, H1</text>
+<rect x="539.0" y="203.5" width="140" height="65" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="609" y="236.0" transform="rotate(0 609 236.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">S2, H1</text>
+<rect x="117.0" y="327.5" width="140" height="65" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="187" y="360.0" transform="rotate(0 187 360.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">S0, H2</text>
+<rect x="328.0" y="327.5" width="140" height="65" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="398" y="360.0" transform="rotate(0 398 360.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">S1, H2</text>
+<rect x="539.0" y="327.5" width="140" height="65" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="609" y="360.0" transform="rotate(0 609 360.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">S2, H2</text>
+<text x="360" y="433" transform="rotate(0 360 433)" dy=".34em" text-anchor="middle" font-size="22" font-weight="620" fill="#233141">联合状态空间 S × H</text>
+<text x="360" y="476" transform="rotate(0 360 476)" dy=".34em" text-anchor="middle" font-size="18" font-weight="500" fill="#637384">横向：问题状态转换　　纵向：求解方法转换</text>
+</g>
+</svg>

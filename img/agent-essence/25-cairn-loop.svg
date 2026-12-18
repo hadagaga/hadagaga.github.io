@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="552" viewBox="0 0 720 552" role="img" aria-labelledby="title">
+<title id="title">最小模型与 Cairn 的对应关系</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="550" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="184" y="36" transform="rotate(0 184 36)" dy=".34em" text-anchor="middle" font-size="23" font-weight="650" fill="#2d4e73">通用最小模型</text>
+<rect x="31.0" y="78.0" width="306" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="184" y="106.0" transform="rotate(0 184 106.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">问题模型</text>
+<rect x="31.0" y="174.0" width="306" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="184" y="202.0" transform="rotate(0 184 202.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">行动选择</text>
+<path d="M184 134L184 171" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="31.0" y="270.0" width="306" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="184" y="298.0" transform="rotate(0 184 298.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">执行行动</text>
+<path d="M184 230L184 267" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="31.0" y="366.0" width="306" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="184" y="394.0" transform="rotate(0 184 394.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">获得观察</text>
+<path d="M184 326L184 363" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="31.0" y="462.0" width="306" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="184" y="490.0" transform="rotate(0 184 490.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">更新模型</text>
+<path d="M184 422L184 459" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<text x="536" y="36" transform="rotate(0 536 36)" dy=".34em" text-anchor="middle" font-size="23" font-weight="650" fill="#196858">Cairn</text>
+<rect x="383.0" y="78.0" width="306" height="56" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="536" y="106.0" transform="rotate(0 536 106.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">Fact–Intent Graph</text>
+<rect x="383.0" y="174.0" width="306" height="56" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="536" y="202.0" transform="rotate(0 536 202.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">生成或选择 Intent</text>
+<path d="M536 134L536 171" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="383.0" y="270.0" width="306" height="56" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="536" y="298.0" transform="rotate(0 536 298.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">Worker 探索</text>
+<path d="M536 230L536 267" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="383.0" y="366.0" width="306" height="56" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="536" y="394.0" transform="rotate(0 536 394.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">获得 Fact</text>
+<path d="M536 326L536 363" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="383.0" y="462.0" width="306" height="56" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="536" y="490.0" transform="rotate(0 536 490.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">写回共享图</text>
+<path d="M536 422L536 459" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+</g>
+</svg>

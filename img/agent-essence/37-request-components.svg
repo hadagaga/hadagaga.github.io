@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="707" viewBox="0 0 720 707" role="img" aria-labelledby="title">
+<title id="title">模型请求中的六类信息</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="705" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="239.0" y="27.0" width="238" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="358" y="55.0" transform="rotate(0 358 55.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">Harness 处理</text>
+<rect x="46.0" y="118.5" width="268" height="55" rx="12" fill="#ffffff" stroke="#dae1e5" stroke-width="1.5" />
+<text x="180" y="146.0" transform="rotate(0 180 146.0)" dy=".34em" text-anchor="middle" font-size="18" font-weight="620" fill="#233141">系统提示词管理</text>
+<path d="M46 146H32V379H244V432" fill="none" stroke="#637384" stroke-width="1.7" marker-end="url(#tip)"/>
+<rect x="46.0" y="203.5" width="268" height="55" rx="12" fill="#ffffff" stroke="#dae1e5" stroke-width="1.5" />
+<text x="180" y="231.0" transform="rotate(0 180 231.0)" dy=".34em" text-anchor="middle" font-size="18" font-weight="620" fill="#233141">任务与用户输入管理</text>
+<path d="M46 231H23V391H279V432" fill="none" stroke="#637384" stroke-width="1.7" marker-end="url(#tip)"/>
+<rect x="46.0" y="288.5" width="268" height="55" rx="12" fill="#ffffff" stroke="#dae1e5" stroke-width="1.5" />
+<text x="180" y="316.0" transform="rotate(0 180 316.0)" dy=".34em" text-anchor="middle" font-size="18" font-weight="620" fill="#233141">工具定义与暴露管理</text>
+<path d="M46 316H14V403H314V432" fill="none" stroke="#637384" stroke-width="1.7" marker-end="url(#tip)"/>
+<rect x="376.0" y="118.5" width="268" height="55" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="510" y="146.0" transform="rotate(0 510 146.0)" dy=".34em" text-anchor="middle" font-size="18" font-weight="620" fill="#196858">历史上下文管理</text>
+<path d="M477 55H681V146H647" fill="none" stroke="#637384" stroke-width="1.8" marker-end="url(#tip)"/>
+<path d="M376 146H362V379H391V432" fill="none" stroke="#637384" stroke-width="1.7" marker-end="url(#tip)"/>
+<rect x="376.0" y="203.5" width="268" height="55" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="510" y="231.0" transform="rotate(0 510 231.0)" dy=".34em" text-anchor="middle" font-size="18" font-weight="620" fill="#196858">执行结果与环境反馈</text>
+<path d="M477 55H669V231H647" fill="none" stroke="#637384" stroke-width="1.8" marker-end="url(#tip)"/>
+<path d="M376 231H350V391H424V432" fill="none" stroke="#637384" stroke-width="1.7" marker-end="url(#tip)"/>
+<rect x="376.0" y="288.5" width="268" height="55" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="510" y="316.0" transform="rotate(0 510 316.0)" dy=".34em" text-anchor="middle" font-size="18" font-weight="620" fill="#196858">运行状态与资源信息</text>
+<path d="M477 55H657V316H647" fill="none" stroke="#637384" stroke-width="1.8" marker-end="url(#tip)"/>
+<path d="M376 316H338V403H457V432" fill="none" stroke="#637384" stroke-width="1.7" marker-end="url(#tip)"/>
+<rect x="212.0" y="435.0" width="292" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="358" y="463.0" transform="rotate(0 358 463.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">模型请求</text>
+<rect x="212.0" y="529.0" width="292" height="56" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="358" y="557.0" transform="rotate(0 358 557.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">Model</text>
+<path d="M358 491L358 526" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="212.0" y="623.0" width="292" height="56" rx="12" fill="#ffefdf" stroke="#ebc7a5" stroke-width="1.5" />
+<text x="358" y="651.0" transform="rotate(0 358 651.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#984919">模型输出</text>
+<path d="M358 585L358 620" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M504 651H701V15H358V24" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+</g>
+</svg>

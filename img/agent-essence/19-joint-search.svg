@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="537" viewBox="0 0 720 537" role="img" aria-labelledby="title">
+<title id="title">解、策略与表征的联合搜索</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="535" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M115 438L661 438" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M115 438L115 32" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M115 438L472 145" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M235 438l78 -58v-160" fill="none" stroke="#dae1e5" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M475 438l78 -58v-160" fill="none" stroke="#dae1e5" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M235 320l78 -58v-160" fill="none" stroke="#dae1e5" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M475 320l78 -58v-160" fill="none" stroke="#dae1e5" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M235 320H475l78 -58H313Z" fill="none" stroke="#dae1e5" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M235 160H475l78 -58H313Z" fill="none" stroke="#dae1e5" stroke-width="2" stroke-dasharray="6 6"/>
+<circle cx="115" cy="438" r="5" fill="#aebdca" stroke="#aebdca" stroke-width="2.5"/>
+<circle cx="235" cy="438" r="5" fill="#aebdca" stroke="#aebdca" stroke-width="2.5"/>
+<circle cx="355" cy="438" r="5" fill="#aebdca" stroke="#aebdca" stroke-width="2.5"/>
+<circle cx="475" cy="438" r="5" fill="#aebdca" stroke="#aebdca" stroke-width="2.5"/>
+<circle cx="185" cy="380" r="5" fill="#aebdca" stroke="#aebdca" stroke-width="2.5"/>
+<circle cx="305" cy="380" r="5" fill="#aebdca" stroke="#aebdca" stroke-width="2.5"/>
+<circle cx="425" cy="380" r="5" fill="#aebdca" stroke="#aebdca" stroke-width="2.5"/>
+<circle cx="545" cy="380" r="5" fill="#aebdca" stroke="#aebdca" stroke-width="2.5"/>
+<circle cx="255" cy="322" r="5" fill="#aebdca" stroke="#aebdca" stroke-width="2.5"/>
+<circle cx="375" cy="322" r="5" fill="#aebdca" stroke="#aebdca" stroke-width="2.5"/>
+<circle cx="495" cy="322" r="5" fill="#aebdca" stroke="#aebdca" stroke-width="2.5"/>
+<circle cx="615" cy="322" r="5" fill="#aebdca" stroke="#aebdca" stroke-width="2.5"/>
+<path d="M115 438H235V320L375 204H495V102" fill="none" stroke="#196858" stroke-width="5"/>
+<circle cx="115" cy="438" r="10" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<circle cx="235" cy="438" r="10" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<circle cx="235" cy="320" r="10" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<circle cx="375" cy="204" r="10" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<circle cx="495" cy="204" r="10" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<circle cx="495" cy="102" r="10" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<text x="150" y="472" transform="rotate(0 150 472)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">起点</text>
+<text x="409" y="501" transform="rotate(0 409 501)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">解空间 X</text>
+<text x="61" y="241" transform="rotate(-90 61 241)" dy=".34em" text-anchor="middle" font-size="20" font-weight="600" fill="#233141">策略空间 H</text>
+<text x="555" y="49" transform="rotate(0 555 49)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">表征空间 R</text>
+</g>
+</svg>

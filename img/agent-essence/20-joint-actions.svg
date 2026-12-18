@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="379" viewBox="0 0 720 379" role="img" aria-labelledby="title">
+<title id="title">联合状态的三种转换</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="377" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="210.0" y="27.0" width="300" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="360" y="55.0" transform="rotate(0 360 55.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">当前联合状态</text>
+<path d="M360 83V124M136 124H584" fill="none" stroke="#637384" stroke-width="2"/>
+<path d="M136 124L136 166" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="36.0" y="168.0" width="200" height="56" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="136" y="196.0" transform="rotate(0 136 196.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">寻找其他解</text>
+<path d="M136 224L81 301" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="81" cy="301" r="12" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M81 314L81 354" fill="none" stroke="#637384" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M136 224L191 301" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="191" cy="301" r="12" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M191 314L191 354" fill="none" stroke="#637384" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M360 124L360 166" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="260.0" y="168.0" width="200" height="56" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="360" y="196.0" transform="rotate(0 360 196.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">调整策略</text>
+<path d="M360 224L305 301" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="305" cy="301" r="12" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M305 314L305 354" fill="none" stroke="#637384" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M360 224L415 301" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="415" cy="301" r="12" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M415 314L415 354" fill="none" stroke="#637384" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M584 124L584 166" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="484.0" y="168.0" width="200" height="56" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="584" y="196.0" transform="rotate(0 584 196.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">重构问题</text>
+<path d="M584 224L529 301" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="529" cy="301" r="12" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M529 314L529 354" fill="none" stroke="#637384" stroke-width="2" stroke-dasharray="6 6"/>
+<path d="M584 224L639 301" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="639" cy="301" r="12" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M639 314L639 354" fill="none" stroke="#637384" stroke-width="2" stroke-dasharray="6 6"/>
+</g>
+</svg>

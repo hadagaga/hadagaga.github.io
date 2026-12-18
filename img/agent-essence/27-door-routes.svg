@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="420" viewBox="0 0 720 420" role="img" aria-labelledby="title">
+<title id="title">开门问题中新发现的路线</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="418" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="210.0" y="29.0" width="300" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="360" y="57.0" transform="rotate(0 360 57.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">门处于关闭状态</text>
+<path d="M360 85V125H180V175" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)" stroke-dasharray="6 6"/>
+<path d="M360 125H540V175" fill="none" stroke="#196858" stroke-width="3" marker-end="url(#tip)" stroke-dasharray="6 6"/>
+<text x="537" y="100" transform="rotate(0 537 100)" dy=".34em" text-anchor="middle" font-size="18" font-weight="500" fill="#196858">新发现的路线</text>
+<rect x="47.0" y="178.0" width="266" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="180" y="206.0" transform="rotate(0 180 206.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">寻找钥匙</text>
+<rect x="407.0" y="178.0" width="266" height="56" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="540" y="206.0" transform="rotate(0 540 206.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">激活控制面板</text>
+<path d="M180 234V285H360" fill="none" stroke="#637384" stroke-width="2"/>
+<path d="M540 234V285H360V331" fill="none" stroke="#196858" stroke-width="4" marker-end="url(#tip)"/>
+<rect x="210.0" y="334.0" width="300" height="56" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="360" y="362.0" transform="rotate(0 360 362.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">目标：出口打开</text>
+</g>
+</svg>

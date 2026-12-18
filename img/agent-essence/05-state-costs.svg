@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="376" viewBox="0 0 720 376" role="img" aria-labelledby="title">
+<title id="title">行动对知识、策略和资源的影响</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="374" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="261.0" y="29.0" width="126" height="62" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="324" y="60.0" transform="rotate(0 324 60.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">K  知识</text>
+<rect x="403.0" y="29.0" width="126" height="62" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="466" y="60.0" transform="rotate(0 466 60.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">Π  策略</text>
+<rect x="545.0" y="29.0" width="126" height="62" rx="12" fill="#ffefdf" stroke="#ebc7a5" stroke-width="1.5" />
+<text x="608" y="60.0" transform="rotate(0 608 60.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#984919">B  资源</text>
+<text x="55" y="142" transform="rotate(0 55 142)" dy=".34em" text-anchor="start" font-size="20" font-weight="550" fill="#233141">探索问题</text>
+<circle cx="324" cy="142" r="13" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M318 142l4 4 8-9" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M459 142L473 142" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="608" cy="142" r="13" fill="#984919" stroke="#984919" stroke-width="2.5"/>
+<path d="M602 142l4 4 8-9" fill="none" stroke="#ffffff" stroke-width="3"/>
+<text x="55" y="204" transform="rotate(0 55 204)" dy=".34em" text-anchor="start" font-size="20" font-weight="550" fill="#233141">总结经验</text>
+<circle cx="324" cy="204" r="13" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M318 204l4 4 8-9" fill="none" stroke="#ffffff" stroke-width="3"/>
+<circle cx="466" cy="204" r="13" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<path d="M460 204l4 4 8-9" fill="none" stroke="#ffffff" stroke-width="3"/>
+<circle cx="608" cy="204" r="13" fill="#984919" stroke="#984919" stroke-width="2.5"/>
+<path d="M602 204l4 4 8-9" fill="none" stroke="#ffffff" stroke-width="3"/>
+<text x="55" y="266" transform="rotate(0 55 266)" dy=".34em" text-anchor="start" font-size="20" font-weight="550" fill="#233141">调整分工</text>
+<path d="M317 266L331 266" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="466" cy="266" r="13" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<path d="M460 266l4 4 8-9" fill="none" stroke="#ffffff" stroke-width="3"/>
+<circle cx="608" cy="266" r="13" fill="#984919" stroke="#984919" stroke-width="2.5"/>
+<path d="M602 266l4 4 8-9" fill="none" stroke="#ffffff" stroke-width="3"/>
+<text x="55" y="328" transform="rotate(0 55 328)" dy=".34em" text-anchor="start" font-size="20" font-weight="550" fill="#233141">执行任务</text>
+<circle cx="324" cy="328" r="13" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M318 328l4 4 8-9" fill="none" stroke="#ffffff" stroke-width="3"/>
+<path d="M459 328L473 328" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="608" cy="328" r="13" fill="#984919" stroke="#984919" stroke-width="2.5"/>
+<path d="M602 328l4 4 8-9" fill="none" stroke="#ffffff" stroke-width="3"/>
+</g>
+</svg>

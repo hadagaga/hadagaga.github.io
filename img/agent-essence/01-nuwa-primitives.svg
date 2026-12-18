@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="424" viewBox="0 0 720 424" role="img" aria-labelledby="title">
+<title id="title">女娲基座的三个原语</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="422" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(0 44)">
+<rect x="37.0" y="18.0" width="202" height="80" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="138.0" y="41.5" transform="rotate(0 138.0 41.5)" dy=".34em" text-anchor="middle" font-size="19" font-weight="620" fill="#2d4e73">Create</text>
+<text x="138.0" y="74.5" transform="rotate(0 138.0 74.5)" dy=".34em" text-anchor="middle" font-size="17" font-weight="450" fill="#233141">产生新个体</text>
+<rect x="259.0" y="18.0" width="202" height="80" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="360.0" y="41.5" transform="rotate(0 360.0 41.5)" dy=".34em" text-anchor="middle" font-size="19" font-weight="620" fill="#2d4e73">Language</text>
+<text x="360.0" y="74.5" transform="rotate(0 360.0 74.5)" dy=".34em" text-anchor="middle" font-size="17" font-weight="450" fill="#233141">传递信息</text>
+<rect x="481.0" y="18.0" width="202" height="80" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="582.0" y="41.5" transform="rotate(0 582.0 41.5)" dy=".34em" text-anchor="middle" font-size="19" font-weight="620" fill="#2d4e73">History</text>
+<text x="582.0" y="74.5" transform="rotate(0 582.0 74.5)" dy=".34em" text-anchor="middle" font-size="17" font-weight="450" fill="#233141">保存经验</text>
+<path d="M138.0 98.0L138.0 120.0" fill="none" stroke="#637384" stroke-width="2"/>
+<path d="M360.0 98.0L360.0 120.0" fill="none" stroke="#637384" stroke-width="2"/>
+<path d="M582.0 98.0L582.0 120.0" fill="none" stroke="#637384" stroke-width="2"/>
+<path d="M138.0 120.0L582.0 120.0" fill="none" stroke="#637384" stroke-width="2"/>
+<path d="M360.0 120.0L360.0 141.0" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="115.0" y="144.0" width="490" height="80" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="360.0" y="167.5" transform="rotate(0 360.0 167.5)" dy=".34em" text-anchor="middle" font-size="21" font-weight="620" fill="#196858">组织行为</text>
+<text x="360.0" y="200.5" transform="rotate(0 360.0 200.5)" dy=".34em" text-anchor="middle" font-size="19" font-weight="450" fill="#233141">分工、协作、知识继承</text>
+<path d="M360.0 224.0L360.0 267.0" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="115.0" y="270.0" width="490" height="80" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="360.0" y="293.5" transform="rotate(0 360.0 293.5)" dy=".34em" text-anchor="middle" font-size="21" font-weight="620" fill="#196858">制度与策略</text>
+<text x="360.0" y="326.5" transform="rotate(0 360.0 326.5)" dy=".34em" text-anchor="middle" font-size="19" font-weight="450" fill="#233141">规则、资源配置、角色调整</text>
+</g>
+<circle cx="129" cy="29" r="6" fill="#faf8f4" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M120 48q0 -15 9 -11q9 -4 9 11" fill="none" stroke="#2d4e73" stroke-width="2.4"/>
+<circle cx="147" cy="29" r="6" fill="#faf8f4" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M138 48q0 -15 9 -11q9 -4 9 11" fill="none" stroke="#2d4e73" stroke-width="2.4"/>
+<path d="M340 20h27v18h-14l-7 7v-7h-6ZM372 28h8v18h-5v6l-7 -6h-11v-4" fill="none" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M565 20h7v28h-7ZM577 20h7v28h-7ZM588 22l7 -2 8 26 -7 2Z" fill="none" stroke="#2d4e73" stroke-width="2.5"/>
+</g>
+</svg>

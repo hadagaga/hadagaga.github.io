@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="488" viewBox="0 0 720 488" role="img" aria-labelledby="title">
+<title id="title">信息、问题状态与求解策略</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="486" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="24" y="24" width="672" height="136" rx="12" fill="#ecf2fa" stroke="#dae1e5" stroke-width="1.5" />
+<text x="186" y="54" transform="rotate(0 186 54)" dy=".34em" text-anchor="start" font-size="22" font-weight="650" fill="#2d4e73">信息空间</text>
+<text x="186" y="95" transform="rotate(0 186 95)" dy=".34em" text-anchor="start" font-size="18" font-weight="500" fill="#233141">有什么信息？哪些材料可能与当前任务有关？</text>
+<text x="186" y="129" transform="rotate(0 186 129)" dy=".34em" text-anchor="start" font-size="16" font-weight="500" fill="#637384">检索、语义相似性、元数据、证据关系</text>
+<circle cx="103" cy="129" r="4" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<circle cx="120" cy="102" r="4" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="71" cy="61" r="4" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="144" cy="64" r="4" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<circle cx="61" cy="107" r="4" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="139" cy="128" r="4" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="79" cy="97" r="4" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<circle cx="110" cy="59" r="4" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="113" cy="68" r="4" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="76" cy="111" r="4" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<circle cx="141" cy="127" r="4" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="61" cy="92" r="4" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="142" cy="57" r="4" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<circle cx="74" cy="72" r="4" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="117" cy="115" r="4" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="106" cy="126" r="4" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<circle cx="82" cy="88" r="4" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<rect x="24" y="176" width="672" height="136" rx="12" fill="#e4f3ed" stroke="#dae1e5" stroke-width="1.5" />
+<text x="186" y="206" transform="rotate(0 186 206)" dy=".34em" text-anchor="start" font-size="22" font-weight="650" fill="#196858">问题状态空间</text>
+<text x="186" y="247" transform="rotate(0 186 247)" dy=".34em" text-anchor="start" font-size="18" font-weight="500" fill="#233141">当前问题可以发展成哪些状态？哪些状态满足目标？</text>
+<text x="186" y="281" transform="rotate(0 186 281)" dy=".34em" text-anchor="start" font-size="16" font-weight="500" fill="#637384">行动、状态转移、限制、搜索</text>
+<circle cx="102.0" cy="205" r="6" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<path d="M102.0 205L68.25 244" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="68.25" cy="244" r="6" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M102.0 205L135.75 244" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="135.75" cy="244" r="6" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<path d="M68.25 244L51.375 283" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="51.375" cy="283" r="6" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M68.25 244L85.125 283" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="85.125" cy="283" r="6" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M135.75 244L118.875 283" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="118.875" cy="283" r="6" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M135.75 244L152.625 283" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="152.625" cy="283" r="6" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<rect x="24" y="328" width="672" height="136" rx="12" fill="#ffefdf" stroke="#dae1e5" stroke-width="1.5" />
+<text x="186" y="358" transform="rotate(0 186 358)" dy=".34em" text-anchor="start" font-size="22" font-weight="650" fill="#984919">求解策略空间</text>
+<text x="186" y="399" transform="rotate(0 186 399)" dy=".34em" text-anchor="start" font-size="18" font-weight="500" fill="#233141">应该采用什么方法探索问题状态空间？</text>
+<text x="186" y="433" transform="rotate(0 186 433)" dy=".34em" text-anchor="start" font-size="16" font-weight="500" fill="#637384">搜索算法、启发函数、问题分解、策略组合</text>
+<rect x="45.5" y="355.0" width="57" height="38" rx="12" fill="#ffffff" stroke="#dae1e5" stroke-width="1.5" />
+<text x="74" y="374.0" transform="rotate(0 74 374.0)" dy=".34em" text-anchor="middle" font-size="13" font-weight="620" fill="#233141">BFS</text>
+<rect x="106.5" y="355.0" width="57" height="38" rx="12" fill="#ffffff" stroke="#dae1e5" stroke-width="1.5" />
+<text x="135" y="374.0" transform="rotate(0 135 374.0)" dy=".34em" text-anchor="middle" font-size="13" font-weight="620" fill="#233141">MCTS</text>
+<rect x="45.5" y="402.0" width="57" height="38" rx="12" fill="#ffffff" stroke="#dae1e5" stroke-width="1.5" />
+<text x="74" y="421.0" transform="rotate(0 74 421.0)" dy=".34em" text-anchor="middle" font-size="13" font-weight="620" fill="#233141">A*</text>
+<rect x="106.5" y="402.0" width="57" height="38" rx="12" fill="#ffffff" stroke="#dae1e5" stroke-width="1.5" />
+<text x="135" y="421.0" transform="rotate(0 135 421.0)" dy=".34em" text-anchor="middle" font-size="13" font-weight="620" fill="#233141">其他</text>
+</g>
+</svg>

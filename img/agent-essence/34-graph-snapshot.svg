@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="524" viewBox="0 0 720 524" role="img" aria-labelledby="title">
+<title id="title">Cairn 共享图快照的读写</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="522" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="160.0" y="30.0" width="400" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="360.0" y="58.0" transform="rotate(0 360.0 58.0)" dy=".34em" text-anchor="middle" font-size="21" font-weight="620" fill="#2d4e73">原始探索数据</text>
+<path d="M360.0 86.0L360.0 129.0" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="160.0" y="132.0" width="400" height="56" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="360.0" y="160.0" transform="rotate(0 360.0 160.0)" dy=".34em" text-anchor="middle" font-size="21" font-weight="620" fill="#196858">Model 提炼事实</text>
+<path d="M360.0 188.0L360.0 231.0" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="160.0" y="234.0" width="400" height="56" rx="12" fill="#ffefdf" stroke="#ebc7a5" stroke-width="1.5" />
+<text x="360.0" y="262.0" transform="rotate(0 360.0 262.0)" dy=".34em" text-anchor="middle" font-size="21" font-weight="620" fill="#984919">Fact–Intent Graph</text>
+<path d="M360.0 290.0L360.0 333.0" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="160.0" y="336.0" width="400" height="56" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="360.0" y="364.0" transform="rotate(0 360.0 364.0)" dy=".34em" text-anchor="middle" font-size="21" font-weight="620" fill="#196858">完整图快照</text>
+<path d="M360.0 392.0L360.0 435.0" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="160.0" y="438.0" width="400" height="56" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="360.0" y="466.0" transform="rotate(0 360.0 466.0)" dy=".34em" text-anchor="middle" font-size="21" font-weight="620" fill="#196858">后续 Model 阅读</text>
+<path d="M560 466.0H645V58H563" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+</g>
+</svg>

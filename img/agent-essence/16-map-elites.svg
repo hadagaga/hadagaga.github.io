@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="736" viewBox="0 0 720 736" role="img" aria-labelledby="title">
+<title id="title">MAP-Elites 概念示例</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="734" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="34" y="39" transform="rotate(0 34 39)" dy=".34em" text-anchor="start" font-size="23" font-weight="650" fill="#233141">MAP-Elites 概念示例</text>
+<text x="679" y="39" transform="rotate(0 679 39)" dy=".34em" text-anchor="end" font-size="19" font-weight="500" fill="#637384">探索覆盖 17/25</text>
+<rect x="91" y="78" width="112" height="102" rx="9" fill="#eeedeb" stroke="#faf8f4" stroke-width="1.5" />
+<text x="147" y="129" transform="rotate(0 147 129)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#233141">–</text>
+<rect x="209" y="78" width="112" height="102" rx="9" fill="#5fa599" stroke="#faf8f4" stroke-width="1.5" />
+<text x="265" y="129" transform="rotate(0 265 129)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#233141">68</text>
+<rect x="327" y="78" width="112" height="102" rx="9" fill="#4d9a8d" stroke="#faf8f4" stroke-width="1.5" />
+<text x="383" y="129" transform="rotate(0 383 129)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#ffffff">77</text>
+<rect x="445" y="78" width="112" height="102" rx="9" fill="#eeedeb" stroke="#faf8f4" stroke-width="1.5" />
+<text x="501" y="129" transform="rotate(0 501 129)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#233141">–</text>
+<rect x="563" y="78" width="112" height="102" rx="9" fill="#eeedeb" stroke="#faf8f4" stroke-width="1.5" />
+<text x="619" y="129" transform="rotate(0 619 129)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#233141">–</text>
+<rect x="91" y="186" width="112" height="102" rx="9" fill="#93c4bb" stroke="#faf8f4" stroke-width="1.5" />
+<text x="147" y="237" transform="rotate(0 147 237)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#233141">42</text>
+<rect x="209" y="186" width="112" height="102" rx="9" fill="#3f9284" stroke="#faf8f4" stroke-width="1.5" />
+<text x="265" y="237" transform="rotate(0 265 237)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#ffffff">84</text>
+<rect x="327" y="186" width="112" height="102" rx="9" fill="#31897b" stroke="#faf8f4" stroke-width="1.5" />
+<text x="383" y="237" transform="rotate(0 383 237)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#ffffff">91</text>
+<rect x="445" y="186" width="112" height="102" rx="9" fill="#65a89d" stroke="#faf8f4" stroke-width="1.5" />
+<text x="501" y="237" transform="rotate(0 501 237)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#233141">65</text>
+<rect x="563" y="186" width="112" height="102" rx="9" fill="#eeedeb" stroke="#faf8f4" stroke-width="1.5" />
+<text x="619" y="237" transform="rotate(0 619 237)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#233141">–</text>
+<rect x="91" y="294" width="112" height="102" rx="9" fill="#6baca1" stroke="#faf8f4" stroke-width="1.5" />
+<text x="147" y="345" transform="rotate(0 147 345)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#233141">62</text>
+<rect x="209" y="294" width="112" height="102" rx="9" fill="#298476" stroke="#196858" stroke-width="1.5" />
+<text x="265" y="345" transform="rotate(0 265 345)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#ffffff">95</text>
+<rect x="327" y="294" width="112" height="102" rx="9" fill="#378d7f" stroke="#faf8f4" stroke-width="1.5" />
+<text x="383" y="345" transform="rotate(0 383 345)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#ffffff">88</text>
+<rect x="445" y="294" width="112" height="102" rx="9" fill="#539e91" stroke="#faf8f4" stroke-width="1.5" />
+<text x="501" y="345" transform="rotate(0 501 345)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#233141">74</text>
+<rect x="563" y="294" width="112" height="102" rx="9" fill="#eeedeb" stroke="#faf8f4" stroke-width="1.5" />
+<text x="619" y="345" transform="rotate(0 619 345)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#233141">–</text>
+<rect x="91" y="402" width="112" height="102" rx="9" fill="#eeedeb" stroke="#faf8f4" stroke-width="1.5" />
+<text x="147" y="453" transform="rotate(0 147 453)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#233141">–</text>
+<rect x="209" y="402" width="112" height="102" rx="9" fill="#57a094" stroke="#faf8f4" stroke-width="1.5" />
+<text x="265" y="453" transform="rotate(0 265 453)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#233141">72</text>
+<rect x="327" y="402" width="112" height="102" rx="9" fill="#3b8f82" stroke="#faf8f4" stroke-width="1.5" />
+<text x="383" y="453" transform="rotate(0 383 453)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#ffffff">86</text>
+<rect x="445" y="402" width="112" height="102" rx="9" fill="#2d8779" stroke="#faf8f4" stroke-width="1.5" />
+<text x="501" y="453" transform="rotate(0 501 453)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#ffffff">93</text>
+<rect x="563" y="402" width="112" height="102" rx="9" fill="#5ba296" stroke="#faf8f4" stroke-width="1.5" />
+<text x="619" y="453" transform="rotate(0 619 453)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#233141">70</text>
+<rect x="91" y="510" width="112" height="102" rx="9" fill="#eeedeb" stroke="#faf8f4" stroke-width="1.5" />
+<text x="147" y="561" transform="rotate(0 147 561)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#233141">–</text>
+<rect x="209" y="510" width="112" height="102" rx="9" fill="#eeedeb" stroke="#faf8f4" stroke-width="1.5" />
+<text x="265" y="561" transform="rotate(0 265 561)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#233141">–</text>
+<rect x="327" y="510" width="112" height="102" rx="9" fill="#71b0a5" stroke="#faf8f4" stroke-width="1.5" />
+<text x="383" y="561" transform="rotate(0 383 561)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#233141">59</text>
+<rect x="445" y="510" width="112" height="102" rx="9" fill="#eeedeb" stroke="#faf8f4" stroke-width="1.5" />
+<text x="501" y="561" transform="rotate(0 501 561)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#233141">–</text>
+<rect x="563" y="510" width="112" height="102" rx="9" fill="#459588" stroke="#faf8f4" stroke-width="1.5" />
+<text x="619" y="561" transform="rotate(0 619 561)" dy=".34em" text-anchor="middle" font-size="24" font-weight="620" fill="#ffffff">81</text>
+<text x="43" y="344" transform="rotate(-90 43 344)" dy=".34em" text-anchor="middle" font-size="20" font-weight="550" fill="#233141">分布式程度：由低到高</text>
+<text x="380" y="645" transform="rotate(0 380 645)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">架构复杂度：由低到高</text>
+<text x="185" y="699" transform="rotate(0 185 699)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">质量</text>
+<text x="538" y="699" transform="rotate(0 538 699)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">高</text>
+<rect x="232" y="691" width="48" height="16" rx="7" fill="#d3eae4" stroke="#faf8f4" stroke-width="1.5" />
+<rect x="288" y="691" width="48" height="16" rx="7" fill="#a9d1c9" stroke="#faf8f4" stroke-width="1.5" />
+<rect x="344" y="691" width="48" height="16" rx="7" fill="#7fb8ae" stroke="#faf8f4" stroke-width="1.5" />
+<rect x="400" y="691" width="48" height="16" rx="7" fill="#559f93" stroke="#faf8f4" stroke-width="1.5" />
+<rect x="456" y="691" width="48" height="16" rx="7" fill="#2b8677" stroke="#faf8f4" stroke-width="1.5" />
+</g>
+</svg>

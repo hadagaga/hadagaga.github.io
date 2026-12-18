@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="448" viewBox="0 0 720 448" role="img" aria-labelledby="title">
+<title id="title">未生成的行动与不可达的目标</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="446" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M76 190L252 97L460 70" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="252" cy="97" r="14" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="460" cy="70" r="14" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M76 190L252 190L460 190" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="252" cy="190" r="14" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="460" cy="190" r="14" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M76 190L252 283L460 309" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="252" cy="283" r="14" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="460" cy="309" r="14" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M76 190L310 382L638 190" fill="none" stroke="#196858" stroke-width="4" stroke-dasharray="6 6"/>
+<circle cx="310" cy="382" r="17" fill="#faf8f4" stroke="#196858" stroke-width="2.5"/>
+<circle cx="76" cy="190" r="21" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="638" cy="190" r="23" fill="#faf8f4" stroke="#196858" stroke-width="2.5"/>
+<circle cx="638" cy="190" r="10" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<text x="76" y="138" transform="rotate(0 76 138)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">Origin</text>
+<text x="638" y="138" transform="rotate(0 638 138)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">Goal</text>
+<text x="455" y="150" transform="rotate(0 455 150)" dy=".34em" text-anchor="middle" font-size="18" font-weight="500" fill="#233141">已生成的搜索分支</text>
+<text x="432" y="403" transform="rotate(0 432 403)" dy=".34em" text-anchor="middle" font-size="19" font-weight="500" fill="#196858">未被想到的行动</text>
+</g>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="596" viewBox="0 0 720 596" role="img" aria-labelledby="title">
+<title id="title">工程成本与性能的帕累托前沿</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="594" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M100 80L655 80" fill="none" stroke="#dae1e5" stroke-width="1" stroke-dasharray="6 6"/>
+<path d="M100 160L655 160" fill="none" stroke="#dae1e5" stroke-width="1" stroke-dasharray="6 6"/>
+<path d="M100 240L655 240" fill="none" stroke="#dae1e5" stroke-width="1" stroke-dasharray="6 6"/>
+<path d="M100 320L655 320" fill="none" stroke="#dae1e5" stroke-width="1" stroke-dasharray="6 6"/>
+<path d="M100 400L655 400" fill="none" stroke="#dae1e5" stroke-width="1" stroke-dasharray="6 6"/>
+<path d="M100 435V40" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M100 435H672" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<text x="45" y="240" transform="rotate(-90 45 240)" dy=".34em" text-anchor="middle" font-size="20" font-weight="600" fill="#233141">性能（越高越好）</text>
+<text x="368" y="477" transform="rotate(0 368 477)" dy=".34em" text-anchor="middle" font-size="20" font-weight="600" fill="#233141">工程成本（越低越好）</text>
+<path d="M172 331L267 243L389 170L546 90" fill="none" stroke="#196858" stroke-width="3" stroke-dasharray="6 6"/>
+<text x="395" y="74" transform="rotate(0 395 74)" dy=".34em" text-anchor="middle" font-size="21" font-weight="650" fill="#196858">帕累托前沿</text>
+<circle cx="172" cy="331" r="10" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<text x="197" y="313" transform="rotate(0 197 313)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">A</text>
+<circle cx="267" cy="243" r="10" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<text x="292" y="225" transform="rotate(0 292 225)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">B</text>
+<circle cx="389" cy="170" r="10" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<text x="414" y="152" transform="rotate(0 414 152)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">C</text>
+<circle cx="453" cy="243" r="10" fill="#97a9ba" stroke="#97a9ba" stroke-width="2.5"/>
+<text x="478" y="225" transform="rotate(0 478 225)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">D</text>
+<circle cx="546" cy="90" r="10" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<text x="571" y="72" transform="rotate(0 571 72)" dy=".34em" text-anchor="middle" font-size="20" font-weight="500" fill="#233141">E</text>
+<circle cx="230" cy="367" r="10" fill="#97a9ba" stroke="#97a9ba" stroke-width="2.5"/>
+<circle cx="275" cy="334" r="10" fill="#97a9ba" stroke="#97a9ba" stroke-width="2.5"/>
+<circle cx="325" cy="282" r="10" fill="#97a9ba" stroke="#97a9ba" stroke-width="2.5"/>
+<circle cx="320" cy="392" r="10" fill="#97a9ba" stroke="#97a9ba" stroke-width="2.5"/>
+<circle cx="405" cy="333" r="10" fill="#97a9ba" stroke="#97a9ba" stroke-width="2.5"/>
+<circle cx="495" cy="379" r="10" fill="#97a9ba" stroke="#97a9ba" stroke-width="2.5"/>
+<circle cx="535" cy="274" r="10" fill="#97a9ba" stroke="#97a9ba" stroke-width="2.5"/>
+<circle cx="585" cy="340" r="10" fill="#97a9ba" stroke="#97a9ba" stroke-width="2.5"/>
+<circle cx="595" cy="192" r="10" fill="#97a9ba" stroke="#97a9ba" stroke-width="2.5"/>
+<circle cx="218" cy="525" r="7" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<text x="283" y="525" transform="rotate(0 283 525)" dy=".34em" text-anchor="middle" font-size="18" font-weight="500" fill="#233141">非支配解</text>
+<circle cx="406" cy="525" r="7" fill="#97a9ba" stroke="#97a9ba" stroke-width="2.5"/>
+<text x="471" y="525" transform="rotate(0 471 525)" dy=".34em" text-anchor="middle" font-size="18" font-weight="500" fill="#233141">被支配解</text>
+<text x="360" y="565" transform="rotate(0 360 565)" dy=".34em" text-anchor="middle" font-size="17" font-weight="500" fill="#637384">理论示意：前沿上的不同方案在成本和性能上各有取舍。</text>
+</g>
+</svg>

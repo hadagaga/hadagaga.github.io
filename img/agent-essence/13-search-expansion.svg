@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="422" viewBox="0 0 720 422" role="img" aria-labelledby="title">
+<title id="title">扩大搜索范围与改变搜索空间</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="420" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<path d="M49 40L49 298" fill="none" stroke="#637384" stroke-width="1"/>
+<path d="M49 40L307 40" fill="none" stroke="#637384" stroke-width="1"/>
+<circle cx="70" cy="61" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="70" cy="104" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="70" cy="147" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="70" cy="190" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="70" cy="233" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="70" cy="276" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M92 40L92 298" fill="none" stroke="#637384" stroke-width="1"/>
+<path d="M49 83L307 83" fill="none" stroke="#637384" stroke-width="1"/>
+<circle cx="113" cy="61" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="113" cy="104" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="113" cy="147" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="113" cy="190" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="113" cy="233" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="113" cy="276" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M135 40L135 298" fill="none" stroke="#637384" stroke-width="1"/>
+<path d="M49 126L307 126" fill="none" stroke="#637384" stroke-width="1"/>
+<circle cx="156" cy="61" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="156" cy="104" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="156" cy="147" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="156" cy="190" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="156" cy="233" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="156" cy="276" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M178 40L178 298" fill="none" stroke="#637384" stroke-width="1"/>
+<path d="M49 169L307 169" fill="none" stroke="#637384" stroke-width="1"/>
+<circle cx="199" cy="61" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="199" cy="104" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="199" cy="147" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="199" cy="190" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="199" cy="233" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="199" cy="276" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M221 40L221 298" fill="none" stroke="#637384" stroke-width="1"/>
+<path d="M49 212L307 212" fill="none" stroke="#637384" stroke-width="1"/>
+<circle cx="242" cy="61" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="242" cy="104" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="242" cy="147" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="242" cy="190" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="242" cy="233" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="242" cy="276" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M264 40L264 298" fill="none" stroke="#637384" stroke-width="1"/>
+<path d="M49 255L307 255" fill="none" stroke="#637384" stroke-width="1"/>
+<circle cx="285" cy="61" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="285" cy="104" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="285" cy="147" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="285" cy="190" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="285" cy="233" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="285" cy="276" r="5" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M307 40L307 298" fill="none" stroke="#637384" stroke-width="1"/>
+<path d="M49 298L307 298" fill="none" stroke="#637384" stroke-width="1"/>
+<path d="M385 108l90 -60h200l-90 60Z" fill="none" stroke="#637384" stroke-width="1.5" stroke-dasharray="6 6"/>
+<path d="M385 204l90 -60h200l-90 60Z" fill="none" stroke="#637384" stroke-width="1.5" stroke-dasharray="6 6"/>
+<path d="M385 300l90 -60h200l-90 60Z" fill="none" stroke="#637384" stroke-width="1.5"/>
+<path d="M511 274V95L592 72" fill="none" stroke="#196858" stroke-width="4" stroke-dasharray="6 6"/>
+<circle cx="511" cy="274" r="10" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="592" cy="72" r="13" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<text x="180" y="351" transform="rotate(0 180 351)" dy=".34em" text-anchor="middle" font-size="21" font-weight="650" fill="#233141">扩大原有空间的搜索</text>
+<text x="180" y="390" transform="rotate(0 180 390)" dy=".34em" text-anchor="middle" font-size="17" font-weight="500" fill="#637384">遍历平面上的所有可达位置。</text>
+<text x="540" y="351" transform="rotate(0 540 351)" dy=".34em" text-anchor="middle" font-size="21" font-weight="650" fill="#233141">改变可搜索的空间</text>
+<text x="540" y="390" transform="rotate(0 540 390)" dy=".34em" text-anchor="middle" font-size="17" font-weight="500" fill="#637384">引入新的行动与状态表征。</text>
+</g>
+</svg>

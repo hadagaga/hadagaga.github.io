@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="473" viewBox="0 0 720 473" role="img" aria-labelledby="title">
+<title id="title">Cairn 与 sapper-v2 的变化对象</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="471" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<circle cx="184.0" cy="80" r="9" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<path d="M184.0 80L107.5 178" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="107.5" cy="178" r="9" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<path d="M184.0 80L260.5 178" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="260.5" cy="178" r="9" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M107.5 178L69.25 276" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="69.25" cy="276" r="9" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M107.5 178L145.75 276" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="145.75" cy="276" r="9" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M260.5 178L222.25 276" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="222.25" cy="276" r="9" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M260.5 178L298.75 276" fill="none" stroke="#94a3af" stroke-width="2"/>
+<circle cx="298.75" cy="276" r="9" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M184 80L107.5 178L145.75 276L184 356" fill="none" stroke="#196858" stroke-width="4"/>
+<path d="M222 276L184 356" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="184" cy="356" r="14" fill="#ffffff" stroke="#196858" stroke-width="2.5"/>
+<rect x="391" y="52" width="296" height="86" rx="14" fill="#ffffff" stroke="#dae1e5" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M539 72L511.0 116" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="511.0" cy="116" r="10" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M539 72L567.0 116" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="567.0" cy="116" r="10" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M511 116L567 116" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="539" cy="72" r="10" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<rect x="391" y="168" width="296" height="86" rx="14" fill="#ffffff" stroke="#dae1e5" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M539 138L539 164" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M539 188L427.0 232" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="427.0" cy="232" r="10" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M539 188L483.0 232" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="483.0" cy="232" r="10" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M539 188L539.0 232" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="539.0" cy="232" r="10" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M539 188L595.0 232" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="595.0" cy="232" r="10" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M539 188L651.0 232" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="651.0" cy="232" r="10" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="539" cy="188" r="10" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<rect x="391" y="284" width="296" height="86" rx="14" fill="#ffffff" stroke="#dae1e5" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M539 254L539 280" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M539 304L427.0 348" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="427.0" cy="348" r="10" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M539 304L483.0 348" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="483.0" cy="348" r="10" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M539 304L539.0 348" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="539.0" cy="348" r="10" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M539 304L595.0 348" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="595.0" cy="348" r="10" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M539 304L651.0 348" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="651.0" cy="348" r="10" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<path d="M427 304L651 304" fill="none" stroke="#196858" stroke-width="2"/>
+<path d="M427 304L427 348" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="427" cy="304" r="10" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<path d="M651 304L651 348" fill="none" stroke="#637384" stroke-width="2"/>
+<circle cx="651" cy="304" r="10" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<circle cx="539" cy="304" r="10" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+<text x="184" y="29" transform="rotate(0 184 29)" dy=".34em" text-anchor="middle" font-size="22" font-weight="650" fill="#233141">Cairn</text>
+<text x="184" y="407" transform="rotate(0 184 407)" dy=".34em" text-anchor="middle" font-size="21" font-weight="650" fill="#196858">改变知识状态</text>
+<text x="184" y="440" transform="rotate(0 184 440)" dy=".34em" text-anchor="middle" font-size="18" font-weight="500" fill="#233141">逐步发现问题的解</text>
+<text x="539" y="29" transform="rotate(0 539 29)" dy=".34em" text-anchor="middle" font-size="22" font-weight="650" fill="#233141">sapper-v2</text>
+<text x="539" y="407" transform="rotate(0 539 407)" dy=".34em" text-anchor="middle" font-size="21" font-weight="650" fill="#196858">改变组织状态</text>
+<text x="539" y="440" transform="rotate(0 539 440)" dy=".34em" text-anchor="middle" font-size="18" font-weight="500" fill="#233141">逐步调整问题求解者</text>
+</g>
+</svg>

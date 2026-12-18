@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="596" viewBox="0 0 720 596" role="img" aria-labelledby="title">
+<title id="title">从问题的解到方法生成器</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="594" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="20" y="22" width="680" height="138" rx="12" fill="#ecf2fa" stroke="#dae1e5" stroke-width="1.5" />
+<text x="42" y="51" transform="rotate(0 42 51)" dy=".34em" text-anchor="start" font-size="18" font-weight="620" fill="#2d4e73">三阶 · 改进方法生成器</text>
+<text x="42" y="89" transform="rotate(0 42 89)" dy=".34em" text-anchor="start" font-size="21" font-weight="650" fill="#233141">如何才能更有效地发现新的求解方法？</text>
+<text x="42" y="128" transform="rotate(0 42 128)" dy=".34em" text-anchor="start" font-size="16" font-weight="450" fill="#233141">例如，比较进化搜索、经验归纳和算法合成，哪种更容易产生优秀的求解策略。</text>
+<path d="M360 160L360 224" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<text x="430" y="191" transform="rotate(0 430 191)" dy=".34em" text-anchor="middle" font-size="17" font-weight="500" fill="#233141">生成或改进</text>
+<rect x="20" y="228" width="680" height="138" rx="12" fill="#e4f3ed" stroke="#dae1e5" stroke-width="1.5" />
+<text x="42" y="257" transform="rotate(0 42 257)" dy=".34em" text-anchor="start" font-size="18" font-weight="620" fill="#196858">二阶 · 求解方法</text>
+<text x="42" y="295" transform="rotate(0 42 295)" dy=".34em" text-anchor="start" font-size="21" font-weight="650" fill="#233141">应该用什么方法解决问题？</text>
+<text x="42" y="334" transform="rotate(0 42 334)" dy=".34em" text-anchor="start" font-size="16" font-weight="450" fill="#233141">例如，根据问题特征选择搜索算法或创造新的启发式规则。</text>
+<path d="M360 366L360 430" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<text x="430" y="397" transform="rotate(0 430 397)" dy=".34em" text-anchor="middle" font-size="17" font-weight="500" fill="#233141">生成或改进</text>
+<rect x="20" y="434" width="680" height="138" rx="12" fill="#ffefdf" stroke="#dae1e5" stroke-width="1.5" />
+<text x="42" y="463" transform="rotate(0 42 463)" dy=".34em" text-anchor="start" font-size="18" font-weight="620" fill="#984919">一阶 · 问题的解</text>
+<text x="42" y="501" transform="rotate(0 42 501)" dy=".34em" text-anchor="start" font-size="21" font-weight="650" fill="#233141">具体应该如何解决这个问题？</text>
+<text x="42" y="540" transform="rotate(0 42 540)" dy=".34em" text-anchor="start" font-size="16" font-weight="450" fill="#233141">例如，生成程序、设计架构或寻找行动路径。</text>
+</g>
+</svg>

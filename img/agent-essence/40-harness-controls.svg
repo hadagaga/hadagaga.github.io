@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="690" viewBox="0 0 720 690" role="img" aria-labelledby="title">
+<title id="title">运行控制与信息可见性</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="688" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="215.0" y="28.0" width="290" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="360" y="56.0" transform="rotate(0 360 56.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">运行控制</text>
+<rect x="215.0" y="132.0" width="290" height="56" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="360" y="160.0" transform="rotate(0 360 160.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">Model</text>
+<path d="M360 84L360 129" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="215.0" y="250.0" width="290" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="360" y="278.0" transform="rotate(0 360 278.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">执行管理</text>
+<path d="M360 188L360 247" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="215.0" y="368.0" width="290" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="360" y="396.0" transform="rotate(0 360 396.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">外部环境</text>
+<path d="M360 306L360 365" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="215.0" y="486.0" width="290" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="360" y="514.0" transform="rotate(0 360 514.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#2d4e73">数据管理</text>
+<path d="M360 424L360 483" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="215.0" y="604.0" width="290" height="56" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="360" y="632.0" transform="rotate(0 360 632.0)" dy=".34em" text-anchor="middle" font-size="20" font-weight="620" fill="#196858">信息可见性管理</text>
+<path d="M360 542L360 601" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<text x="384" y="219" transform="rotate(0 384 219)" dy=".34em" text-anchor="start" font-size="18" font-weight="500" fill="#984919">产生行动请求</text>
+<text x="384" y="455" transform="rotate(0 384 455)" dy=".34em" text-anchor="start" font-size="18" font-weight="500" fill="#984919">产生观察结果</text>
+<path d="M422 84V107H552V278H508" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M478 84V107H608V514H508" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M215 632H98V160H212" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="26.0" y="374.0" width="164" height="44" rx="12" fill="#ffefdf" stroke="#ebc7a5" stroke-width="1.5" />
+<text x="108" y="396.0" transform="rotate(0 108 396.0)" dy=".34em" text-anchor="middle" font-size="17" font-weight="620" fill="#984919">构造模型输入</text>
+</g>
+</svg>

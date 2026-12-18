@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" role="img" aria-labelledby="title">
+<title id="title">真实问题与求解者的认知</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="438" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<text x="180" y="40" transform="rotate(0 180 40)" dy=".34em" text-anchor="middle" font-size="22" font-weight="650" fill="#233141">真实问题空间</text>
+<g transform="translate(41 85) scale(0.9928571428571429)" opacity="1">
+<rect x="0" y="0" width="280" height="280" rx="0" fill="#ffffff" stroke="#637384" stroke-width="1.5" />
+<path d="M0 70H70V140M140 0V70H210V140H280M70 140H140M140 140V210H210V280M0 210H70" fill="none" stroke="#637384" stroke-width="4"/>
+<path d="M35 35H105V105H175V175H245V245" fill="none" stroke="#196858" stroke-width="5"/>
+<circle cx="35" cy="35" r="9" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="245" cy="245" r="10" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+</g>
+<text x="180" y="405" transform="rotate(0 180 405)" dy=".34em" text-anchor="middle" font-size="15" font-weight="500" fill="#233141">环境实际允许的状态、行动及其结果。</text>
+<text x="540" y="40" transform="rotate(0 540 40)" dy=".34em" text-anchor="middle" font-size="22" font-weight="650" fill="#233141">认知问题空间</text>
+<g transform="translate(401 85) scale(0.9928571428571429)" opacity="1">
+<rect x="0" y="0" width="280" height="280" rx="0" fill="#ffffff" stroke="#637384" stroke-width="1.5" stroke-dasharray="7 7"/>
+<path d="M0 70H70V140M140 0V70" fill="none" stroke="#637384" stroke-width="4"/>
+<path d="M35 35H105V105" fill="none" stroke="#196858" stroke-width="5"/>
+<circle cx="35" cy="35" r="9" fill="#2d4e73" stroke="#2d4e73" stroke-width="2.5"/>
+<circle cx="105" cy="105" r="10" fill="#196858" stroke="#196858" stroke-width="2.5"/>
+</g>
+<text x="540" y="405" transform="rotate(0 540 405)" dy=".34em" text-anchor="middle" font-size="15" font-weight="500" fill="#233141">求解者根据现有信息建立的局部问题模型。</text>
+<text x="580" y="117" transform="rotate(0 580 117)" dy=".34em" text-anchor="middle" font-size="29" font-weight="500" fill="#637384">?</text>
+<text x="582" y="243" transform="rotate(0 582 243)" dy=".34em" text-anchor="middle" font-size="29" font-weight="500" fill="#637384">?</text>
+<text x="443" y="315" transform="rotate(0 443 315)" dy=".34em" text-anchor="middle" font-size="29" font-weight="500" fill="#637384">?</text>
+<text x="654" y="315" transform="rotate(0 654 315)" dy=".34em" text-anchor="middle" font-size="29" font-weight="500" fill="#637384">?</text>
+</g>
+</svg>

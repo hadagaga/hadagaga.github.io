@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="422" viewBox="0 0 720 422" role="img" aria-labelledby="title">
+<title id="title">通过技能索引选择技能</title>
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10L2 5Z" fill="#637384"/></marker></defs>
+<rect x="1" y="1" width="718" height="420" rx="20" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+<g font-family="PingFang SC,Microsoft YaHei,Noto Sans CJK SC,Arial,sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="115.0" y="30.0" width="490" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="360.0" y="58.0" transform="rotate(0 360.0 58.0)" dy=".34em" text-anchor="middle" font-size="21" font-weight="620" fill="#2d4e73">系统提示词</text>
+<path d="M360.0 86.0L360.0 129.0" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="115.0" y="132.0" width="490" height="56" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="360.0" y="160.0" transform="rotate(0 360.0 160.0)" dy=".34em" text-anchor="middle" font-size="21" font-weight="620" fill="#196858">技能索引</text>
+<path d="M360.0 188.0L360.0 210.0" fill="none" stroke="#637384" stroke-width="2"/>
+<path d="M138.0 210.0L582.0 210.0" fill="none" stroke="#637384" stroke-width="2"/>
+<path d="M138.0 210.0L138.0 231.0" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M360.0 210.0L360.0 231.0" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<path d="M582.0 210.0L582.0 231.0" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="37.0" y="234.0" width="202" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="138.0" y="262.0" transform="rotate(0 138.0 262.0)" dy=".34em" text-anchor="middle" font-size="19" font-weight="620" fill="#2d4e73">技能 A</text>
+<rect x="259.0" y="234.0" width="202" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="360.0" y="262.0" transform="rotate(0 360.0 262.0)" dy=".34em" text-anchor="middle" font-size="19" font-weight="620" fill="#2d4e73">技能 B</text>
+<rect x="481.0" y="234.0" width="202" height="56" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" />
+<text x="582.0" y="262.0" transform="rotate(0 582.0 262.0)" dy=".34em" text-anchor="middle" font-size="19" font-weight="620" fill="#2d4e73">技能 C</text>
+<path d="M138.0 290.0L138.0 312.0" fill="none" stroke="#637384" stroke-width="2"/>
+<path d="M360.0 290.0L360.0 312.0" fill="none" stroke="#637384" stroke-width="2"/>
+<path d="M582.0 290.0L582.0 312.0" fill="none" stroke="#637384" stroke-width="2"/>
+<path d="M138.0 312.0L582.0 312.0" fill="none" stroke="#637384" stroke-width="2"/>
+<path d="M360.0 312.0L360.0 333.0" fill="none" stroke="#637384" stroke-width="2" marker-end="url(#tip)"/>
+<rect x="115.0" y="336.0" width="490" height="56" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.5" />
+<text x="360.0" y="364.0" transform="rotate(0 360.0 364.0)" dy=".34em" text-anchor="middle" font-size="21" font-weight="620" fill="#196858">Model 选择</text>
+</g>
+</svg>

@@ -1,0 +1,227 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>页面未找到 · hada 的个人博客</title><meta name="description" content="hada 的个人博客 — 有安全背景的 Agent 技术研究与实践者。"><meta name="author" content="hada"><link rel="canonical" href="https://hada.asia/404.html"><link rel="icon" type="image/jpeg" href="/img/avatar.jpg"><link rel="apple-touch-icon" href="/img/avatar.jpg"><link rel="alternate" type="application/rss+xml" title="hada 的个人博客" href="/rss.xml"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:title" content="页面未找到 · hada 的个人博客"><meta property="og:description" content="hada 的个人博客 — 有安全背景的 Agent 技术研究与实践者。"><meta property="og:url" content="https://hada.asia/404.html"><meta property="og:site_name" content="hada 的个人博客"><!-- Prevent flash of incorrect color scheme: follow system by default + remember user override --><script>
+      (function () {
+        var saved = localStorage.getItem('hada-color-mode');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var mode = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-mode', mode);
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.Bay5WVyz.css"></head> <body>  <header class="topbar"> <div class="topbar-inner"> <a class="brand" href="/"> <img class="brand-avatar" src="/img/avatar.jpg" alt="hada" width="26" height="26"> <span>hada</span> <span class="brand-domain">hada.asia</span> </a> <nav class="nav-links" aria-label="主导航"> <a class="nav-link" href="/">首页</a> <a class="nav-link" href="/archives/">归档</a> <a class="nav-link" href="/categories/">分类</a> <a class="nav-link" href="/tags/">标签</a> </nav> <div class="nav-actions"> <button type="button" class="search-trigger" id="open-search-btn" aria-label="站内搜索"> <span class="search-trigger-text">搜索文章…</span> <span class="kbd">⌘K</span> </button> <a class="icon-btn" href="/rss.xml" title="RSS 订阅" aria-label="RSS 订阅"> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M4 11a9 9 0 0 1 9 9"></path> <path d="M4 4a16 16 0 0 1 16 16"></path> <circle cx="5" cy="19" r="1"></circle> </svg> </a> <button type="button" class="icon-btn" id="mode-toggle-btn" title="切换浅色/深色模式" aria-label="切换深浅色模式"> <span id="mode-icon">☀️</span> </button> </div> </div> </header> <main>  <div class="page-wrap" style="text-align:center; padding-top: 96px;"> <p style="font-family: var(--font-mono); font-size: 13px; color: var(--text-muted); margin-bottom: 12px;">
+404 · PAGE NOT FOUND
+</p> <h1 style="font-size: 32px; letter-spacing: -0.025em; margin: 0 0 14px;">页面不存在或已迁移</h1> <p style="color: var(--text-secondary); margin-bottom: 28px;">
+可以按 <span class="kbd">⌘K</span> 全文检索，或返回首页浏览全部归档。
+</p> <a class="filter-chip active" href="/" style="display:inline-block; padding: 8px 20px;">返回首页</a> </div>  </main> <footer class="site-footer"> <div class="site-footer-inner"> <span>© 2024–2026 hada · Warm Editorial</span> <div class="footer-links"> <a href="/rss.xml">RSS</a> <a href="/sitemap.xml">Sitemap</a> <a href="https://github.com/hadagaga" target="_blank" rel="noopener noreferrer">GitHub ↗</a> </div> </div> </footer> <!-- Cmd+K Spotlight Search Modal --> <div class="modal-backdrop" id="search-modal" role="dialog" aria-modal="true" aria-label="站内搜索"> <div class="search-modal"> <div class="search-input-wrap"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--text-muted);flex-shrink:0;"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <input type="text" class="search-input" id="search-input" placeholder="全文搜索标题、正文、公式关键词、分类或标签…" autocomplete="off"> <span class="kbd">ESC</span> </div> <div class="search-results" id="search-results"></div> </div> </div> <script>
+      (function () {
+        /* 1. Color mode toggle & system preference listener */
+        var modeBtn = document.getElementById('mode-toggle-btn');
+        var modeIcon = document.getElementById('mode-icon');
+
+        function syncModeIcon() {
+          var current = document.documentElement.getAttribute('data-mode') || 'light';
+          if (modeIcon) modeIcon.textContent = current === 'dark' ? '🌙' : '☀️';
+        }
+        syncModeIcon();
+
+        if (modeBtn) {
+          modeBtn.addEventListener('click', function () {
+            var current = document.documentElement.getAttribute('data-mode') || 'light';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-mode', next);
+            localStorage.setItem('hada-color-mode', next);
+            syncModeIcon();
+          });
+        }
+
+        if (window.matchMedia) {
+          window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) {
+            if (!localStorage.getItem('hada-color-mode')) {
+              document.documentElement.setAttribute('data-mode', e.matches ? 'dark' : 'light');
+              syncModeIcon();
+            }
+          });
+        }
+
+        /* 2. Copy code button delegation */
+        document.addEventListener('click', function (e) {
+          var btn = e.target.closest && e.target.closest('[data-copy-code]');
+          if (!btn) return;
+          var win = btn.closest('.code-window');
+          var codeEl = win && win.querySelector('pre code');
+          if (!codeEl) return;
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText(codeEl.innerText);
+          }
+          btn.textContent = 'Copied ✓';
+          setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+        });
+
+        /* 3. Spotlight Cmd+K Search (Pagefind full-text in prod + /search-index.json fallback in dev) */
+        var modal = document.getElementById('search-modal');
+        var input = document.getElementById('search-input');
+        var resultsEl = document.getElementById('search-results');
+        var openBtn = document.getElementById('open-search-btn');
+        var pagefind = null;
+        var pagefindTried = false;
+        var fallbackIndex = null;
+        var selectedIdx = 0;
+
+        async function ensureSearchReady() {
+          if (!pagefindTried) {
+            pagefindTried = true;
+            try {
+              pagefind = await import('/pagefind/pagefind.js');
+              await pagefind.init();
+            } catch (_) {
+              pagefind = null;
+            }
+          }
+          if (!fallbackIndex) {
+            try {
+              var res = await fetch('/search-index.json');
+              if (res.ok) fallbackIndex = await res.json();
+            } catch (_) {
+              fallbackIndex = [];
+            }
+          }
+        }
+
+        function escapeHtml(str) {
+          return String(str).replace(/[&<>"']/g, function (c) {
+            return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+          });
+        }
+
+        async function runSearch(query) {
+          var q = query.trim();
+          selectedIdx = 0;
+
+          if (!q) {
+            var recent = (fallbackIndex || []).slice(0, 8);
+            renderItems(recent.map(function (p) {
+              return {
+                url: p.url,
+                title: p.title,
+                excerpt: p.description,
+                meta: p.date + ' · ' + p.category + ' · ' + p.words,
+              };
+            }));
+            return;
+          }
+
+          if (pagefind) {
+            try {
+              var search = await pagefind.search(q);
+              var data = await Promise.all(search.results.slice(0, 12).map(function (r) { return r.data(); }));
+              if (data.length) {
+                renderItems(data.map(function (d) {
+                  return {
+                    url: d.url,
+                    title: (d.meta && d.meta.title) || d.url,
+                    excerptHtml: d.excerpt,
+                    meta: (d.meta && d.meta.date ? d.meta.date + ' · ' : '') + ((d.meta && d.meta.category) || '全文匹配'),
+                  };
+                }));
+                return;
+              }
+            } catch (_) {}
+          }
+
+          var kw = q.toLowerCase();
+          var hits = (fallbackIndex || []).filter(function (p) {
+            return (
+              p.title.toLowerCase().includes(kw) ||
+              p.description.toLowerCase().includes(kw) ||
+              p.category.toLowerCase().includes(kw) ||
+              (p.tags || []).some(function (t) { return t.toLowerCase().includes(kw); })
+            );
+          }).slice(0, 12);
+
+          renderItems(hits.map(function (p) {
+            return {
+              url: p.url,
+              title: p.title,
+              excerpt: p.description,
+              meta: p.date + ' · ' + p.category + ' · ' + p.words,
+            };
+          }), q);
+        }
+
+        function renderItems(items, query) {
+          if (!resultsEl) return;
+          if (!items.length) {
+            resultsEl.innerHTML = '<div class="search-empty">未找到匹配「' + escapeHtml(query || '') + '」的内容</div>';
+            return;
+          }
+          resultsEl.innerHTML = items.map(function (item, idx) {
+            var excerptBlock = item.excerptHtml
+              ? '<div class="search-item-excerpt">' + item.excerptHtml + '</div>'
+              : item.excerpt
+                ? '<div class="search-item-excerpt">' + escapeHtml(item.excerpt) + '</div>'
+                : '';
+            return (
+              '<a class="search-item' + (idx === 0 ? ' selected' : '') + '" href="' + escapeHtml(item.url) + '">' +
+                '<div class="search-item-title">' + escapeHtml(item.title) + '</div>' +
+                excerptBlock +
+                '<div class="search-item-meta"><span>' + escapeHtml(item.meta) + '</span></div>' +
+              '</a>'
+            );
+          }).join('');
+        }
+
+        async function openSearch() {
+          if (!modal || !input) return;
+          modal.classList.add('open');
+          input.value = '';
+          input.focus();
+          await ensureSearchReady();
+          runSearch('');
+        }
+
+        function closeSearch() {
+          if (modal) modal.classList.remove('open');
+        }
+
+        if (openBtn) openBtn.addEventListener('click', openSearch);
+        if (modal) {
+          modal.addEventListener('click', function (e) {
+            if (e.target === modal) closeSearch();
+          });
+        }
+        if (input) {
+          var timer = null;
+          input.addEventListener('input', function (e) {
+            clearTimeout(timer);
+            timer = setTimeout(function () { runSearch(e.target.value); }, 100);
+          });
+        }
+
+        document.addEventListener('keydown', function (e) {
+          if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+            e.preventDefault();
+            if (modal && modal.classList.contains('open')) closeSearch();
+            else openSearch();
+            return;
+          }
+          if (!modal || !modal.classList.contains('open')) return;
+          if (e.key === 'Escape') {
+            closeSearch();
+            return;
+          }
+          var links = resultsEl ? Array.from(resultsEl.querySelectorAll('.search-item')) : [];
+          if (!links.length) return;
+          if (e.key === 'ArrowDown') {
+            e.preventDefault();
+            selectedIdx = (selectedIdx + 1) % links.length;
+            links.forEach(function (el, i) { el.classList.toggle('selected', i === selectedIdx); });
+            links[selectedIdx].scrollIntoView({ block: 'nearest' });
+          } else if (e.key === 'ArrowUp') {
+            e.preventDefault();
+            selectedIdx = (selectedIdx - 1 + links.length) % links.length;
+            links.forEach(function (el, i) { el.classList.toggle('selected', i === selectedIdx); });
+            links[selectedIdx].scrollIntoView({ block: 'nearest' });
+          } else if (e.key === 'Enter') {
+            e.preventDefault();
+            links[selectedIdx].click();
+          }
+        });
+      })();
+    </script> </body> </html>

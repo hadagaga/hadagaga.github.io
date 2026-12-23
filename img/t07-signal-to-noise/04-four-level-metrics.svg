@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420">
+  <rect width="920" height="420" rx="16" fill="#faf8f4" stroke="#e2d9cc" stroke-width="1.5"/>
+
+  <text x="460" y="38" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="16" font-weight="600" fill="#2d4e73">从「数 Token」到「固定模型消融」：四层度量框架</text>
+
+  <!-- 层 1 -->
+  <rect x="44" y="64" width="832" height="68" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5"/>
+  <text x="70" y="92" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="600" fill="#2d4e73">第一层 · 前置诊断（压缩率 / 事实送达率 / 证据占比）</text>
+  <text x="70" y="114" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#637384">能查：日志是否冗余、必需事实是否送达 ｜ 不能判：模型有没有真正用上它们</text>
+
+  <!-- 向下箭头 1 -->
+  <line x1="460" y1="132" x2="460" y2="152" stroke="#637384" stroke-width="1.6"/>
+  <polygon points="455,148 460,156 465,148" fill="#637384"/>
+
+  <!-- 层 2 -->
+  <rect x="44" y="156" width="832" height="68" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5"/>
+  <text x="70" y="184" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="600" fill="#2d4e73">第二层 · 香农信息增益（信息熵 / 互信息 / 条件互信息）</text>
+  <text x="70" y="206" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#637384">能查：新增内容是否消除目标不确定性 ｜ 局限：忽略模型算力约束，整理与摘要被打零分</text>
+
+  <!-- 向下箭头 2 -->
+  <line x1="460" y1="224" x2="460" y2="244" stroke="#637384" stroke-width="1.6"/>
+  <polygon points="455,240 460,248 465,240" fill="#637384"/>
+
+  <!-- 层 3 -->
+  <rect x="44" y="248" width="832" height="68" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.6"/>
+  <text x="70" y="276" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="600" fill="#196858">第三层 · 计算受限下的可用信息（Predictive V-Information）</text>
+  <text x="70" y="298" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#637384">理论背书：解释为何不增新事实的摘要/索引仍能提升可用信息 ｜ 局限：需对整个预测器族求最优</text>
+
+  <!-- 向下箭头 3 -->
+  <line x1="460" y1="316" x2="460" y2="336" stroke="#984919" stroke-width="1.6"/>
+  <polygon points="455,332 460,340 465,332" fill="#984919"/>
+
+  <!-- 层 4 -->
+  <rect x="44" y="340" width="832" height="64" rx="12" fill="#ffefdf" stroke="#ebc7a5" stroke-width="1.8"/>
+  <text x="70" y="366" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="600" fill="#984919">第四层 · 固定 Model 的离线与消融评估（对数似然增益 / 控制变量消融）</text>
+  <text x="70" y="388" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#637384">工程落点：直接比较两版 Harness 对固定模型的任务增益与代价 ｜ 仍无法事前替代在线决策</text>
+</svg>

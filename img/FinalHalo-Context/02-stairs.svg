@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 432" width="800" height="432" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" role="img" aria-label="怎么走，取决于地图上有什么"><title>怎么走，取决于地图上有什么</title><defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1L8 5L1 9" stroke="#50667b" stroke-width="1.6" fill="none"/></marker></defs>
+<rect x="1" y="1" width="798" height="430" rx="22" stroke="#dce6eb" fill="#f7fafb" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="26" y="24" width="60" height="43" rx="11" stroke="#087e74" fill="#087e74" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="56" y="54" fill="#ffffff" font-size="23" text-anchor="middle" font-weight="700">02</text>
+<text x="105" y="56" fill="#142b3d" font-size="29" text-anchor="start" font-weight="700">怎么走，取决于地图上有什么</text>
+<text x="205" y="118" fill="#142b3d" font-size="26" text-anchor="middle" font-weight="700">只画平面</text>
+<path d="M68 258v76" stroke="#b9cad4" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<path d="M133 258v76" stroke="#b9cad4" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<path d="M198 258v76" stroke="#b9cad4" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<path d="M263 258v76" stroke="#b9cad4" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<path d="M328 258v76" stroke="#b9cad4" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<path d="M68 258h260" stroke="#b9cad4" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<path d="M68 296h260" stroke="#b9cad4" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<path d="M68 334h260" stroke="#b9cad4" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<circle cx="68" cy="258" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="68" cy="296" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="68" cy="334" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="133" cy="258" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="133" cy="296" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="133" cy="334" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="198" cy="258" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="198" cy="296" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="198" cy="334" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="263" cy="258" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="263" cy="296" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="263" cy="334" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="328" cy="258" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="328" cy="296" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="328" cy="334" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="68" cy="334" r="10" stroke="#087e74" stroke-width="3" fill="#087e74"/>
+<path d="M68 334v-38h130v-38" stroke="#087e74" fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<circle cx="198" cy="258" r="9" stroke="#087e74" stroke-width="3" fill="#087e74"/>
+<text x="68" y="371" fill="#50667b" font-size="20" text-anchor="middle" font-weight="500">起点</text>
+<text x="595" y="118" fill="#142b3d" font-size="26" text-anchor="middle" font-weight="700">把楼梯也画出来</text>
+<path d="M458 258v76" stroke="#b9cad4" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<path d="M523 258v76" stroke="#b9cad4" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<path d="M588 258v76" stroke="#b9cad4" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<path d="M653 258v76" stroke="#b9cad4" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<path d="M718 258v76" stroke="#b9cad4" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<path d="M458 258h260" stroke="#b9cad4" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<path d="M458 296h260" stroke="#b9cad4" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<path d="M458 334h260" stroke="#b9cad4" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<circle cx="458" cy="258" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="458" cy="296" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="458" cy="334" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="523" cy="258" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="523" cy="296" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="523" cy="334" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="588" cy="258" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="588" cy="296" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="588" cy="334" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="653" cy="258" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="653" cy="296" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="653" cy="334" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="718" cy="258" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="718" cy="296" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="718" cy="334" r="5" stroke="#9dafbc" stroke-width="3" fill="#9dafbc"/>
+<circle cx="458" cy="334" r="10" stroke="#087e74" stroke-width="3" fill="#087e74"/>
+<path d="M458 334v-38h130v-38" stroke="#087e74" fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<circle cx="588" cy="258" r="9" stroke="#087e74" stroke-width="3" fill="#087e74"/>
+<text x="458" y="371" fill="#50667b" font-size="20" text-anchor="middle" font-weight="500">起点</text>
+<path d="M400 100V400" stroke="#dce6eb" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<path d="M68 177h260" stroke="#b9cad4" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 7" />
+<circle cx="328" cy="177" r="11" stroke="#087e74" stroke-width="3" fill="#ffffff"/>
+<text x="328" y="150" fill="#087e74" font-size="21" text-anchor="middle" font-weight="500">出口</text>
+<path d="M458 177h260" stroke="#b9cad4" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 7" />
+<circle cx="718" cy="177" r="11" stroke="#087e74" stroke-width="3" fill="#ffffff"/>
+<text x="718" y="150" fill="#087e74" font-size="21" text-anchor="middle" font-weight="500">出口</text>
+<text x="118" y="214" fill="#50667b" font-size="21" text-anchor="middle" font-weight="500">二楼不可达</text>
+<path d="M588 258v-20h14v-20h14v-20h14v-21h74" stroke="#087e74" fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<text x="685" y="226" fill="#087e74" font-size="22" text-anchor="middle" font-weight="600">楼梯</text>
+<text x="205" y="405" fill="#50667b" font-size="22" text-anchor="middle" font-weight="500">遍历完一楼也没用</text>
+<text x="595" y="405" fill="#50667b" font-size="22" text-anchor="middle" font-weight="500">多了一种可用的动作</text>
+</svg>

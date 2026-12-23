@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 515" width="800" height="515" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" role="img" aria-label="两种搜索视角"><title>两种搜索视角</title><defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1L8 5L1 9" stroke="#50667b" stroke-width="1.6" fill="none"/></marker></defs>
+<rect x="1" y="1" width="798" height="513" rx="22" stroke="#dce6eb" fill="#f7fafb" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="26" y="24" width="60" height="43" rx="11" stroke="#087e74" fill="#087e74" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="56" y="54" fill="#ffffff" font-size="23" text-anchor="middle" font-weight="700">01</text>
+<text x="105" y="56" fill="#142b3d" font-size="29" text-anchor="start" font-weight="700">两种搜索视角</text>
+<text x="205" y="116" fill="#142b3d" font-size="30" text-anchor="middle" font-weight="700">Cairn</text>
+<text x="205" y="153" fill="#087e74" font-size="25" text-anchor="middle" font-weight="700">图搜索</text>
+<text x="595" y="116" fill="#142b3d" font-size="30" text-anchor="middle" font-weight="700">sapper-v2</text>
+<text x="595" y="153" fill="#087e74" font-size="25" text-anchor="middle" font-weight="700">分层搜索</text>
+<path d="M400 95V480" stroke="#dce6eb" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<path d="M205 200L122 275L61 367" stroke="#9badbc" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<path d="M122 275L178 367L205 435" stroke="#9badbc" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<path d="M205 200L288 275L236 367L205 435" stroke="#9badbc" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<path d="M288 275L347 367" stroke="#9badbc" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<circle cx="61" cy="367" r="13" stroke="#50667b" stroke-width="3" fill="#50667b"/>
+<circle cx="288" cy="275" r="13" stroke="#50667b" stroke-width="3" fill="#50667b"/>
+<circle cx="236" cy="367" r="13" stroke="#50667b" stroke-width="3" fill="#50667b"/>
+<circle cx="347" cy="367" r="13" stroke="#50667b" stroke-width="3" fill="#50667b"/>
+<path d="M205 200L122 275L178 367L205 435" stroke="#087e74" fill="none" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<circle cx="205" cy="200" r="14" stroke="#087e74" stroke-width="3" fill="#087e74"/>
+<circle cx="122" cy="275" r="14" stroke="#087e74" stroke-width="3" fill="#087e74"/>
+<circle cx="178" cy="367" r="14" stroke="#087e74" stroke-width="3" fill="#087e74"/>
+<circle cx="205" cy="435" r="13" stroke="#087e74" stroke-width="3" fill="#ffffff"/>
+<rect x="460" y="178" width="270" height="69" rx="13" stroke="#b9cad4" fill="#ffffff" stroke-width="1.6" stroke-dasharray="6 6"/>
+<text x="650" y="221" fill="#142b3d" font-size="23" text-anchor="middle" font-weight="600">分派方向</text>
+<path d="M520 196L486 227" stroke="#50667b" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<circle cx="486" cy="227" r="6" stroke="#50667b" stroke-width="3" fill="#50667b"/>
+<path d="M520 196L554 227" stroke="#50667b" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<circle cx="554" cy="227" r="6" stroke="#50667b" stroke-width="3" fill="#50667b"/>
+<circle cx="520" cy="196" r="7" stroke="#087e74" stroke-width="3" fill="#087e74"/>
+<path d="M595 250L595 271" stroke="#50667b" fill="none" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" marker-end="url(#arr)"/>
+<rect x="442" y="275" width="306" height="69" rx="13" stroke="#b9cad4" fill="#ffffff" stroke-width="1.6" stroke-dasharray="6 6"/>
+<text x="650" y="318" fill="#142b3d" font-size="23" text-anchor="middle" font-weight="600">并行调查</text>
+<path d="M520 293L486 324" stroke="#50667b" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<circle cx="486" cy="324" r="6" stroke="#50667b" stroke-width="3" fill="#50667b"/>
+<path d="M520 293L520 324" stroke="#50667b" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<circle cx="520" cy="324" r="6" stroke="#50667b" stroke-width="3" fill="#50667b"/>
+<path d="M520 293L554 324" stroke="#50667b" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<circle cx="554" cy="324" r="6" stroke="#50667b" stroke-width="3" fill="#50667b"/>
+<circle cx="520" cy="293" r="7" stroke="#087e74" stroke-width="3" fill="#087e74"/>
+<path d="M595 347L595 368" stroke="#50667b" fill="none" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" marker-end="url(#arr)"/>
+<rect x="424" y="372" width="342" height="69" rx="13" stroke="#b9cad4" fill="#ffffff" stroke-width="1.6" stroke-dasharray="6 6"/>
+<text x="650" y="415" fill="#142b3d" font-size="23" text-anchor="middle" font-weight="600">查阅证据</text>
+<rect x="474" y="382" width="76" height="12" rx="3" stroke="#087e74" fill="#e3f5f1" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M483 388h19" stroke="#087e74" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<rect x="481" y="399" width="76" height="12" rx="3" stroke="#087e74" fill="#eaf1fb" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M490 405h29" stroke="#087e74" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<rect x="488" y="416" width="76" height="12" rx="3" stroke="#087e74" fill="#ffffff" stroke-width="1.6" stroke-dasharray="none"/>
+<path d="M497 422h39" stroke="#087e74" fill="none" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" />
+<text x="205" y="486" fill="#50667b" font-size="23" text-anchor="middle" font-weight="500">依据事实，继续探索</text>
+<text x="595" y="486" fill="#50667b" font-size="23" text-anchor="middle" font-weight="500">分层协作，按需查证</text>
+</svg>

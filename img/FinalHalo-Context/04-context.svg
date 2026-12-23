@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 484" width="800" height="484" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" role="img" aria-label="保存、可见与回读"><title>保存、可见与回读</title><defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M1 1L8 5L1 9" stroke="#50667b" stroke-width="1.6" fill="none"/></marker></defs>
+<rect x="1" y="1" width="798" height="482" rx="22" stroke="#dce6eb" fill="#f7fafb" stroke-width="1.6" stroke-dasharray="none"/>
+<rect x="26" y="24" width="60" height="43" rx="11" stroke="#087e74" fill="#087e74" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="56" y="54" fill="#ffffff" font-size="23" text-anchor="middle" font-weight="700">04</text>
+<text x="105" y="56" fill="#142b3d" font-size="29" text-anchor="start" font-weight="700">保存、可见与回读</text>
+<text x="28" y="136" fill="#50667b" font-size="23" text-anchor="start" font-weight="700">首次送达</text>
+<text x="28" y="256" fill="#50667b" font-size="23" text-anchor="start" font-weight="700">折叠以后</text>
+<text x="28" y="376" fill="#50667b" font-size="23" text-anchor="start" font-weight="700">主动回读</text>
+<rect x="172" y="97" width="123" height="60" rx="10" stroke="#b9cad4" fill="#ffffff" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="233.5" y="135.05" fill="#142b3d" font-size="23" text-anchor="middle" font-weight="600">问题</text>
+<rect x="304" y="97" width="176" height="60" rx="10" stroke="#087e74" fill="#e3f5f1" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="392.0" y="135.05" fill="#087e74" font-size="23" text-anchor="middle" font-weight="600">工具原文</text>
+<rect x="489" y="97" width="274" height="60" rx="10" stroke="#b9cad4" fill="#ffffff" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="626.0" y="135.05" fill="#142b3d" font-size="23" text-anchor="middle" font-weight="600">后续工作</text>
+<rect x="172" y="217" width="123" height="60" rx="10" stroke="#b9cad4" fill="#ffffff" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="233.5" y="255.05" fill="#142b3d" font-size="23" text-anchor="middle" font-weight="600">问题</text>
+<rect x="304" y="217" width="176" height="60" rx="10" stroke="#315e98" fill="#eaf1fb" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="392.0" y="255.05" fill="#315e98" font-size="23" text-anchor="middle" font-weight="600">索引 #37</text>
+<rect x="489" y="217" width="274" height="60" rx="10" stroke="#b9cad4" fill="#ffffff" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="626.0" y="255.05" fill="#142b3d" font-size="23" text-anchor="middle" font-weight="600">后续工作</text>
+<rect x="172" y="337" width="248" height="60" rx="10" stroke="#b9cad4" fill="#ffffff" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="296.0" y="375.05" fill="#142b3d" font-size="23" text-anchor="middle" font-weight="600">保留原有消息</text>
+<rect x="430" y="337" width="146" height="60" rx="10" stroke="#315e98" fill="#eaf1fb" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="503.0" y="375.05" fill="#315e98" font-size="23" text-anchor="middle" font-weight="600">查 #37</text>
+<rect x="586" y="337" width="177" height="60" rx="10" stroke="#087e74" fill="#e3f5f1" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="674.5" y="375.05" fill="#087e74" font-size="23" text-anchor="middle" font-weight="600">工具原文</text>
+<path d="M392 166L392 208" stroke="#50667b" fill="none" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" marker-end="url(#arr)"/>
+<path d="M392 285V306H503V329" stroke="#50667b" fill="none" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="none" marker-end="url(#arr)"/>
+<text x="400" y="454" fill="#087e74" font-size="23" text-anchor="middle" font-weight="600">数据库始终保存着第 37 条记录，变化的是本次请求。</text>
+</svg>

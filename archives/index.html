@@ -1,237 +1,225 @@
-<!DOCTYPE html><html lang="zh-CN" data-theme="light"><head><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width, initial-scale=1.0,viewport-fit=cover"><title>归档 | hada的个人博客</title><meta name="author" content="hada"><meta name="copyright" content="hada"><meta name="format-detection" content="telephone=no"><meta name="theme-color" content="#ffffff"><meta name="description" content="hada的个人博客网站">
-<meta property="og:type" content="website">
-<meta property="og:title" content="归档">
-<meta property="og:url" content="http://hadagaga.github.io/archives/index.html">
-<meta property="og:site_name" content="hada的个人博客">
-<meta property="og:description" content="hada的个人博客网站">
-<meta property="og:locale" content="zh_CN">
-<meta property="og:image" content="http://hadagaga.github.io/img/headimg.jpg">
-<meta property="article:author" content="hada">
-<meta property="article:tag" content="hada">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="http://hadagaga.github.io/img/headimg.jpg"><link rel="shortcut icon" href="/img/favico.ico"><link rel="canonical" href="http://hadagaga.github.io/archives/index.html"><link rel="preconnect" href="//cdn.jsdelivr.net"/><link rel="preconnect" href="//busuanzi.ibruce.info"/><link rel="stylesheet" href="/css/index.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css"><script>
-    (() => {
-      
-    const saveToLocal = {
-      set: (key, value, ttl) => {
-        if (!ttl) return
-        const expiry = Date.now() + ttl * 86400000
-        localStorage.setItem(key, JSON.stringify({ value, expiry }))
-      },
-      get: key => {
-        const itemStr = localStorage.getItem(key)
-        if (!itemStr) return undefined
-        const { value, expiry } = JSON.parse(itemStr)
-        if (Date.now() > expiry) {
-          localStorage.removeItem(key)
-          return undefined
-        }
-        return value
-      }
-    }
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>归档 · hada 的个人博客</title><meta name="description" content="按时间线归档浏览全部文章。"><meta name="author" content="hada"><link rel="canonical" href="https://hada.asia/archives/"><link rel="icon" type="image/jpeg" href="/img/avatar.jpg"><link rel="apple-touch-icon" href="/img/avatar.jpg"><link rel="alternate" type="application/rss+xml" title="hada 的个人博客" href="/rss.xml"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:title" content="归档 · hada 的个人博客"><meta property="og:description" content="按时间线归档浏览全部文章。"><meta property="og:url" content="https://hada.asia/archives/"><meta property="og:site_name" content="hada 的个人博客"><!-- Prevent flash of incorrect color scheme: follow system by default + remember user override --><script>
+      (function () {
+        var saved = localStorage.getItem('hada-color-mode');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var mode = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-mode', mode);
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.Bay5WVyz.css"></head> <body>  <header class="topbar"> <div class="topbar-inner"> <a class="brand" href="/"> <img class="brand-avatar" src="/img/avatar.jpg" alt="hada" width="26" height="26"> <span>hada</span> <span class="brand-domain">hada.asia</span> </a> <nav class="nav-links" aria-label="主导航"> <a class="nav-link" href="/">首页</a> <a class="nav-link active" href="/archives/">归档</a> <a class="nav-link" href="/categories/">分类</a> <a class="nav-link" href="/tags/">标签</a> </nav> <div class="nav-actions"> <button type="button" class="search-trigger" id="open-search-btn" aria-label="站内搜索"> <span class="search-trigger-text">搜索文章…</span> <span class="kbd">⌘K</span> </button> <a class="icon-btn" href="/rss.xml" title="RSS 订阅" aria-label="RSS 订阅"> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M4 11a9 9 0 0 1 9 9"></path> <path d="M4 4a16 16 0 0 1 16 16"></path> <circle cx="5" cy="19" r="1"></circle> </svg> </a> <button type="button" class="icon-btn" id="mode-toggle-btn" title="切换浅色/深色模式" aria-label="切换深浅色模式"> <span id="mode-icon">☀️</span> </button> </div> </div> </header> <main>  <div class="page-wrap"> <section class="hero" style="margin-bottom: 34px; padding-bottom: 24px;"> <h1>文章归档</h1> <p class="hero-desc">
+共收录 <strong>30</strong> 篇正式文章，累计约 <strong>11.7 万字</strong>。
+</p> </section> <div class="year-group"> <div class="year-heading"> <span>2026</span> <span>6 篇</span> </div> <a class="post-row" href="/2026/12/22/GPT-Ada发布，AI飞轮已启动？当AI比我们更善于思考，我们为什么还要思考？/"> <span class="post-date">12-22</span> <span class="post-title-cell">GPT-Ada 发布，AI 飞轮已启动？当 AI 比我们更善于思考，我们为什么还要思考？</span> <span class="post-meta-right"> <span class="cat-mini">AI Agent</span> <span>2,618 字</span> </span> </a><a class="post-row" href="/2026/12/18/探寻Agent的本质——Cairn与sapper-v2的底层分析/"> <span class="post-date">12-18</span> <span class="post-title-cell">探寻 Agent 的本质——Cairn 与 sapper-v2 的底层分析</span> <span class="post-meta-right"> <span class="cat-mini">AI Agent</span> <span>4.0 万字</span> </span> </a><a class="post-row" href="/2026/12/10/关于实际问题解答中，Agent上下文管理和设计的一些思考/"> <span class="post-date">12-10</span> <span class="post-title-cell">关于实际问题解答中，Agent 上下文管理和设计的一些思考</span> <span class="post-meta-right"> <span class="cat-mini">AI Agent</span> <span>1.7 万字</span> </span> </a><a class="post-row" href="/2026/11/25/证据缺口-Agent下一步该查什么/"> <span class="post-date">11-25</span> <span class="post-title-cell">证据缺口：Agent 下一步该查什么</span> <span class="post-meta-right"> <span class="cat-mini">AI Agent</span> <span>4,689 字</span> </span> </a><a class="post-row" href="/2026/11/11/关于Cairn及ARTEX——谈谈我自己的一些思考/"> <span class="post-date">11-11</span> <span class="post-title-cell">基于对 Cairn 和 ARTEX 的分析，谈谈我的一些思考</span> <span class="post-meta-right"> <span class="cat-mini">AI Agent</span> <span>8,910 字</span> </span> </a><a class="post-row" href="/2026/03/25/CyberStrikeLab_PT-1/"> <span class="post-date">03-25</span> <span class="post-title-cell">CyberStrikeLab PT-1</span> <span class="post-meta-right"> <span class="cat-mini">靶场学习记录</span> <span>857 字</span> </span> </a> </div><div class="year-group"> <div class="year-heading"> <span>2025</span> <span>14 篇</span> </div> <a class="post-row" href="/2025/08/03/JavaCC链3/"> <span class="post-date">08-03</span> <span class="post-title-cell">Java反序列化CC链3</span> <span class="post-meta-right"> <span class="cat-mini">漏洞学习记录</span> <span>1,838 字</span> </span> </a><a class="post-row" href="/2025/07/23/类的动态加载/"> <span class="post-date">07-23</span> <span class="post-title-cell">类的动态加载</span> <span class="post-meta-right"> <span class="cat-mini">基础学习记录</span> <span>3,124 字</span> </span> </a><a class="post-row" href="/2025/06/12/Windows权限维持/"> <span class="post-date">06-12</span> <span class="post-title-cell">Windows权限维持</span> <span class="post-meta-right"> <span class="cat-mini">基础学习记录</span> <span>5,939 字</span> </span> </a><a class="post-row" href="/2025/06/07/Windows权限提升/"> <span class="post-date">06-07</span> <span class="post-title-cell">Windows提权</span> <span class="post-meta-right"> <span class="cat-mini">基础学习记录</span> <span>3,583 字</span> </span> </a><a class="post-row" href="/2025/05/24/JavaCC链6/"> <span class="post-date">05-24</span> <span class="post-title-cell">Java反序列化CC链6</span> <span class="post-meta-right"> <span class="cat-mini">漏洞学习记录</span> <span>1,041 字</span> </span> </a><a class="post-row" href="/2025/05/15/JavaCC链1/"> <span class="post-date">05-15</span> <span class="post-title-cell">Java反序列化CC链1</span> <span class="post-meta-right"> <span class="cat-mini">漏洞学习记录</span> <span>1,693 字</span> </span> </a><a class="post-row" href="/2025/04/08/Pydash-set原型链污染漏洞解析/"> <span class="post-date">04-08</span> <span class="post-title-cell">Pydash set原型链污染漏洞解析</span> <span class="post-meta-right"> <span class="cat-mini">漏洞学习记录</span> <span>763 字</span> </span> </a><a class="post-row" href="/2025/04/01/JavaSerialization01/"> <span class="post-date">04-01</span> <span class="post-title-cell">Java反序列化-01</span> <span class="post-meta-right"> <span class="cat-mini">漏洞学习记录</span> <span>1,234 字</span> </span> </a><a class="post-row" href="/2025/03/23/2024-nctf/"> <span class="post-date">03-23</span> <span class="post-title-cell">2024-nctf 个人WP</span> <span class="post-meta-right"> <span class="cat-mini">CTF比赛记录</span> <span>1,019 字</span> </span> </a><a class="post-row" href="/2025/03/03/PHPsstiTwig/"> <span class="post-date">03-03</span> <span class="post-title-cell">PHP模板注入漏洞-Twig篇</span> <span class="post-meta-right"> <span class="cat-mini">漏洞学习记录</span> <span>3,015 字</span> </span> </a><a class="post-row" href="/2025/02/18/SSRF-redis/"> <span class="post-date">02-18</span> <span class="post-title-cell">SSRF-Redis未授权访问利用</span> <span class="post-meta-right"> <span class="cat-mini">漏洞学习记录</span> <span>1,950 字</span> </span> </a><a class="post-row" href="/2025/01/08/JavaXXE/"> <span class="post-date">01-08</span> <span class="post-title-cell">JavaXXE</span> <span class="post-meta-right"> <span class="cat-mini">漏洞学习记录</span> <span>2,179 字</span> </span> </a><a class="post-row" href="/2025/01/04/EasyReport/"> <span class="post-date">01-04</span> <span class="post-title-cell">EasyReport</span> <span class="post-meta-right"> <span class="cat-mini">代码审计记录</span> <span>681 字</span> </span> </a><a class="post-row" href="/2025/01/04/JavaFastJson/"> <span class="post-date">01-04</span> <span class="post-title-cell">Java反序列化-FastJson</span> <span class="post-meta-right"> <span class="cat-mini">漏洞学习记录</span> <span>2,004 字</span> </span> </a> </div><div class="year-group"> <div class="year-heading"> <span>2024</span> <span>10 篇</span> </div> <a class="post-row" href="/2024/12/25/Mini-Tmall/"> <span class="post-date">12-25</span> <span class="post-title-cell">Mini-Tmall</span> <span class="post-meta-right"> <span class="cat-mini">代码审计记录</span> <span>1,042 字</span> </span> </a><a class="post-row" href="/2024/12/18/pythonssti/"> <span class="post-date">12-18</span> <span class="post-title-cell">python模板注入漏洞深度解析，从成因到简单利用，从简单利用到绕过，从回显到盲注</span> <span class="post-meta-right"> <span class="cat-mini">漏洞学习记录</span> <span>2,440 字</span> </span> </a><a class="post-row" href="/2024/12/16/2024-长城杯/"> <span class="post-date">12-16</span> <span class="post-title-cell">第十八届全国大学生信息安全竞赛（创新实践能力赛）暨第二届“长城杯”铁人三项赛（防护赛）个人WP</span> <span class="post-meta-right"> <span class="cat-mini">CTF比赛记录</span> <span>262 字</span> </span> </a><a class="post-row" href="/2024/12/16/wormhole-cms/"> <span class="post-date">12-16</span> <span class="post-title-cell">wormhole-cms</span> <span class="post-meta-right"> <span class="cat-mini">代码审计记录</span> <span>1,521 字</span> </span> </a><a class="post-row" href="/2024/12/10/cs_singlewindow_cms/"> <span class="post-date">12-10</span> <span class="post-title-cell">cs_singlewindow_cms</span> <span class="post-meta-right"> <span class="cat-mini">代码审计记录</span> <span>1,299 字</span> </span> </a><a class="post-row" href="/2024/12/03/JFinalCMS/"> <span class="post-date">12-03</span> <span class="post-title-cell">JFinalCMS</span> <span class="post-meta-right"> <span class="cat-mini">代码审计记录</span> <span>1,643 字</span> </span> </a><a class="post-row" href="/2024/11/28/wetech-cms/"> <span class="post-date">11-28</span> <span class="post-title-cell">wetech-cms</span> <span class="post-meta-right"> <span class="cat-mini">代码审计记录</span> <span>1,704 字</span> </span> </a><a class="post-row" href="/2024/11/25/newbee-mall/"> <span class="post-date">11-25</span> <span class="post-title-cell">newbee-mall</span> <span class="post-meta-right"> <span class="cat-mini">代码审计记录</span> <span>507 字</span> </span> </a><a class="post-row" href="/2024/11/22/oasys-1/"> <span class="post-date">11-22</span> <span class="post-title-cell">oasys-1</span> <span class="post-meta-right"> <span class="cat-mini">代码审计记录</span> <span>1,128 字</span> </span> </a><a class="post-row" href="/2024/11/13/Intelligent-reporting-system/"> <span class="post-date">11-13</span> <span class="post-title-cell">Intelligent reporting system-1</span> <span class="post-meta-right"> <span class="cat-mini">代码审计记录</span> <span>703 字</span> </span> </a> </div> </div>  </main> <footer class="site-footer"> <div class="site-footer-inner"> <span>© 2024–2026 hada · Warm Editorial</span> <div class="footer-links"> <a href="/rss.xml">RSS</a> <a href="/sitemap.xml">Sitemap</a> <a href="https://github.com/hadagaga" target="_blank" rel="noopener noreferrer">GitHub ↗</a> </div> </div> </footer> <!-- Cmd+K Spotlight Search Modal --> <div class="modal-backdrop" id="search-modal" role="dialog" aria-modal="true" aria-label="站内搜索"> <div class="search-modal"> <div class="search-input-wrap"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--text-muted);flex-shrink:0;"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <input type="text" class="search-input" id="search-input" placeholder="全文搜索标题、正文、公式关键词、分类或标签…" autocomplete="off"> <span class="kbd">ESC</span> </div> <div class="search-results" id="search-results"></div> </div> </div> <script>
+      (function () {
+        /* 1. Color mode toggle & system preference listener */
+        var modeBtn = document.getElementById('mode-toggle-btn');
+        var modeIcon = document.getElementById('mode-icon');
 
-    window.btf = {
-      saveToLocal,
-      getScript: (url, attr = {}) => new Promise((resolve, reject) => {
-        const script = document.createElement('script')
-        script.src = url
-        script.async = true
-        Object.entries(attr).forEach(([key, val]) => script.setAttribute(key, val))
-        script.onload = script.onreadystatechange = () => {
-          if (!script.readyState || /loaded|complete/.test(script.readyState)) resolve()
+        function syncModeIcon() {
+          var current = document.documentElement.getAttribute('data-mode') || 'light';
+          if (modeIcon) modeIcon.textContent = current === 'dark' ? '🌙' : '☀️';
         }
-        script.onerror = reject
-        document.head.appendChild(script)
-      }),
-      getCSS: (url, id) => new Promise((resolve, reject) => {
-        const link = document.createElement('link')
-        link.rel = 'stylesheet'
-        link.href = url
-        if (id) link.id = id
-        link.onload = link.onreadystatechange = () => {
-          if (!link.readyState || /loaded|complete/.test(link.readyState)) resolve()
-        }
-        link.onerror = reject
-        document.head.appendChild(link)
-      }),
-      addGlobalFn: (key, fn, name = false, parent = window) => {
-        if (!false && key.startsWith('pjax')) return
-        const globalFn = parent.globalFn || {}
-        globalFn[key] = globalFn[key] || {}
-        globalFn[key][name || Object.keys(globalFn[key]).length] = fn
-        parent.globalFn = globalFn
-      }
-    }
-  
-      
-      const activateDarkMode = () => {
-        document.documentElement.setAttribute('data-theme', 'dark')
-        if (document.querySelector('meta[name="theme-color"]') !== null) {
-          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#0d0d0d')
-        }
-      }
-      const activateLightMode = () => {
-        document.documentElement.setAttribute('data-theme', 'light')
-        if (document.querySelector('meta[name="theme-color"]') !== null) {
-          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#ffffff')
-        }
-      }
+        syncModeIcon();
 
-      btf.activateDarkMode = activateDarkMode
-      btf.activateLightMode = activateLightMode
+        if (modeBtn) {
+          modeBtn.addEventListener('click', function () {
+            var current = document.documentElement.getAttribute('data-mode') || 'light';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-mode', next);
+            localStorage.setItem('hada-color-mode', next);
+            syncModeIcon();
+          });
+        }
 
-      const theme = saveToLocal.get('theme')
-    
-          theme === 'dark' ? activateDarkMode() : theme === 'light' ? activateLightMode() : null
-        
-      
-      const asideStatus = saveToLocal.get('aside-status')
-      if (asideStatus !== undefined) {
-        document.documentElement.classList.toggle('hide-aside', asideStatus === 'hide')
-      }
-    
-      
-    const detectApple = () => {
-      if (/iPad|iPhone|iPod|Macintosh/.test(navigator.userAgent)) {
-        document.documentElement.classList.add('apple')
-      }
-    }
-    detectApple()
-  
-    })()
-  </script><script>const GLOBAL_CONFIG = {
-  root: '/',
-  algolia: undefined,
-  localSearch: undefined,
-  translate: {"defaultEncoding":2,"translateDelay":0,"msgToTraditionalChinese":"繁","msgToSimplifiedChinese":"簡"},
-  highlight: {"plugin":"highlight.js","highlightCopy":true,"highlightLang":true,"highlightHeightLimit":false,"highlightFullpage":false,"highlightMacStyle":false},
-  copy: {
-    success: '复制成功',
-    error: '复制失败',
-    noSupport: '浏览器不支持'
-  },
-  relativeDate: {
-    homepage: false,
-    post: false
-  },
-  runtime: '',
-  dateSuffix: {
-    just: '刚刚',
-    min: '分钟前',
-    hour: '小时前',
-    day: '天前',
-    month: '个月前'
-  },
-  copyright: undefined,
-  lightbox: 'null',
-  Snackbar: undefined,
-  infinitegrid: {
-    js: 'https://cdn.jsdelivr.net/npm/@egjs/infinitegrid/dist/infinitegrid.min.js',
-    buttonText: '加载更多'
-  },
-  isPhotoFigcaption: false,
-  islazyloadPlugin: false,
-  isAnchor: false,
-  percent: {
-    toc: true,
-    rightside: false,
-  },
-  autoDarkmode: false
-}</script><script id="config-diff">var GLOBAL_CONFIG_SITE = {
-  title: '归档',
-  isHighlightShrink: false,
-  isToc: false,
-  pageType: 'archive'
-}</script><meta name="generator" content="Hexo 7.3.0"></head><body><div id="web_bg" style="background-image: url(/img/background.png);"></div><div id="sidebar"><div id="menu-mask"></div><div id="sidebar-menus"><div class="avatar-img text-center"><img src="/img/headimg.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="site-data text-center"><a href="/archives/"><div class="headline">文章</div><div class="length-num">29</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">24</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">7</div></a></div><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div></div></div></div><div class="page" id="body-wrap"><header class="not-home-page" id="page-header" style="background-image: url(/img/banner.webp);"><nav id="nav"><span id="blog-info"><a class="nav-site-title" href="/"><img class="site-icon" src="/img/headimg.jpg" alt="Logo"><span class="site-name">hada的个人博客</span></a></span><div id="menus"><div class="menus_items"><div class="menus_item"><a class="site-page" href="/"><i class="fa-fw fas fa-home"></i><span> 首页</span></a></div><div class="menus_item"><a class="site-page" href="/archives/"><i class="fa-fw fas fa-archive"></i><span> 归档</span></a></div><div class="menus_item"><a class="site-page" href="/tags/"><i class="fa-fw fas fa-tags"></i><span> 标签</span></a></div><div class="menus_item"><a class="site-page" href="/categories/"><i class="fa-fw fas fa-folder-open"></i><span> 分类</span></a></div></div><div id="toggle-menu"><span class="site-page"><i class="fas fa-bars fa-fw"></i></span></div></div></nav><div id="page-site-info"><h1 id="site-title">归档</h1></div></header><main class="layout" id="content-inner"><div id="archive"><div class="article-sort-title">全部文章 - 29</div><div class="article-sort"><div class="article-sort-item year">2026</div><div class="article-sort-item"><a class="article-sort-item-img" href="/2026/12/18/%E6%8E%A2%E5%AF%BBAgent%E7%9A%84%E6%9C%AC%E8%B4%A8%E2%80%94%E2%80%94Cairn%E4%B8%8Esapper-v2%E7%9A%84%E5%BA%95%E5%B1%82%E5%88%86%E6%9E%90/" title="探寻 Agent 的本质——Cairn 与 sapper-v2 的底层分析"><img src="/img/agent-essence/cover.png" alt="探寻 Agent 的本质——Cairn 与 sapper-v2 的底层分析" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2026-12-18T07:33:05.000Z" title="发表于 2026-12-18 15:33:05">2026-12-18</time></div><a class="article-sort-item-title" href="/2026/12/18/%E6%8E%A2%E5%AF%BBAgent%E7%9A%84%E6%9C%AC%E8%B4%A8%E2%80%94%E2%80%94Cairn%E4%B8%8Esapper-v2%E7%9A%84%E5%BA%95%E5%B1%82%E5%88%86%E6%9E%90/" title="探寻 Agent 的本质——Cairn 与 sapper-v2 的底层分析">探寻 Agent 的本质——Cairn 与 sapper-v2 的底层分析</a></div></div><div class="article-sort-item"><a class="article-sort-item-img" href="/2026/12/10/%E5%85%B3%E4%BA%8E%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94%E4%B8%AD%EF%BC%8CAgent%E4%B8%8A%E4%B8%8B%E6%96%87%E7%AE%A1%E7%90%86%E5%92%8C%E8%AE%BE%E8%AE%A1%E7%9A%84%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/" title="关于实际问题解答中，Agent 上下文管理和设计的一些思考"><img src="/img/agent-context-management/cover.png" alt="关于实际问题解答中，Agent 上下文管理和设计的一些思考" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2026-12-10T05:20:00.000Z" title="发表于 2026-12-10 13:20:00">2026-12-10</time></div><a class="article-sort-item-title" href="/2026/12/10/%E5%85%B3%E4%BA%8E%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94%E4%B8%AD%EF%BC%8CAgent%E4%B8%8A%E4%B8%8B%E6%96%87%E7%AE%A1%E7%90%86%E5%92%8C%E8%AE%BE%E8%AE%A1%E7%9A%84%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/" title="关于实际问题解答中，Agent 上下文管理和设计的一些思考">关于实际问题解答中，Agent 上下文管理和设计的一些思考</a></div></div><div class="article-sort-item"><a class="article-sort-item-img" href="/2026/11/25/%E8%AF%81%E6%8D%AE%E7%BC%BA%E5%8F%A3-Agent%E4%B8%8B%E4%B8%80%E6%AD%A5%E8%AF%A5%E6%9F%A5%E4%BB%80%E4%B9%88/" title="证据缺口：Agent 下一步该查什么"><img src="/img/information-evidence/cover.png" alt="证据缺口：Agent 下一步该查什么" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2026-11-24T16:00:00.000Z" title="发表于 2026-11-25 00:00:00">2026-11-25</time></div><a class="article-sort-item-title" href="/2026/11/25/%E8%AF%81%E6%8D%AE%E7%BC%BA%E5%8F%A3-Agent%E4%B8%8B%E4%B8%80%E6%AD%A5%E8%AF%A5%E6%9F%A5%E4%BB%80%E4%B9%88/" title="证据缺口：Agent 下一步该查什么">证据缺口：Agent 下一步该查什么</a></div></div><div class="article-sort-item"><a class="article-sort-item-img" href="/2026/11/11/%E5%85%B3%E4%BA%8ECairn%E5%8F%8AARTEX%E2%80%94%E2%80%94%E8%B0%88%E8%B0%88%E6%88%91%E8%87%AA%E5%B7%B1%E7%9A%84%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/" title="基于对 Cairn 和 ARTEX 的分析，谈谈我的一些思考"><img src="/img/Cairn-ARTEX/cover.png" alt="基于对 Cairn 和 ARTEX 的分析，谈谈我的一些思考" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2026-11-10T16:00:00.000Z" title="发表于 2026-11-11 00:00:00">2026-11-11</time></div><a class="article-sort-item-title" href="/2026/11/11/%E5%85%B3%E4%BA%8ECairn%E5%8F%8AARTEX%E2%80%94%E2%80%94%E8%B0%88%E8%B0%88%E6%88%91%E8%87%AA%E5%B7%B1%E7%9A%84%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/" title="基于对 Cairn 和 ARTEX 的分析，谈谈我的一些思考">基于对 Cairn 和 ARTEX 的分析，谈谈我的一些思考</a></div></div><div class="article-sort-item"><a class="article-sort-item-img" href="/2026/03/25/CyberStrikeLab_PT-1/" title="CyberStrikeLab PT-1"><img src="/img/CyberStrikeLab_PT-1/cover.png" alt="CyberStrikeLab PT-1" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2026-03-24T16:00:00.000Z" title="发表于 2026-03-25 00:00:00">2026-03-25</time></div><a class="article-sort-item-title" href="/2026/03/25/CyberStrikeLab_PT-1/" title="CyberStrikeLab PT-1">CyberStrikeLab PT-1</a></div></div><div class="article-sort-item year">2025</div><div class="article-sort-item"><a class="article-sort-item-img" href="/2025/08/03/JavaCC%E9%93%BE3/" title="Java反序列化CC链3"><img src="/img/JavaCC3/cover.png" alt="Java反序列化CC链3" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2025-08-02T16:00:00.000Z" title="发表于 2025-08-03 00:00:00">2025-08-03</time></div><a class="article-sort-item-title" href="/2025/08/03/JavaCC%E9%93%BE3/" title="Java反序列化CC链3">Java反序列化CC链3</a></div></div><div class="article-sort-item"><a class="article-sort-item-img" href="/2025/07/23/%E7%B1%BB%E7%9A%84%E5%8A%A8%E6%80%81%E5%8A%A0%E8%BD%BD/" title="类的动态加载"><img src="/img/JavaClassLoader/cover.png" alt="类的动态加载" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2025-07-22T16:00:00.000Z" title="发表于 2025-07-23 00:00:00">2025-07-23</time></div><a class="article-sort-item-title" href="/2025/07/23/%E7%B1%BB%E7%9A%84%E5%8A%A8%E6%80%81%E5%8A%A0%E8%BD%BD/" title="类的动态加载">类的动态加载</a></div></div><div class="article-sort-item"><a class="article-sort-item-img" href="/2025/06/12/Windows%E6%9D%83%E9%99%90%E7%BB%B4%E6%8C%81/" title="Windows权限维持"><img src="/img/Windows_Local_Persistence/cover.png" alt="Windows权限维持" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2025-06-11T16:00:00.000Z" title="发表于 2025-06-12 00:00:00">2025-06-12</time></div><a class="article-sort-item-title" href="/2025/06/12/Windows%E6%9D%83%E9%99%90%E7%BB%B4%E6%8C%81/" title="Windows权限维持">Windows权限维持</a></div></div><div class="article-sort-item"><a class="article-sort-item-img" href="/2025/06/07/Windows%E6%9D%83%E9%99%90%E6%8F%90%E5%8D%87/" title="Windows提权"><img src="/img/Windows_privilege_escalation/cover.png" alt="Windows提权" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2025-06-06T16:00:00.000Z" title="发表于 2025-06-07 00:00:00">2025-06-07</time></div><a class="article-sort-item-title" href="/2025/06/07/Windows%E6%9D%83%E9%99%90%E6%8F%90%E5%8D%87/" title="Windows提权">Windows提权</a></div></div><div class="article-sort-item"><a class="article-sort-item-img" href="/2025/05/24/JavaCC%E9%93%BE6/" title="Java反序列化CC链6"><img src="/img/JavaCC6/cover.png" alt="Java反序列化CC链6" onerror="this.onerror=null;this.src='/img/404.jpg'"></a><div class="article-sort-item-info"><div class="article-sort-item-time"><i class="far fa-calendar-alt"></i><time class="post-meta-date-created" datetime="2025-05-23T16:00:00.000Z" title="发表于 2025-05-24 00:00:00">2025-05-24</time></div><a class="article-sort-item-title" href="/2025/05/24/JavaCC%E9%93%BE6/" title="Java反序列化CC链6">Java反序列化CC链6</a></div></div></div><nav id="pagination"><div class="pagination"><span class="page-number current">1</span><a class="page-number" href="/archives/page/2/">2</a><a class="page-number" href="/archives/page/3/">3</a><a class="extend next" rel="next" href="/archives/page/2/"><i class="fas fa-chevron-right fa-fw"></i></a></div></nav></div><div class="aside-content" id="aside-content"><div class="card-widget card-info text-center"><div class="avatar-img"><img src="/img/headimg.jpg" onerror="this.onerror=null;this.src='/img/friend_404.gif'" alt="avatar"/></div><div class="author-info-name">hada</div><div class="author-info-description">hada的个人博客网站</div><div class="site-data"><a href="/archives/"><div class="headline">文章</div><div class="length-num">29</div></a><a href="/tags/"><div class="headline">标签</div><div class="length-num">24</div></a><a href="/categories/"><div class="headline">分类</div><div class="length-num">7</div></a></div><a id="card-info-btn" target="_blank" rel="noopener" href="https://github.com/hadagaga"><i class="fab fa-github"></i><span>Follow Me</span></a><div class="card-info-social-icons"><a class="social-icon" href="https://github.com/hadagaga" target="_blank" title="Github"><i class="fab fa-github" style="color: #24292e;"></i></a></div></div><div class="sticky_layout"><div class="card-widget card-recent-post"><div class="item-headline"><i class="fas fa-history"></i><span>最新文章</span></div><div class="aside-list"><div class="aside-list-item"><a class="thumbnail" href="/2026/12/18/%E6%8E%A2%E5%AF%BBAgent%E7%9A%84%E6%9C%AC%E8%B4%A8%E2%80%94%E2%80%94Cairn%E4%B8%8Esapper-v2%E7%9A%84%E5%BA%95%E5%B1%82%E5%88%86%E6%9E%90/" title="探寻 Agent 的本质——Cairn 与 sapper-v2 的底层分析"><img src="/img/agent-essence/cover.png" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="探寻 Agent 的本质——Cairn 与 sapper-v2 的底层分析"/></a><div class="content"><a class="title" href="/2026/12/18/%E6%8E%A2%E5%AF%BBAgent%E7%9A%84%E6%9C%AC%E8%B4%A8%E2%80%94%E2%80%94Cairn%E4%B8%8Esapper-v2%E7%9A%84%E5%BA%95%E5%B1%82%E5%88%86%E6%9E%90/" title="探寻 Agent 的本质——Cairn 与 sapper-v2 的底层分析">探寻 Agent 的本质——Cairn 与 sapper-v2 的底层分析</a><time datetime="2026-12-18T07:33:05.000Z" title="发表于 2026-12-18 15:33:05">2026-12-18</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/12/10/%E5%85%B3%E4%BA%8E%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94%E4%B8%AD%EF%BC%8CAgent%E4%B8%8A%E4%B8%8B%E6%96%87%E7%AE%A1%E7%90%86%E5%92%8C%E8%AE%BE%E8%AE%A1%E7%9A%84%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/" title="关于实际问题解答中，Agent 上下文管理和设计的一些思考"><img src="/img/agent-context-management/cover.png" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="关于实际问题解答中，Agent 上下文管理和设计的一些思考"/></a><div class="content"><a class="title" href="/2026/12/10/%E5%85%B3%E4%BA%8E%E5%AE%9E%E9%99%85%E9%97%AE%E9%A2%98%E8%A7%A3%E7%AD%94%E4%B8%AD%EF%BC%8CAgent%E4%B8%8A%E4%B8%8B%E6%96%87%E7%AE%A1%E7%90%86%E5%92%8C%E8%AE%BE%E8%AE%A1%E7%9A%84%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/" title="关于实际问题解答中，Agent 上下文管理和设计的一些思考">关于实际问题解答中，Agent 上下文管理和设计的一些思考</a><time datetime="2026-12-10T05:20:00.000Z" title="发表于 2026-12-10 13:20:00">2026-12-10</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/11/25/%E8%AF%81%E6%8D%AE%E7%BC%BA%E5%8F%A3-Agent%E4%B8%8B%E4%B8%80%E6%AD%A5%E8%AF%A5%E6%9F%A5%E4%BB%80%E4%B9%88/" title="证据缺口：Agent 下一步该查什么"><img src="/img/information-evidence/cover.png" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="证据缺口：Agent 下一步该查什么"/></a><div class="content"><a class="title" href="/2026/11/25/%E8%AF%81%E6%8D%AE%E7%BC%BA%E5%8F%A3-Agent%E4%B8%8B%E4%B8%80%E6%AD%A5%E8%AF%A5%E6%9F%A5%E4%BB%80%E4%B9%88/" title="证据缺口：Agent 下一步该查什么">证据缺口：Agent 下一步该查什么</a><time datetime="2026-11-24T16:00:00.000Z" title="发表于 2026-11-25 00:00:00">2026-11-25</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/11/11/%E5%85%B3%E4%BA%8ECairn%E5%8F%8AARTEX%E2%80%94%E2%80%94%E8%B0%88%E8%B0%88%E6%88%91%E8%87%AA%E5%B7%B1%E7%9A%84%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/" title="基于对 Cairn 和 ARTEX 的分析，谈谈我的一些思考"><img src="/img/Cairn-ARTEX/cover.png" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="基于对 Cairn 和 ARTEX 的分析，谈谈我的一些思考"/></a><div class="content"><a class="title" href="/2026/11/11/%E5%85%B3%E4%BA%8ECairn%E5%8F%8AARTEX%E2%80%94%E2%80%94%E8%B0%88%E8%B0%88%E6%88%91%E8%87%AA%E5%B7%B1%E7%9A%84%E4%B8%80%E4%BA%9B%E6%80%9D%E8%80%83/" title="基于对 Cairn 和 ARTEX 的分析，谈谈我的一些思考">基于对 Cairn 和 ARTEX 的分析，谈谈我的一些思考</a><time datetime="2026-11-10T16:00:00.000Z" title="发表于 2026-11-11 00:00:00">2026-11-11</time></div></div><div class="aside-list-item"><a class="thumbnail" href="/2026/03/25/CyberStrikeLab_PT-1/" title="CyberStrikeLab PT-1"><img src="/img/CyberStrikeLab_PT-1/cover.png" onerror="this.onerror=null;this.src='/img/404.jpg'" alt="CyberStrikeLab PT-1"/></a><div class="content"><a class="title" href="/2026/03/25/CyberStrikeLab_PT-1/" title="CyberStrikeLab PT-1">CyberStrikeLab PT-1</a><time datetime="2026-03-24T16:00:00.000Z" title="发表于 2026-03-25 00:00:00">2026-03-25</time></div></div></div></div><div class="card-widget card-categories"><div class="item-headline">
-            <i class="fas fa-folder-open"></i>
-            <span>分类</span>
-            
-          </div>
-          <ul class="card-category-list" id="aside-cat-list">
-            <li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-Agent/"><span class="card-category-list-name">AI Agent</span><span class="card-category-list-count">4</span></a><ul class="card-category-list child"><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/AI-Agent/%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95/"><span class="card-category-list-name">渗透测试</span><span class="card-category-list-count">1</span></a></li></ul></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/CTF%E6%AF%94%E8%B5%9B%E8%AE%B0%E5%BD%95/"><span class="card-category-list-name">CTF比赛记录</span><span class="card-category-list-count">2</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E4%BB%A3%E7%A0%81%E5%AE%A1%E8%AE%A1%E8%AE%B0%E5%BD%95/"><span class="card-category-list-name">代码审计记录</span><span class="card-category-list-count">9</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E5%9F%BA%E7%A1%80%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/"><span class="card-category-list-name">基础学习记录</span><span class="card-category-list-count">3</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E6%BC%8F%E6%B4%9E%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/"><span class="card-category-list-name">漏洞学习记录</span><span class="card-category-list-count">10</span></a></li><li class="card-category-list-item "><a class="card-category-list-link" href="/categories/%E9%9D%B6%E5%9C%BA%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/"><span class="card-category-list-name">靶场学习记录</span><span class="card-category-list-count">1</span></a></li>
-          </ul></div><div class="card-widget card-tags"><div class="item-headline"><i class="fas fa-tags"></i><span>标签</span></div><div class="card-tag-cloud"><a href="/tags/%E6%A3%80%E7%B4%A2/" style="font-size: 1.1em; color: #999">检索</a> <a href="/tags/RAG/" style="font-size: 1.1em; color: #999">RAG</a> <a href="/tags/Twig/" style="font-size: 1.1em; color: #999">Twig</a> <a href="/tags/CTF/" style="font-size: 1.17em; color: #999c9f">CTF</a> <a href="/tags/Agent/" style="font-size: 1.17em; color: #999c9f">Agent</a> <a href="/tags/CyberStrikeLab/" style="font-size: 1.1em; color: #999">CyberStrikeLab</a> <a href="/tags/Python/" style="font-size: 1.17em; color: #999c9f">Python</a> <a href="/tags/%E5%AE%9E%E9%AA%8C/" style="font-size: 1.1em; color: #999">实验</a> <a href="/tags/PHP/" style="font-size: 1.1em; color: #999">PHP</a> <a href="/tags/Code-Audit/" style="font-size: 1.5em; color: #99a9bf">Code Audit</a> <a href="/tags/Redis/" style="font-size: 1.1em; color: #999">Redis</a> <a href="/tags/seacms/" style="font-size: 1.1em; color: #999">seacms</a> <a href="/tags/Java/" style="font-size: 1.43em; color: #99a6b9">Java</a> <a href="/tags/SSTI/" style="font-size: 1.23em; color: #999ea6">SSTI</a> <a href="/tags/XXE/" style="font-size: 1.1em; color: #999">XXE</a> <a href="/tags/%E4%B8%8A%E4%B8%8B%E6%96%87%E7%AE%A1%E7%90%86/" style="font-size: 1.1em; color: #999">上下文管理</a> <a href="/tags/Windows/" style="font-size: 1.17em; color: #999c9f">Windows</a> <a href="/tags/CVE/" style="font-size: 1.1em; color: #999">CVE</a> <a href="/tags/SSRF/" style="font-size: 1.1em; color: #999">SSRF</a> <a href="/tags/Serialization/" style="font-size: 1.37em; color: #99a4b2">Serialization</a> <a href="/tags/WP/" style="font-size: 1.17em; color: #999c9f">WP</a> <a href="/tags/AI/" style="font-size: 1.3em; color: #99a1ac">AI</a> <a href="/tags/%E4%B8%8A%E4%B8%8B%E6%96%87%E5%8E%8B%E7%BC%A9/" style="font-size: 1.1em; color: #999">上下文压缩</a> <a href="/tags/RedTeam/" style="font-size: 1.17em; color: #999c9f">RedTeam</a></div></div><div class="card-widget card-archives">
-    <div class="item-headline">
-      <i class="fas fa-archive"></i>
-      <span>归档</span>
-      <a class="card-more-btn" href="/archives/"
-            title="查看更多">
-            <i class="fas fa-angle-right"></i>
-          </a>
-    </div>
-  
-    <ul class="card-archive-list">
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/12/">
-            <span class="card-archive-list-date">
-              十二月 2026
-            </span>
-            <span class="card-archive-list-count">2</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/11/">
-            <span class="card-archive-list-date">
-              十一月 2026
-            </span>
-            <span class="card-archive-list-count">2</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2026/03/">
-            <span class="card-archive-list-date">
-              三月 2026
-            </span>
-            <span class="card-archive-list-count">1</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2025/08/">
-            <span class="card-archive-list-date">
-              八月 2025
-            </span>
-            <span class="card-archive-list-count">1</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2025/07/">
-            <span class="card-archive-list-date">
-              七月 2025
-            </span>
-            <span class="card-archive-list-count">1</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2025/06/">
-            <span class="card-archive-list-date">
-              六月 2025
-            </span>
-            <span class="card-archive-list-count">2</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2025/05/">
-            <span class="card-archive-list-date">
-              五月 2025
-            </span>
-            <span class="card-archive-list-count">2</span>
-          </a>
-        </li>
-      
-        <li class="card-archive-list-item">
-          <a class="card-archive-list-link" href="/archives/2025/04/">
-            <span class="card-archive-list-date">
-              四月 2025
-            </span>
-            <span class="card-archive-list-count">2</span>
-          </a>
-        </li>
-      
-    </ul>
-  </div></div></div></main><footer id="footer" style="background-image: url(/img/banner.webp);"><div id="footer-wrap"><div class="copyright">&copy;2025 - 2026 By hada</div><div class="framework-info"><span>框架 </span><a target="_blank" rel="noopener" href="https://hexo.io">Hexo 7.3.0</a><span class="footer-separator">|</span><span>主题 </span><a target="_blank" rel="noopener" href="https://github.com/jerryc127/hexo-theme-butterfly">Butterfly 5.3.5</a></div></div></footer></div><div id="rightside"><div id="rightside-config-hide"><button id="translateLink" type="button" title="简繁转换">簡</button><button id="darkmode" type="button" title="日间和夜间模式切换"><i class="fas fa-adjust"></i></button><button id="hide-aside-btn" type="button" title="单栏和双栏切换"><i class="fas fa-arrows-alt-h"></i></button></div><div id="rightside-config-show"><button id="rightside-config" type="button" title="设置"><i class="fas fa-cog fa-spin"></i></button><button id="go-up" type="button" title="回到顶部"><span class="scroll-percent"></span><i class="fas fa-arrow-up"></i></button></div></div><div><script src="/js/utils.js"></script><script src="/js/main.js"></script><script src="/js/tw_cn.js"></script><div class="js-pjax"></div><script async data-pjax src="//busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js"></script></div></body></html>
+        if (window.matchMedia) {
+          window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) {
+            if (!localStorage.getItem('hada-color-mode')) {
+              document.documentElement.setAttribute('data-mode', e.matches ? 'dark' : 'light');
+              syncModeIcon();
+            }
+          });
+        }
+
+        /* 2. Copy code button delegation */
+        document.addEventListener('click', function (e) {
+          var btn = e.target.closest && e.target.closest('[data-copy-code]');
+          if (!btn) return;
+          var win = btn.closest('.code-window');
+          var codeEl = win && win.querySelector('pre code');
+          if (!codeEl) return;
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText(codeEl.innerText);
+          }
+          btn.textContent = 'Copied ✓';
+          setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+        });
+
+        /* 3. Spotlight Cmd+K Search (Pagefind full-text in prod + /search-index.json fallback in dev) */
+        var modal = document.getElementById('search-modal');
+        var input = document.getElementById('search-input');
+        var resultsEl = document.getElementById('search-results');
+        var openBtn = document.getElementById('open-search-btn');
+        var pagefind = null;
+        var pagefindTried = false;
+        var fallbackIndex = null;
+        var selectedIdx = 0;
+
+        async function ensureSearchReady() {
+          if (!pagefindTried) {
+            pagefindTried = true;
+            try {
+              pagefind = await import('/pagefind/pagefind.js');
+              await pagefind.init();
+            } catch (_) {
+              pagefind = null;
+            }
+          }
+          if (!fallbackIndex) {
+            try {
+              var res = await fetch('/search-index.json');
+              if (res.ok) fallbackIndex = await res.json();
+            } catch (_) {
+              fallbackIndex = [];
+            }
+          }
+        }
+
+        function escapeHtml(str) {
+          return String(str).replace(/[&<>"']/g, function (c) {
+            return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+          });
+        }
+
+        async function runSearch(query) {
+          var q = query.trim();
+          selectedIdx = 0;
+
+          if (!q) {
+            var recent = (fallbackIndex || []).slice(0, 8);
+            renderItems(recent.map(function (p) {
+              return {
+                url: p.url,
+                title: p.title,
+                excerpt: p.description,
+                meta: p.date + ' · ' + p.category + ' · ' + p.words,
+              };
+            }));
+            return;
+          }
+
+          if (pagefind) {
+            try {
+              var search = await pagefind.search(q);
+              var data = await Promise.all(search.results.slice(0, 12).map(function (r) { return r.data(); }));
+              if (data.length) {
+                renderItems(data.map(function (d) {
+                  return {
+                    url: d.url,
+                    title: (d.meta && d.meta.title) || d.url,
+                    excerptHtml: d.excerpt,
+                    meta: (d.meta && d.meta.date ? d.meta.date + ' · ' : '') + ((d.meta && d.meta.category) || '全文匹配'),
+                  };
+                }));
+                return;
+              }
+            } catch (_) {}
+          }
+
+          var kw = q.toLowerCase();
+          var hits = (fallbackIndex || []).filter(function (p) {
+            return (
+              p.title.toLowerCase().includes(kw) ||
+              p.description.toLowerCase().includes(kw) ||
+              p.category.toLowerCase().includes(kw) ||
+              (p.tags || []).some(function (t) { return t.toLowerCase().includes(kw); })
+            );
+          }).slice(0, 12);
+
+          renderItems(hits.map(function (p) {
+            return {
+              url: p.url,
+              title: p.title,
+              excerpt: p.description,
+              meta: p.date + ' · ' + p.category + ' · ' + p.words,
+            };
+          }), q);
+        }
+
+        function renderItems(items, query) {
+          if (!resultsEl) return;
+          if (!items.length) {
+            resultsEl.innerHTML = '<div class="search-empty">未找到匹配「' + escapeHtml(query || '') + '」的内容</div>';
+            return;
+          }
+          resultsEl.innerHTML = items.map(function (item, idx) {
+            var excerptBlock = item.excerptHtml
+              ? '<div class="search-item-excerpt">' + item.excerptHtml + '</div>'
+              : item.excerpt
+                ? '<div class="search-item-excerpt">' + escapeHtml(item.excerpt) + '</div>'
+                : '';
+            return (
+              '<a class="search-item' + (idx === 0 ? ' selected' : '') + '" href="' + escapeHtml(item.url) + '">' +
+                '<div class="search-item-title">' + escapeHtml(item.title) + '</div>' +
+                excerptBlock +
+                '<div class="search-item-meta"><span>' + escapeHtml(item.meta) + '</span></div>' +
+              '</a>'
+            );
+          }).join('');
+        }
+
+        async function openSearch() {
+          if (!modal || !input) return;
+          modal.classList.add('open');
+          input.value = '';
+          input.focus();
+          await ensureSearchReady();
+          runSearch('');
+        }
+
+        function closeSearch() {
+          if (modal) modal.classList.remove('open');
+        }
+
+        if (openBtn) openBtn.addEventListener('click', openSearch);
+        if (modal) {
+          modal.addEventListener('click', function (e) {
+            if (e.target === modal) closeSearch();
+          });
+        }
+        if (input) {
+          var timer = null;
+          input.addEventListener('input', function (e) {
+            clearTimeout(timer);
+            timer = setTimeout(function () { runSearch(e.target.value); }, 100);
+          });
+        }
+
+        document.addEventListener('keydown', function (e) {
+          if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+            e.preventDefault();
+            if (modal && modal.classList.contains('open')) closeSearch();
+            else openSearch();
+            return;
+          }
+          if (!modal || !modal.classList.contains('open')) return;
+          if (e.key === 'Escape') {
+            closeSearch();
+            return;
+          }
+          var links = resultsEl ? Array.from(resultsEl.querySelectorAll('.search-item')) : [];
+          if (!links.length) return;
+          if (e.key === 'ArrowDown') {
+            e.preventDefault();
+            selectedIdx = (selectedIdx + 1) % links.length;
+            links.forEach(function (el, i) { el.classList.toggle('selected', i === selectedIdx); });
+            links[selectedIdx].scrollIntoView({ block: 'nearest' });
+          } else if (e.key === 'ArrowUp') {
+            e.preventDefault();
+            selectedIdx = (selectedIdx - 1 + links.length) % links.length;
+            links.forEach(function (el, i) { el.classList.toggle('selected', i === selectedIdx); });
+            links[selectedIdx].scrollIntoView({ block: 'nearest' });
+          } else if (e.key === 'Enter') {
+            e.preventDefault();
+            links[selectedIdx].click();
+          }
+        });
+      })();
+    </script> </body> </html>

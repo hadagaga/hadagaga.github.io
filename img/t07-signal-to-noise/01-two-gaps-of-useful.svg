@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 340" width="920" height="340">
+  <rect width="920" height="340" rx="16" fill="#faf8f4" stroke="#e2d9cc" stroke-width="1.5"/>
+
+  <!-- 标题 -->
+  <text x="460" y="38" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="16" font-weight="600" fill="#2d4e73">定义「有效信息」时隔着的两层错位</text>
+
+  <!-- 最外层：所有事实 -->
+  <rect x="46" y="64" width="828" height="242" rx="18" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.8"/>
+  <text x="72" y="96" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="600" fill="#2d4e73">① 事实为真（进入上下文的原始信息）</text>
+  <text x="72" y="118" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#637384">例：工作目录 /workspace、系统 Linux、Python 3.12、退出码 1</text>
+
+  <!-- 中间层：任务相关 -->
+  <rect x="86" y="136" width="748" height="150" rx="16" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.8"/>
+  <text x="112" y="166" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="600" fill="#196858">② 人工判定与当前任务相关（换个任务，边界立刻变化）</text>
+  <text x="112" y="188" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#637384">错位 1：事实为真 ≠ 当前任务用得上</text>
+
+  <!-- 最内层：对固定模型有真实增益 -->
+  <rect x="132" y="204" width="656" height="66" rx="14" fill="#ffefdf" stroke="#ebc7a5" stroke-width="2"/>
+  <text x="460" y="232" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14.5" font-weight="600" fill="#984919">③ 对固定模型产生真实增益（真正想衡量的目标）</text>
+  <text x="460" y="254" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#637384">错位 2：人觉得有用 ≠ 模型因为多了它就把任务做得更好（可能已从报错里看出来）</text>
+</svg>

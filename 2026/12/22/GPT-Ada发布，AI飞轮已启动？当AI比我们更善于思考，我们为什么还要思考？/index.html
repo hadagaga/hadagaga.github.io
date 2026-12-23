@@ -1,0 +1,364 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>GPT-Ada 发布，AI 飞轮已启动？当 AI 比我们更善于思考，我们为什么还要思考？ · hada 的个人博客</title><meta name="description" content="从 GPT-Ada 发布与 AI 自我改进的官方证据出发，聊聊 AI 飞轮、FinalHalo 的踩坑经历，以及当 AI 比我们更善于思考时，普通人为何仍要亲自求索。"><meta name="author" content="hada"><link rel="canonical" href="https://hada.asia/2026/12/22/GPT-Ada%E5%8F%91%E5%B8%83%EF%BC%8CAI%E9%A3%9E%E8%BD%AE%E5%B7%B2%E5%90%AF%E5%8A%A8%EF%BC%9F%E5%BD%93AI%E6%AF%94%E6%88%91%E4%BB%AC%E6%9B%B4%E5%96%84%E4%BA%8E%E6%80%9D%E8%80%83%EF%BC%8C%E6%88%91%E4%BB%AC%E4%B8%BA%E4%BB%80%E4%B9%88%E8%BF%98%E8%A6%81%E6%80%9D%E8%80%83%EF%BC%9F/"><link rel="icon" type="image/jpeg" href="/img/avatar.jpg"><link rel="apple-touch-icon" href="/img/avatar.jpg"><link rel="alternate" type="application/rss+xml" title="hada 的个人博客" href="/rss.xml"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:title" content="GPT-Ada 发布，AI 飞轮已启动？当 AI 比我们更善于思考，我们为什么还要思考？ · hada 的个人博客"><meta property="og:description" content="从 GPT-Ada 发布与 AI 自我改进的官方证据出发，聊聊 AI 飞轮、FinalHalo 的踩坑经历，以及当 AI 比我们更善于思考时，普通人为何仍要亲自求索。"><meta property="og:url" content="https://hada.asia/2026/12/22/GPT-Ada%E5%8F%91%E5%B8%83%EF%BC%8CAI%E9%A3%9E%E8%BD%AE%E5%B7%B2%E5%90%AF%E5%8A%A8%EF%BC%9F%E5%BD%93AI%E6%AF%94%E6%88%91%E4%BB%AC%E6%9B%B4%E5%96%84%E4%BA%8E%E6%80%9D%E8%80%83%EF%BC%8C%E6%88%91%E4%BB%AC%E4%B8%BA%E4%BB%80%E4%B9%88%E8%BF%98%E8%A6%81%E6%80%9D%E8%80%83%EF%BC%9F/"><meta property="og:site_name" content="hada 的个人博客"><!-- Prevent flash of incorrect color scheme: follow system by default + remember user override --><script>
+      (function () {
+        var saved = localStorage.getItem('hada-color-mode');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var mode = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-mode', mode);
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.Bay5WVyz.css"></head> <body> <div id="progress-bar" aria-hidden="true"></div> <header class="topbar"> <div class="topbar-inner"> <a class="brand" href="/"> <img class="brand-avatar" src="/img/avatar.jpg" alt="hada" width="26" height="26"> <span>hada</span> <span class="brand-domain">hada.asia</span> </a> <nav class="nav-links" aria-label="主导航"> <a class="nav-link" href="/">首页</a> <a class="nav-link" href="/archives/">归档</a> <a class="nav-link" href="/categories/">分类</a> <a class="nav-link" href="/tags/">标签</a> </nav> <div class="nav-actions"> <button type="button" class="search-trigger" id="open-search-btn" aria-label="站内搜索"> <span class="search-trigger-text">搜索文章…</span> <span class="kbd">⌘K</span> </button> <a class="icon-btn" href="/rss.xml" title="RSS 订阅" aria-label="RSS 订阅"> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M4 11a9 9 0 0 1 9 9"></path> <path d="M4 4a16 16 0 0 1 16 16"></path> <circle cx="5" cy="19" r="1"></circle> </svg> </a> <button type="button" class="icon-btn" id="mode-toggle-btn" title="切换浅色/深色模式" aria-label="切换深浅色模式"> <span id="mode-icon">☀️</span> </button> </div> </div> </header> <main>  <div class="article-shell essay-shell no-toc"> <article data-pagefind-body> <header class="article-header"> <div class="article-kicker"> <span class="pill pill-warm" data-pagefind-meta="category"> AI Agent </span> <time datetime="2026-12-22" data-pagefind-meta="date">2026-12-22</time> <span>·</span> <span>2,618 字</span> <span>·</span> <span>约 6 分钟阅读</span> </div> <h1 data-pagefind-meta="title">GPT-Ada 发布，AI 飞轮已启动？当 AI 比我们更善于思考，我们为什么还要思考？</h1>  <div class="article-tags" data-pagefind-ignore> <a class="tag-chip" href="/tags/#AI">#AI</a><a class="tag-chip" href="/tags/#GPT-Ada">#GPT-Ada</a> </div> </header> <div class="prose essay-prose" id="article-prose"><p>2026 年 12 月 21 日，OpenAI 发布了新的前沿模型 GPT-Ada，并推出了一项名为 Voyager 的合作计划。</p>
+<p>与以往的模型发布有所不同，GPT-Ada 目前仅通过受邀预览的形式向部分企业及研究机构开放，其中包括 AMD、Shopify、Epic Games 等。<a href="https://openai.com/news/product-releases/" target="_blank" rel="noopener noreferrer">OpenAI</a></p>
+<p>在这次发布中，OpenAI 展示了 GPT-Ada 在芯片设计、GPU 内核优化、软件工程、机器人以及科学研究等诸多领域的能力。</p>
+<p>但在这些令人眼花缭乱的成果中，有一件事格外吸引我的注意。</p>
+<p>AI 已经开始越来越深入地参与 AI 自身的研发了。</p>
+<h2 id="ai-飞轮已经启动了吗">AI 飞轮已经启动了吗？</h2>
+<p>所谓 AI 飞轮，按照我的理解，可以简单地描述为这样一个过程。</p>
+<p>我们研发出了一个具备一定能力的 AI，随后借助这个 AI，研发出一个能力更强的 AI。而能力更强的 AI 又能够以更高的效率参与下一代 AI 的研发。</p>
+<p>如此往复。</p>
+<p>倘若这个过程中，AI 所承担的工作越来越多，研发周期越来越短，直至 AI 能够完全独立地负责自身的迭代，那么 AI 的发展速度又会达到一个怎样的程度？</p>
+<p>事实上，早在今年 2 月 5 日，OpenAI 在发布 GPT-5.3-Codex 时，就曾明确提到过这样一句话。</p>
+<blockquote>
+<p>GPT‑5.3‑Codex is our first model that was instrumental in creating itself.</p>
+</blockquote>
+<p>GPT-5.3-Codex 是 OpenAI 首个在自身研发过程中发挥关键作用的模型。</p>
+<p>OpenAI 使用了该模型的早期版本来调试自身的训练过程、管理部署以及分析测试与评估结果。<a href="https://openai.com/index/introducing-gpt-5-3-codex/" target="_blank" rel="noopener noreferrer">OpenAI</a></p>
+<p>而此次发布的 GPT-Ada，则进一步展示了 AI 在这一领域的潜力。</p>
+<p>根据 OpenAI 披露的数据，一组使用 GPT-Ada 的智能体，在保持相近延迟的情况下，将 Codex 中 GPT-6.3 Astra 的吞吐量提高了 30% 以上。<a href="https://openai.com/index/voyager/" target="_blank" rel="noopener noreferrer">OpenAI</a></p>
+<p>在其系统卡中，还有一项名为 AI Self-Improvement（AI 自我改进）的能力评估。</p>
+<p>其中包括对 AI 研究实验进行故障排查、优化计算内核、从零训练小型语言模型、对已有模型进行后训练等一系列任务。</p>
+<p>GPT-Ada 在该项能力上已经达到了 OpenAI 所定义的 High 阈值。</p>
+<p>不过 GPT-Ada 尚未达到该项能力的 Critical 阈值。根据 OpenAI 对小规模训练实验的外推，即使给予前沿规模的算力，目前的 GPT-Ada 依然不足以自主完成一个前沿模型的预训练。<a href="https://deploymentsafety.openai.com/gpt-ada" target="_blank" rel="noopener noreferrer">deploymentsafety.openai.com</a></p>
+<p>至于 GPT-Ada 是否参与了自身的训练，目前也没有找到足够的公开证据。</p>
+<p>但如果将 AI 开始参与自身研发视作飞轮启动的标志，那么在我看来，这个飞轮或许早已开始转动。</p>
+<p>现在的问题是，它还会转得多快？</p>
+<h2 id="我们距离-agi-还有多远">我们距离 AGI 还有多远？</h2>
+<p>我不知道。</p>
+<p>我也没有足够的理论依据去判断，AI 自我迭代能力的增强，是否必然会导向 AGI 的实现。</p>
+<p>但随着 AI 逐渐具备参与自身迭代的能力，AGI 似乎已经近在咫尺了。</p>
+<p>至少对我个人而言，这种感觉越来越强烈。</p>
+<p>而伴随着这种感觉产生的，还有一种深深的无力感。</p>
+<p>我现在依然是一名学生，也在尝试着做一些与 Agent 相关的研究和探索。</p>
+<p>我会花费大量的时间去理解一个开源项目，去思考其中的设计，尝试寻找它存在的问题，再提出自己的解决方案，编写代码，设计实验，验证自己的想法。</p>
+<p>但我很清楚，无论我再怎么努力，再怎么追赶，我都几乎不可能追上 AI 发展的步伐。</p>
+<p>甚至很多时候，我所研究的东西，要么早就被前人研究过了，要么早就被 AI 研究透了。</p>
+<p>我似乎只是在走着前人或者 AI 曾经走过的路。</p>
+<p>而更令人沮丧的是，即使是这样一条已经被走过的路，我拼尽全力，也未必能够跟上他们的脚步。</p>
+<p>如果未来 AI 连自身的研发与迭代都能够独立完成，那么作为一个普通人，我今天所做的这些研究、探索、学习与努力，又有多少意义呢？</p>
+<p>这几乎让我陷入了虚无主义。</p>
+<h2 id="那我们为什么还要研究和思考">那我们为什么还要研究和思考？</h2>
+<p>在我此前的文章中，曾经提到过我正在研究的一个项目——FinalHalo。</p>
+<p>在这个项目诞生之前，我曾尝试设计一款通用的工程问题探索引擎。</p>
+<p>为此，我花费了不少心思去设计它的信息组织方式，试图将一个复杂工程问题求解过程中产生的各种信息进行合理的拆分、组织与管理。</p>
+<p>我一度认为自己设计出了一套相当不错的方案。</p>
+<p>但最终，我将整个项目归档废弃，重新实现了一个只有五个工具、几乎没有任何额外流程的极简 Harness。</p>
+<p>而后者的表现，却远远好于我此前费尽心思设计的求索引擎。</p>
+<p>这件事让我十分挫败。</p>
+<p>也正是从那之后，我开始重新思考 Agent 的本质，思考一个 Harness 究竟应该承担哪些职责，又有哪些事情完全可以交给模型自己去完成。</p>
+<p>随后便有了我对上下文管理、信息可见性、搜索与决策等一系列问题的研究和探索。</p>
+<p>但现在回过头来看，即使我最终没有研究出任何前人未曾提出过的理论，没有设计出任何足以改变行业现状的方案，我此前所做的这一切，真的毫无意义吗？</p>
+<p>我想了很久。</p>
+<p>我意识到，这并不是毫无意义的，每一次我遇到一个值得研究的问题时所产生的好奇，每一次我陷入困境时的不解，每一次我苦思冥想后突然想到一个新方案时的兴奋，以及最终将自己的设想落地实现时的成就感，都是真实的。</p>
+<p>这些感受并不会因为某个人早在十年前就已经解决了这个问题而消失。</p>
+<p>也不会因为 AI 只需要几秒钟就能给出答案而失去意义。</p>
+<p>即使别人早就做过了，即使 AI 早就做完了。</p>
+<p><strong>但我做了，这就够了</strong>。</p>
+<h2 id="那么我为什么还在使用-ai">那么，我为什么还在使用 AI？</h2>
+<p>写到这里，或许有人会问。</p>
+<p>既然我如此看重独立思考与探索的过程，那么我为什么还要使用 AI？</p>
+<p>事实上，严格来说，FinalHalo 甚至都算不上是我独立设计的。</p>
+<p>在整个项目的研究过程中，大量的方案设计、理论论证，乃至实验，都是我和 AI 一起完成的。</p>
+<p>Gemini 帮我查找资料，GPT 帮我编写代码，DeepSeek 帮我进行实验。</p>
+<p>甚至你现在所看到的这篇文章，其中的许多思考，也是我与 AI 不断讨论、碰撞后产生的。</p>
+<p>那么，我是否也在这个过程中失去了探索的意义？</p>
+<p>在撰写这篇文章时，GPT 向我提出了这样一个问题。</p>
+<blockquote>
+<p>一个人独立思考并得出一个已有的结论，与直接从 AI 那里获取这个结论，对这个人而言，真的具有相同的价值吗？</p>
+</blockquote>
+<p>我的回答是，当然不同。</p>
+<p>一个人独立思考得出的结论，他十分清楚这个结论是如何得来的，也很清楚自己在探索过程中究竟遇到了哪些难题。</p>
+<p>在这个过程中，人会困顿，会不解，会迷茫，也会有破开难题后的兴奋与喜悦。</p>
+<p>而当一个人习惯于将所有问题都交给 AI，直接向 AI 索求最终的答案，并如同聆听神谕的信徒一般接受它所给出的结论时，他也就亲手将自己从思考的过程中剥离了出去。</p>
+<p>连同这个过程中本能够感受到的种种情绪，一并舍弃。</p>
+<p>但倘若我们将 AI 视作另一个能够参与思考的主体，那么人与 AI 共同探索一个问题，又有什么不妥呢？</p>
+<p>至少就 FinalHalo 而言，在整个研究过程中，我依然会提出自己的想法，会质疑 AI 给出的方案，会因为 AI 的反驳而重新审视自己的判断，也会在实验结果出来之后，与 AI 一同推翻此前的结论。</p>
+<p>探索过程中的困顿、兴奋与成就感，我都完整地体验过。</p>
+<p>即使有如此多的 AI 参与其中，我也从未被剥离出这个过程。</p>
+<p><strong>是我想去做，是我想要求索，也是我在做</strong>。</p>
+<h2 id="写在最后">写在最后</h2>
+<p>如果有一天，AI 的知识储备、逻辑推理能力、创造能力乃至科研能力都远远超越了人类。</p>
+<p>甚至连我们引以为傲的思考能力，也不再具备任何竞争优势。</p>
+<p>那么，人类还剩下什么？</p>
+<p>我个人认为，人类所能坚守的最后一道防线，或许就是我们自身对于情感的感受了。</p>
+<p>甚至我们都不需要去争论，未来的 AI 究竟能否拥有情感。</p>
+<p>即使有一天，AI 也能够因为解决了一个困扰自己许久的问题而感到兴奋，它所感受到的兴奋，也无法替代我所感受到的兴奋。</p>
+<p>我依然不知道 AGI 会在什么时候到来，也不知道未来的自己究竟能否在这场技术浪潮中找到一席之地。</p>
+<p>但至少现在，我依然愿意去研究那些或许早已存在答案的问题，去尝试那些或许早已被人尝试过的方案。</p>
+<p>在探索的过程中，我是快乐的。</p>
+<p>做成了，我是兴奋的。</p>
+<p>即使失败了，我也甘之如饴。</p>
+<p><strong>即使终点的果实早已被人摘下，探索过程中的风景，也能深深地烙印在我的心里</strong>。</p></div> <footer class="article-footer" data-pagefind-ignore> <div class="license-box"> <span>
+作者：<strong>hada</strong> · 协议：
+<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">
+CC BY-NC-SA 4.0
+</a> </span> <span>永久链接：hada.asia/2026/12/22/GPT-Ada发布，AI飞轮已启动？当AI比我们更善于思考，我们为什么还要思考？/</span> </div> <nav class="post-nav-grid" aria-label="文章翻页"> <a class="post-nav-card" href="/"> <div class="post-nav-label">← 返回首页</div> <div class="post-nav-title">查看全部文章</div> </a> <a class="post-nav-card" href="/2026/12/18/探寻Agent的本质——Cairn与sapper-v2的底层分析/"> <div class="post-nav-label">较早一篇 →</div> <div class="post-nav-title">探寻 Agent 的本质——Cairn 与 sapper-v2 的底层分析</div> </a> </nav> </footer> </article>  </div> <script>
+    (function () {
+      var bar = document.getElementById('progress-bar');
+      var tocLinks = Array.from(document.querySelectorAll('#toc-list a'));
+      var headings = tocLinks
+        .map(function (a) {
+          var id = decodeURIComponent((a.getAttribute('href') || '').slice(1));
+          return document.getElementById(id);
+        })
+        .filter(Boolean);
+
+      function onScroll() {
+        var st = document.documentElement.scrollTop || document.body.scrollTop;
+        var sh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        if (bar) {
+          bar.style.width = sh > 0 ? Math.min(100, (st / sh) * 100) + '%' : '0%';
+        }
+
+        if (!headings.length) return;
+        var activeId = headings[0].id;
+        for (var i = 0; i < headings.length; i++) {
+          if (headings[i].getBoundingClientRect().top <= 125) {
+            activeId = headings[i].id;
+          } else {
+            break;
+          }
+        }
+        tocLinks.forEach(function (a) {
+          var targetId = decodeURIComponent((a.getAttribute('href') || '').slice(1));
+          var isActive = targetId === activeId;
+          a.classList.toggle('active', isActive);
+          if (isActive) {
+            var aside = a.closest('.toc-aside');
+            if (aside) {
+              var aRect = a.getBoundingClientRect();
+              var sRect = aside.getBoundingClientRect();
+              if (aRect.top < sRect.top + 30 || aRect.bottom > sRect.bottom - 30) {
+                a.scrollIntoView({ block: 'nearest' });
+              }
+            }
+          }
+        });
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    })();
+  </script>  </main> <footer class="site-footer"> <div class="site-footer-inner"> <span>© 2024–2026 hada · Warm Editorial</span> <div class="footer-links"> <a href="/rss.xml">RSS</a> <a href="/sitemap.xml">Sitemap</a> <a href="https://github.com/hadagaga" target="_blank" rel="noopener noreferrer">GitHub ↗</a> </div> </div> </footer> <!-- Cmd+K Spotlight Search Modal --> <div class="modal-backdrop" id="search-modal" role="dialog" aria-modal="true" aria-label="站内搜索"> <div class="search-modal"> <div class="search-input-wrap"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--text-muted);flex-shrink:0;"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <input type="text" class="search-input" id="search-input" placeholder="全文搜索标题、正文、公式关键词、分类或标签…" autocomplete="off"> <span class="kbd">ESC</span> </div> <div class="search-results" id="search-results"></div> </div> </div> <script>
+      (function () {
+        /* 1. Color mode toggle & system preference listener */
+        var modeBtn = document.getElementById('mode-toggle-btn');
+        var modeIcon = document.getElementById('mode-icon');
+
+        function syncModeIcon() {
+          var current = document.documentElement.getAttribute('data-mode') || 'light';
+          if (modeIcon) modeIcon.textContent = current === 'dark' ? '🌙' : '☀️';
+        }
+        syncModeIcon();
+
+        if (modeBtn) {
+          modeBtn.addEventListener('click', function () {
+            var current = document.documentElement.getAttribute('data-mode') || 'light';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-mode', next);
+            localStorage.setItem('hada-color-mode', next);
+            syncModeIcon();
+          });
+        }
+
+        if (window.matchMedia) {
+          window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) {
+            if (!localStorage.getItem('hada-color-mode')) {
+              document.documentElement.setAttribute('data-mode', e.matches ? 'dark' : 'light');
+              syncModeIcon();
+            }
+          });
+        }
+
+        /* 2. Copy code button delegation */
+        document.addEventListener('click', function (e) {
+          var btn = e.target.closest && e.target.closest('[data-copy-code]');
+          if (!btn) return;
+          var win = btn.closest('.code-window');
+          var codeEl = win && win.querySelector('pre code');
+          if (!codeEl) return;
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText(codeEl.innerText);
+          }
+          btn.textContent = 'Copied ✓';
+          setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+        });
+
+        /* 3. Spotlight Cmd+K Search (Pagefind full-text in prod + /search-index.json fallback in dev) */
+        var modal = document.getElementById('search-modal');
+        var input = document.getElementById('search-input');
+        var resultsEl = document.getElementById('search-results');
+        var openBtn = document.getElementById('open-search-btn');
+        var pagefind = null;
+        var pagefindTried = false;
+        var fallbackIndex = null;
+        var selectedIdx = 0;
+
+        async function ensureSearchReady() {
+          if (!pagefindTried) {
+            pagefindTried = true;
+            try {
+              pagefind = await import('/pagefind/pagefind.js');
+              await pagefind.init();
+            } catch (_) {
+              pagefind = null;
+            }
+          }
+          if (!fallbackIndex) {
+            try {
+              var res = await fetch('/search-index.json');
+              if (res.ok) fallbackIndex = await res.json();
+            } catch (_) {
+              fallbackIndex = [];
+            }
+          }
+        }
+
+        function escapeHtml(str) {
+          return String(str).replace(/[&<>"']/g, function (c) {
+            return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+          });
+        }
+
+        async function runSearch(query) {
+          var q = query.trim();
+          selectedIdx = 0;
+
+          if (!q) {
+            var recent = (fallbackIndex || []).slice(0, 8);
+            renderItems(recent.map(function (p) {
+              return {
+                url: p.url,
+                title: p.title,
+                excerpt: p.description,
+                meta: p.date + ' · ' + p.category + ' · ' + p.words,
+              };
+            }));
+            return;
+          }
+
+          if (pagefind) {
+            try {
+              var search = await pagefind.search(q);
+              var data = await Promise.all(search.results.slice(0, 12).map(function (r) { return r.data(); }));
+              if (data.length) {
+                renderItems(data.map(function (d) {
+                  return {
+                    url: d.url,
+                    title: (d.meta && d.meta.title) || d.url,
+                    excerptHtml: d.excerpt,
+                    meta: (d.meta && d.meta.date ? d.meta.date + ' · ' : '') + ((d.meta && d.meta.category) || '全文匹配'),
+                  };
+                }));
+                return;
+              }
+            } catch (_) {}
+          }
+
+          var kw = q.toLowerCase();
+          var hits = (fallbackIndex || []).filter(function (p) {
+            return (
+              p.title.toLowerCase().includes(kw) ||
+              p.description.toLowerCase().includes(kw) ||
+              p.category.toLowerCase().includes(kw) ||
+              (p.tags || []).some(function (t) { return t.toLowerCase().includes(kw); })
+            );
+          }).slice(0, 12);
+
+          renderItems(hits.map(function (p) {
+            return {
+              url: p.url,
+              title: p.title,
+              excerpt: p.description,
+              meta: p.date + ' · ' + p.category + ' · ' + p.words,
+            };
+          }), q);
+        }
+
+        function renderItems(items, query) {
+          if (!resultsEl) return;
+          if (!items.length) {
+            resultsEl.innerHTML = '<div class="search-empty">未找到匹配「' + escapeHtml(query || '') + '」的内容</div>';
+            return;
+          }
+          resultsEl.innerHTML = items.map(function (item, idx) {
+            var excerptBlock = item.excerptHtml
+              ? '<div class="search-item-excerpt">' + item.excerptHtml + '</div>'
+              : item.excerpt
+                ? '<div class="search-item-excerpt">' + escapeHtml(item.excerpt) + '</div>'
+                : '';
+            return (
+              '<a class="search-item' + (idx === 0 ? ' selected' : '') + '" href="' + escapeHtml(item.url) + '">' +
+                '<div class="search-item-title">' + escapeHtml(item.title) + '</div>' +
+                excerptBlock +
+                '<div class="search-item-meta"><span>' + escapeHtml(item.meta) + '</span></div>' +
+              '</a>'
+            );
+          }).join('');
+        }
+
+        async function openSearch() {
+          if (!modal || !input) return;
+          modal.classList.add('open');
+          input.value = '';
+          input.focus();
+          await ensureSearchReady();
+          runSearch('');
+        }
+
+        function closeSearch() {
+          if (modal) modal.classList.remove('open');
+        }
+
+        if (openBtn) openBtn.addEventListener('click', openSearch);
+        if (modal) {
+          modal.addEventListener('click', function (e) {
+            if (e.target === modal) closeSearch();
+          });
+        }
+        if (input) {
+          var timer = null;
+          input.addEventListener('input', function (e) {
+            clearTimeout(timer);
+            timer = setTimeout(function () { runSearch(e.target.value); }, 100);
+          });
+        }
+
+        document.addEventListener('keydown', function (e) {
+          if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+            e.preventDefault();
+            if (modal && modal.classList.contains('open')) closeSearch();
+            else openSearch();
+            return;
+          }
+          if (!modal || !modal.classList.contains('open')) return;
+          if (e.key === 'Escape') {
+            closeSearch();
+            return;
+          }
+          var links = resultsEl ? Array.from(resultsEl.querySelectorAll('.search-item')) : [];
+          if (!links.length) return;
+          if (e.key === 'ArrowDown') {
+            e.preventDefault();
+            selectedIdx = (selectedIdx + 1) % links.length;
+            links.forEach(function (el, i) { el.classList.toggle('selected', i === selectedIdx); });
+            links[selectedIdx].scrollIntoView({ block: 'nearest' });
+          } else if (e.key === 'ArrowUp') {
+            e.preventDefault();
+            selectedIdx = (selectedIdx - 1 + links.length) % links.length;
+            links.forEach(function (el, i) { el.classList.toggle('selected', i === selectedIdx); });
+            links[selectedIdx].scrollIntoView({ block: 'nearest' });
+          } else if (e.key === 'Enter') {
+            e.preventDefault();
+            links[selectedIdx].click();
+          }
+        });
+      })();
+    </script> </body> </html>

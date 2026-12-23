@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf8f4"/>
+      <stop offset="100%" stop-color="#f4efe7"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#e2d9cc" stroke-width="0.7" opacity="0.65"/>
+    </pattern>
+    <linearGradient id="lensGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e4f3ed" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#ecf2fa" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 暖米白纸感底 + 精密工程网格 -->
+  <rect width="1200" height="675" fill="url(#bgGrad)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect x="28" y="28" width="1144" height="619" rx="16" fill="none" stroke="#e2d9cc" stroke-width="1.5"/>
+
+  <!-- 全部核心视觉元素集中在中间 2.35:1 安全区（y: 120 ~ 555） -->
+
+  <!-- 左侧：高噪原始上下文 Token 矩阵（灰蓝为主，零星混杂有效信号块） -->
+  <g transform="translate(110, 175)">
+    <!-- 外框虚线容器 -->
+    <rect x="-18" y="-18" width="336" height="360" rx="16" fill="#ffffff" fill-opacity="0.45" stroke="#bdcfe1" stroke-width="1.5" stroke-dasharray="6 5"/>
+
+    <!-- 行 1 -->
+    <rect x="0" y="0" width="62" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="74" y="0" width="96" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="182" y="0" width="44" height="22" rx="5" fill="#e4f3ed" stroke="#196858" stroke-width="1.5"/>
+    <rect x="238" y="0" width="62" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+
+    <!-- 行 2 -->
+    <rect x="0" y="36" width="110" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="122" y="36" width="48" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="182" y="36" width="118" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+
+    <!-- 行 3（含暖陶土关键信号块） -->
+    <rect x="0" y="72" width="46" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="58" y="72" width="84" height="22" rx="5" fill="#ffefdf" stroke="#984919" stroke-width="1.6"/>
+    <rect x="154" y="72" width="70" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="236" y="72" width="64" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+
+    <!-- 行 4 -->
+    <rect x="0" y="108" width="88" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="100" y="108" width="64" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="176" y="108" width="52" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="240" y="108" width="60" height="22" rx="5" fill="#e4f3ed" stroke="#196858" stroke-width="1.5"/>
+
+    <!-- 行 5 -->
+    <rect x="0" y="144" width="56" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="68" y="144" width="120" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="200" y="144" width="100" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+
+    <!-- 行 6（含深灰蓝信号块） -->
+    <rect x="0" y="180" width="96" height="22" rx="5" fill="#e4f3ed" stroke="#196858" stroke-width="1.5"/>
+    <rect x="108" y="180" width="54" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="174" y="180" width="66" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="252" y="180" width="48" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+
+    <!-- 行 7 -->
+    <rect x="0" y="216" width="74" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="86" y="216" width="78" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="176" y="216" width="64" height="22" rx="5" fill="#ffefdf" stroke="#984919" stroke-width="1.6"/>
+    <rect x="252" y="216" width="48" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+
+    <!-- 行 8 -->
+    <rect x="0" y="252" width="128" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="140" y="252" width="60" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="212" y="252" width="88" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+
+    <!-- 行 9 -->
+    <rect x="0" y="288" width="52" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="64" y="288" width="90" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="166" y="288" width="74" height="22" rx="5" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+    <rect x="252" y="288" width="48" height="22" rx="5" fill="#2d4e73" fill-opacity="0.18" stroke="#2d4e73" stroke-width="1.4"/>
+  </g>
+
+  <!-- 左侧到中央的汇聚连线 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 430 220 C 480 220, 495 300, 540 315" stroke="#bdcfe1" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <path d="M 430 260 C 480 260, 495 320, 540 328" stroke="#984919" stroke-width="2" opacity="0.8"/>
+    <path d="M 430 340 C 480 340, 500 338, 540 338" stroke="#196858" stroke-width="2" opacity="0.85"/>
+    <path d="M 430 405 C 480 405, 495 358, 540 350" stroke="#984919" stroke-width="2" opacity="0.8"/>
+    <path d="M 430 465 C 480 465, 495 375, 540 364" stroke="#bdcfe1" stroke-width="1.5" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- 中央：受限观察者 / V-Information 投影滤镜（精密几何结构） -->
+  <g transform="translate(610, 338)">
+    <!-- 外围测量刻度圆 -->
+    <circle cx="0" cy="0" r="134" fill="none" stroke="#e2d9cc" stroke-width="1.5" stroke-dasharray="3 6"/>
+    <!-- 主几何棱镜/六边形窗 -->
+    <polygon points="0,-116 96,-58 96,58 0,116 -96,58 -96,-58" fill="url(#lensGrad)" stroke="#2d4e73" stroke-width="2.2"/>
+    <!-- 内部对齐结构线 -->
+    <polygon points="0,-78 64,-39 64,39 0,78 -64,39 -64,-39" fill="#ffffff" fill-opacity="0.55" stroke="#196858" stroke-width="1.5"/>
+    <line x1="-96" y1="0" x2="96" y2="0" stroke="#2d4e73" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+    <line x1="0" y1="-116" x2="0" y2="116" stroke="#2d4e73" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+    <!-- 核心焦点圆 -->
+    <circle cx="0" cy="0" r="22" fill="#2d4e73"/>
+    <circle cx="0" cy="0" r="9" fill="#faf8f4"/>
+  </g>
+
+  <!-- 中央到右侧的纯净信号输出线 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 706 312 C 745 312, 755 238, 800 238" stroke="#196858" stroke-width="2.6"/>
+    <path d="M 706 338 L 800 338" stroke="#2d4e73" stroke-width="2.6"/>
+    <path d="M 706 364 C 745 364, 755 438, 800 438" stroke="#984919" stroke-width="2.6"/>
+  </g>
+
+  <!-- 右侧：有序信号与增益阶梯卡片（三层对齐结构） -->
+  <g transform="translate(800, 175)">
+    <rect x="-14" y="-18" width="308" height="360" rx="16" fill="#ffffff" fill-opacity="0.65" stroke="#e2d9cc" stroke-width="1.5"/>
+
+    <!-- 上轨道：松青信号条 -->
+    <rect x="10" y="34" width="260" height="58" rx="10" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.6"/>
+    <rect x="28" y="55" width="146" height="16" rx="4" fill="#196858"/>
+    <circle cx="244" cy="63" r="7" fill="#196858"/>
+
+    <!-- 中轨道：深灰蓝信号条 -->
+    <rect x="10" y="134" width="260" height="58" rx="10" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.6"/>
+    <rect x="28" y="155" width="188" height="16" rx="4" fill="#2d4e73"/>
+    <circle cx="244" cy="163" r="7" fill="#2d4e73"/>
+
+    <!-- 下轨道：暖陶土焦点增益条 -->
+    <rect x="10" y="234" width="260" height="58" rx="10" fill="#ffefdf" stroke="#ebc7a5" stroke-width="1.6"/>
+    <rect x="28" y="255" width="118" height="16" rx="4" fill="#984919"/>
+    <circle cx="244" cy="263" r="7" fill="#984919"/>
+  </g>
+</svg>

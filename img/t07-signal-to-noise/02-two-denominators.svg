@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 380" width="920" height="380">
+  <rect width="920" height="380" rx="16" fill="#faf8f4" stroke="#e2d9cc" stroke-width="1.5"/>
+
+  <text x="460" y="38" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="16" font-weight="600" fill="#2d4e73">互信息除以谁？两种归一化占比的极端反例（四选一单选题）</text>
+
+  <!-- 左卡：纯度高但不够解题 -->
+  <rect x="40" y="64" width="405" height="284" rx="14" fill="#ffffff" stroke="#bdcfe1" stroke-width="1.6"/>
+  <rect x="40" y="64" width="405" height="44" rx="14" fill="#ecf2fa"/>
+  <text x="242" y="92" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="600" fill="#2d4e73">情景 A：只给「答案在 A、B 里」</text>
+
+  <rect x="64" y="126" width="357" height="54" rx="10" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.4"/>
+  <text x="242" y="150" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="600" fill="#196858">输入纯净度 I(X;Y) / H(X) = 最大值</text>
+  <text x="242" y="170" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" fill="#637384">提示里每个字都与答案有关，零冗余</text>
+
+  <rect x="64" y="194" width="357" height="54" rx="10" fill="#ffefdf" stroke="#ebc7a5" stroke-width="1.4"/>
+  <text x="242" y="218" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="600" fill="#984919">解题覆盖率 I(X;Y) / H(Y) &lt; 最大值</text>
+  <text x="242" y="238" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" fill="#637384">依然不知道该选 A 还是选 B</text>
+
+  <text x="242" y="282" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#2c3540">压缩陷阱：一味追求右式最大，</text>
+  <text x="242" y="304" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" fill="#984919">可能把解题必需的前提一起裁掉</text>
+
+  <!-- 右卡：够解题但纯度低 -->
+  <rect x="475" y="64" width="405" height="284" rx="14" fill="#ffffff" stroke="#bdcfe1" stroke-width="1.6"/>
+  <rect x="475" y="64" width="405" height="44" rx="14" fill="#ecf2fa"/>
+  <text x="677" y="92" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="600" fill="#2d4e73">情景 B：给「正确答案 + 随机字符」</text>
+
+  <rect x="499" y="126" width="357" height="54" rx="10" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.4"/>
+  <text x="677" y="150" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="600" fill="#196858">解题覆盖率 I(X;Y) / H(Y) = 最大值</text>
+  <text x="677" y="170" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" fill="#637384">解题所需信息一条不缺，可直接确定答案</text>
+
+  <rect x="499" y="194" width="357" height="54" rx="10" fill="#ffefdf" stroke="#ebc7a5" stroke-width="1.4"/>
+  <text x="677" y="218" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="600" fill="#984919">输入纯净度 I(X;Y) / H(X) 明显下降</text>
+  <text x="677" y="238" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" fill="#637384">随机后缀拉高了分母 H(X)</text>
+
+  <text x="677" y="282" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#2c3540">工程启示：两个分母衡量不同维度，</text>
+  <text x="677" y="304" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" fill="#2d4e73">不可互换，也不存在单一最优比值</text>
+</svg>

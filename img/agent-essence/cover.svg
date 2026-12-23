@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Agent essence conceptual cover">
+  <defs>
+    <pattern id="dotGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="14" cy="14" r="1.1" fill="#d8cfc2" opacity="0.55"/>
+    </pattern>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e4f3ed" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#e4f3ed" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#faf8f4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="amberGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffefdf" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#faf8f4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="streamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bdcfe1" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#196858" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#984919" stop-opacity="0.9"/>
+    </linearGradient>
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L9 5 L0 9 L2.2 5 Z" fill="#637384"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 1 L9 5 L0 9 L2.2 5 Z" fill="#984919"/>
+    </marker>
+  </defs>
+
+  <!-- Base Paper Canvas -->
+  <rect x="0" y="0" width="1200" height="675" fill="#faf8f4"/>
+  <rect x="16" y="16" width="1168" height="643" rx="24" fill="#faf8f4" stroke="#e2d9cc" stroke-width="2"/>
+  <rect x="28" y="28" width="1144" height="619" rx="18" fill="url(#dotGrid)"/>
+
+  <!-- Ambient Soft Halos -->
+  <circle cx="880" cy="338" r="230" fill="url(#coreGlow)"/>
+  <circle cx="575" cy="338" r="160" fill="url(#amberGlow)" opacity="0.65"/>
+
+  <!-- ================= LEFT: PERSISTENT SPACE (GRAPH + LAYERED HISTORY) ================= -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Subtle outer boundary arcs for persistent data space -->
+    <path d="M 110 140 C 70 250, 70 425, 110 535" fill="none" stroke="#e2d9cc" stroke-width="2" stroke-dasharray="6 8"/>
+
+    <!-- Layered History Cards (sapper-v2 metaphor: Title / Description / Doc) -->
+    <!-- Stack 1 (top-left) -->
+    <rect x="128" y="124" width="142" height="74" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" opacity="0.5"/>
+    <rect x="140" y="136" width="142" height="74" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" opacity="0.75"/>
+    <rect x="152" y="148" width="142" height="74" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.6"/>
+    <line x1="172" y1="172" x2="232" y2="172" stroke="#2d4e73" stroke-width="2.5" opacity="0.7"/>
+    <line x1="172" y1="188" x2="268" y2="188" stroke="#637384" stroke-width="1.8" opacity="0.45"/>
+    <line x1="172" y1="201" x2="246" y2="201" stroke="#637384" stroke-width="1.8" opacity="0.35"/>
+
+    <!-- Stack 2 (bottom-left) -->
+    <rect x="136" y="452" width="148" height="76" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" opacity="0.45"/>
+    <rect x="148" y="464" width="148" height="76" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.5" opacity="0.75"/>
+    <rect x="160" y="476" width="148" height="76" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.6"/>
+    <line x1="180" y1="500" x2="248" y2="500" stroke="#2d4e73" stroke-width="2.5" opacity="0.65"/>
+    <line x1="180" y1="516" x2="282" y2="516" stroke="#637384" stroke-width="1.8" opacity="0.4"/>
+    <line x1="180" y1="529" x2="252" y2="529" stroke="#637384" stroke-width="1.8" opacity="0.3"/>
+
+    <!-- Fact-Intent Exploration Graph (Cairn metaphor) -->
+    <g fill="none" stroke="#bdcfe1" stroke-width="1.8">
+      <path d="M 220 222 L 265 292 L 195 346 L 245 414 L 220 476"/>
+      <path d="M 265 292 L 352 252 L 395 338 L 342 424 L 245 414"/>
+      <path d="M 294 185 L 352 252 L 420 188"/>
+      <path d="M 195 346 L 310 356 L 395 338"/>
+      <path d="M 308 514 L 388 486 L 342 424"/>
+    </g>
+
+    <!-- Dormant Graph Nodes -->
+    <circle cx="195" cy="346" r="10" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="2"/>
+    <circle cx="245" cy="414" r="9" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="2"/>
+    <circle cx="420" cy="188" r="8" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.8"/>
+    <circle cx="388" cy="486" r="9" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.8"/>
+    <circle cx="310" cy="356" r="11" fill="#ecf2fa" stroke="#2d4e73" stroke-width="2" opacity="0.65"/>
+
+    <!-- Highlighted / Discovered Nodes (selected by visibility) -->
+    <circle cx="265" cy="292" r="12" fill="#ffefdf" stroke="#ebc7a5" stroke-width="2.2"/>
+    <circle cx="265" cy="292" r="4.5" fill="#984919"/>
+
+    <circle cx="352" cy="252" r="14" fill="#ecf2fa" stroke="#2d4e73" stroke-width="2.2"/>
+    <circle cx="352" cy="252" r="5" fill="#2d4e73"/>
+
+    <circle cx="395" cy="338" r="15" fill="#ffefdf" stroke="#984919" stroke-width="2.2"/>
+    <circle cx="395" cy="338" r="5.5" fill="#984919"/>
+
+    <circle cx="342" cy="424" r="12" fill="#e4f3ed" stroke="#196858" stroke-width="2"/>
+    <circle cx="342" cy="424" r="4.5" fill="#196858"/>
+  </g>
+
+  <!-- ================= CENTER: HARNESS / VISIBILITY APERTURE ================= -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Converging threads from persistent space into the visibility aperture -->
+    <path d="M 366 252 C 445 252, 480 318, 558 326" fill="none" stroke="#637384" stroke-width="2" stroke-dasharray="5 5"/>
+    <path d="M 410 338 L 558 338" fill="none" stroke="#984919" stroke-width="2.5"/>
+    <path d="M 354 424 C 440 424, 480 358, 558 350" fill="none" stroke="#196858" stroke-width="2" opacity="0.8"/>
+
+    <!-- Vertical Architectural Harness Frame (Visibility Gate) -->
+    <line x1="575" y1="112" x2="575" y2="236" stroke="#bdcfe1" stroke-width="2" stroke-dasharray="4 6"/>
+    <line x1="575" y1="440" x2="575" y2="564" stroke="#bdcfe1" stroke-width="2" stroke-dasharray="4 6"/>
+
+    <!-- Aperture Outer & Inner Rings -->
+    <rect x="543" y="236" width="64" height="204" rx="32" fill="#faf8f4" stroke="#2d4e73" stroke-width="2.2"/>
+    <rect x="553" y="250" width="44" height="176" rx="22" fill="#ffefdf" stroke="#ebc7a5" stroke-width="1.6" opacity="0.75"/>
+
+    <!-- Aperture Lens Slit -->
+    <rect x="565" y="294" width="20" height="88" rx="10" fill="#faf8f4" stroke="#984919" stroke-width="2"/>
+    <circle cx="575" cy="338" r="5" fill="#984919"/>
+
+    <!-- Precision Ticks on Harness Frame -->
+    <line x1="533" y1="274" x2="543" y2="274" stroke="#637384" stroke-width="2"/>
+    <line x1="533" y1="338" x2="543" y2="338" stroke="#984919" stroke-width="2"/>
+    <line x1="533" y1="402" x2="543" y2="402" stroke="#637384" stroke-width="2"/>
+    <line x1="607" y1="274" x2="617" y2="274" stroke="#637384" stroke-width="2"/>
+    <line x1="607" y1="338" x2="617" y2="338" stroke="#984919" stroke-width="2"/>
+    <line x1="607" y1="402" x2="617" y2="402" stroke="#637384" stroke-width="2"/>
+
+    <!-- Continuous Context Stream (Ordered Tokens flowing to Model) -->
+    <line x1="617" y1="338" x2="764" y2="338" stroke="url(#streamGrad)" stroke-width="3" marker-end="url(#arrowAmber)"/>
+
+    <!-- Context Token Pills along the stream -->
+    <rect x="634" y="324" width="26" height="28" rx="7" fill="#ecf2fa" stroke="#2d4e73" stroke-width="1.8"/>
+    <rect x="670" y="324" width="26" height="28" rx="7" fill="#e4f3ed" stroke="#196858" stroke-width="1.8"/>
+    <rect x="706" y="324" width="32" height="28" rx="7" fill="#ffefdf" stroke="#984919" stroke-width="2"/>
+    <line x1="714" y1="338" x2="730" y2="338" stroke="#984919" stroke-width="2.2"/>
+  </g>
+
+  <!-- ================= RIGHT: THE MODEL CORE (DISCRETE PRISM / RING) ================= -->
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <!-- Outer Orbit Ring -->
+    <circle cx="885" cy="338" r="126" fill="none" stroke="#a8d4c4" stroke-width="1.8" stroke-dasharray="8 8"/>
+    <!-- Main Model Ring -->
+    <circle cx="885" cy="338" r="96" fill="#e4f3ed" stroke="#196858" stroke-width="2.6"/>
+    <circle cx="885" cy="338" r="70" fill="#faf8f4" stroke="#a8d4c4" stroke-width="1.8"/>
+
+    <!-- Inner Geometric Prism (Model reasoning core) -->
+    <polygon points="885,286 930,338 885,390 840,338" fill="#e4f3ed" stroke="#196858" stroke-width="2.4"/>
+    <polygon points="885,306 912,338 885,370 858,338" fill="#ffefdf" stroke="#984919" stroke-width="2"/>
+    <circle cx="885" cy="338" r="7" fill="#196858"/>
+
+    <!-- Cardinal Anchor Dots on Model Orbit -->
+    <circle cx="885" cy="212" r="5" fill="#196858"/>
+    <circle cx="1011" cy="338" r="5" fill="#984919"/>
+    <circle cx="885" cy="464" r="5" fill="#2d4e73"/>
+  </g>
+
+  <!-- ================= CONTINUOUS AGENT LOOP (ACTION & FEEDBACK) ================= -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Top Loop: Runtime Control / Budget / Observation back to Harness -->
+    <path d="M 885 212 C 885 118, 690 112, 575 112 C 460 112, 370 118, 352 232" stroke="#637384" stroke-width="2" marker-end="url(#arrowSlate)"/>
+
+    <!-- Bottom Loop: Execution & New Observation written back to Persistent Data -->
+    <path d="M 1011 338 C 1072 338, 1072 564, 920 564 L 380 564 C 295 564, 245 552, 234 552" stroke="#984919" stroke-width="2.2" opacity="0.85" marker-end="url(#arrowAmber)"/>
+
+    <!-- Small Action / Execution Milestone Nodes on the bottom loop -->
+    <rect x="850" y="548" width="70" height="32" rx="10" fill="#ffefdf" stroke="#ebc7a5" stroke-width="1.8"/>
+    <circle cx="872" cy="564" r="4" fill="#984919"/>
+    <line x1="884" y1="564" x2="906" y2="564" stroke="#984919" stroke-width="2"/>
+
+    <rect x="540" y="548" width="70" height="32" rx="10" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.8"/>
+    <circle cx="562" cy="564" r="4" fill="#2d4e73"/>
+    <line x1="574" y1="564" x2="596" y2="564" stroke="#2d4e73" stroke-width="2"/>
+  </g>
+</svg>

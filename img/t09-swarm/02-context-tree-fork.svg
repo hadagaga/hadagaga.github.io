@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 430" width="920" height="430">
+  <rect width="920" height="430" rx="16" fill="#faf8f4" stroke="#e2d9cc" stroke-width="1.5"/>
+
+  <!-- 标题 -->
+  <text x="460" y="38" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="16" font-weight="600" fill="#2d4e73">Context Tree（上下文分叉）与环境状态一致性 S = (C, E)</text>
+
+  <!-- 主图区白底容器 -->
+  <rect x="34" y="58" width="852" height="242" rx="14" fill="#ffffff" stroke="#e2d9cc" stroke-width="1.4"/>
+
+  <!-- 左侧：共享历史前缀区 -->
+  <rect x="52" y="130" width="326" height="108" rx="14" fill="#ecf2fa" fill-opacity="0.7" stroke="#bdcfe1" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="215" y="152" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="#2d4e73">共享历史前缀（零摘要损失 · 有望复用 KV Cache）</text>
+
+  <!-- C0 -> C1 -> C2 -> C3 -->
+  <rect x="66" y="168" width="54" height="38" rx="9" fill="#ffffff" stroke="#bdcfe1" stroke-width="1.6"/>
+  <text x="93" y="192" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="600" fill="#2d4e73">C₀</text>
+  <line x1="120" y1="187" x2="140" y2="187" stroke="#637384" stroke-width="1.6"/>
+  <polygon points="137,183 144,187 137,191" fill="#637384"/>
+
+  <rect x="145" y="168" width="54" height="38" rx="9" fill="#ffffff" stroke="#bdcfe1" stroke-width="1.6"/>
+  <text x="172" y="192" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="600" fill="#2d4e73">C₁</text>
+  <line x1="199" y1="187" x2="219" y2="187" stroke="#637384" stroke-width="1.6"/>
+  <polygon points="216,183 223,187 216,191" fill="#637384"/>
+
+  <rect x="224" y="168" width="54" height="38" rx="9" fill="#ffffff" stroke="#bdcfe1" stroke-width="1.6"/>
+  <text x="251" y="192" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="600" fill="#2d4e73">C₂</text>
+  <line x1="278" y1="187" x2="298" y2="187" stroke="#637384" stroke-width="1.6"/>
+  <polygon points="295,183 302,187 295,191" fill="#637384"/>
+
+  <!-- 分叉点 C3 -->
+  <rect x="303" y="166" width="60" height="42" rx="10" fill="#ffefdf" stroke="#984919" stroke-width="2"/>
+  <text x="333" y="192" text-anchor="middle" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#984919">C₃</text>
+  <text x="333" y="225" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" font-weight="600" fill="#984919">决策分叉点</text>
+
+  <!-- 分叉连线：C3 -> 上支 A / 下支 B -->
+  <path d="M 363 178 C 402 178, 412 114, 456 114" fill="none" stroke="#637384" stroke-width="1.8" stroke-dasharray="5 4"/>
+  <polygon points="452,110 460,114 452,118" fill="#637384"/>
+  <rect x="386" y="114" width="44" height="22" rx="6" fill="#faf8f4" stroke="#e2d9cc" stroke-width="1"/>
+  <text x="408" y="129" text-anchor="middle" font-family="Georgia, serif" font-size="12" fill="#637384">+Δᴬ</text>
+
+  <path d="M 363 196 C 402 196, 412 232, 456 232" fill="none" stroke="#196858" stroke-width="2.2"/>
+  <polygon points="452,228 460,232 452,236" fill="#196858"/>
+  <rect x="386" y="218" width="44" height="22" rx="6" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1"/>
+  <text x="408" y="233" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="600" fill="#196858">+Δᴮ</text>
+
+  <!-- 上支 A：C4A -> C5A -> 终止 -->
+  <rect x="462" y="95" width="66" height="38" rx="9" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.6"/>
+  <text x="495" y="119" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="600" fill="#2d4e73">C₄ᴬ</text>
+
+  <line x1="528" y1="114" x2="554" y2="114" stroke="#637384" stroke-width="1.6"/>
+  <polygon points="551,110 558,114 551,118" fill="#637384"/>
+
+  <rect x="560" y="95" width="66" height="38" rx="9" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.6"/>
+  <text x="593" y="119" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="600" fill="#2d4e73">C₅ᴬ</text>
+
+  <line x1="626" y1="114" x2="652" y2="114" stroke="#637384" stroke-width="1.6" stroke-dasharray="4 3"/>
+  <polygon points="649,110 656,114 649,118" fill="#637384"/>
+
+  <rect x="658" y="96" width="110" height="36" rx="18" fill="#faf8f4" stroke="#637384" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="713" y="119" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" fill="#637384">终止（早停）</text>
+
+  <!-- 下支 B：C4B -> C5B -> 递归分叉 C6B1 / C6B2 -->
+  <rect x="462" y="213" width="66" height="38" rx="9" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.6"/>
+  <text x="495" y="237" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="600" fill="#196858">C₄ᴮ</text>
+
+  <line x1="528" y1="232" x2="554" y2="232" stroke="#196858" stroke-width="2"/>
+  <polygon points="551,228 558,232 551,236" fill="#196858"/>
+
+  <rect x="560" y="213" width="66" height="38" rx="9" fill="#e4f3ed" stroke="#196858" stroke-width="2"/>
+  <text x="593" y="237" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#196858">C₅ᴮ</text>
+  <text x="593" y="268" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#196858">可递归再分叉</text>
+
+  <!-- 二次分叉连线 -->
+  <path d="M 626 225 C 652 225, 658 192, 686 192" fill="none" stroke="#196858" stroke-width="1.8"/>
+  <polygon points="682,188 690,192 682,196" fill="#196858"/>
+
+  <path d="M 626 239 C 652 239, 658 260, 686 260" fill="none" stroke="#984919" stroke-width="2"/>
+  <polygon points="682,256 690,260 682,264" fill="#984919"/>
+
+  <rect x="692" y="173" width="76" height="38" rx="9" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.6"/>
+  <text x="730" y="197" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="600" fill="#196858">C₆ᴮ¹</text>
+
+  <rect x="692" y="241" width="76" height="38" rx="9" fill="#ffefdf" stroke="#984919" stroke-width="1.8"/>
+  <text x="730" y="265" text-anchor="middle" font-family="Georgia, serif" font-size="13.5" font-weight="600" fill="#984919">C₆ᴮ²</text>
+
+  <!-- 右上角公式摘要框 -->
+  <rect x="778" y="74" width="96" height="72" rx="10" fill="#faf8f4" stroke="#e2d9cc" stroke-width="1.2"/>
+  <text x="826" y="96" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#637384">仅存增量</text>
+  <text x="826" y="117" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="600" fill="#2d4e73">Cᴬ=C₃⊕Δᴬ</text>
+  <text x="826" y="136" text-anchor="middle" font-family="Georgia, serif" font-size="12" font-weight="600" fill="#196858">Cᴮ=C₃⊕Δᴮ</text>
+
+  <!-- 底部关键补充：环境状态一致性 S = (C, E) -->
+  <rect x="34" y="316" width="414" height="92" rx="12" fill="#e4f3ed" fill-opacity="0.7" stroke="#a8d4c4" stroke-width="1.5"/>
+  <text x="54" y="343" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="600" fill="#196858">只读探索任务：可共享同一环境 E</text>
+  <text x="54" y="366" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" fill="#2c3540">多分支并行查阅代码、日志或资料，无外部副作用</text>
+  <text x="54" y="389" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" fill="#637384">保留「从零探索」选项，防止父节点错误假设污染全部后代</text>
+
+  <rect x="472" y="316" width="414" height="92" rx="12" fill="#ffefdf" fill-opacity="0.75" stroke="#ebc7a5" stroke-width="1.6"/>
+  <text x="492" y="343" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="600" fill="#984919">含修改 / 副作用任务：须同步分叉 S = (C, E)</text>
+  <text x="492" y="366" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" fill="#2c3540">若分支 A 改了文件而分支 B 读到新文件，历史与现实即失配</text>
+  <text x="492" y="389" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" fill="#637384">工程实现需配合环境快照、状态恢复与分支间写入隔离</text>
+</svg>

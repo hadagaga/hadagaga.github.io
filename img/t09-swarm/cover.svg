@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf8f4"/>
+      <stop offset="100%" stop-color="#f4efe7"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#e2d9cc" stroke-width="0.7" opacity="0.65"/>
+    </pattern>
+    <linearGradient id="hubGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffefdf"/>
+      <stop offset="100%" stop-color="#faf8f4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 暖米白纸感底 + 精密工程网格 -->
+  <rect width="1200" height="675" fill="url(#bgGrad)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect x="28" y="28" width="1144" height="619" rx="16" fill="none" stroke="#e2d9cc" stroke-width="1.5"/>
+
+  <!-- 全部核心视觉元素集中在中间 2.35:1 安全区（y: 120 ~ 555） -->
+
+  <!-- 右侧探索空间淡底容器（Context Tree + 共享证据边界） -->
+  <rect x="594" y="142" width="510" height="392" rx="22" fill="#ffffff" fill-opacity="0.48" stroke="#e2d9cc" stroke-width="1.5" stroke-dasharray="6 5"/>
+
+  <!-- 左侧：连续上下文主干容器（共享前缀） -->
+  <rect x="78" y="272" width="310" height="132" rx="18" fill="#ffffff" fill-opacity="0.55" stroke="#bdcfe1" stroke-width="1.4" stroke-dasharray="5 4"/>
+
+  <!-- 主干节点 1（C0） -->
+  <g transform="translate(96, 300)">
+    <rect x="0" y="0" width="68" height="76" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.6"/>
+    <rect x="12" y="16" width="44" height="8" rx="4" fill="#2d4e73" opacity="0.75"/>
+    <rect x="12" y="32" width="32" height="7" rx="3.5" fill="#bdcfe1"/>
+    <rect x="12" y="47" width="38" height="7" rx="3.5" fill="#bdcfe1"/>
+  </g>
+
+  <!-- 连线 1 -> 2 -->
+  <line x1="164" y1="338" x2="192" y2="338" stroke="#637384" stroke-width="2"/>
+  <polygon points="189,333 198,338 189,343" fill="#637384"/>
+
+  <!-- 主干节点 2（C1） -->
+  <g transform="translate(198, 300)">
+    <rect x="0" y="0" width="68" height="76" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.6"/>
+    <rect x="12" y="14" width="44" height="8" rx="4" fill="#2d4e73" opacity="0.8"/>
+    <rect x="12" y="29" width="36" height="7" rx="3.5" fill="#2d4e73" opacity="0.45"/>
+    <rect x="12" y="43" width="42" height="7" rx="3.5" fill="#196858" opacity="0.75"/>
+    <rect x="12" y="57" width="26" height="6" rx="3" fill="#bdcfe1"/>
+  </g>
+
+  <!-- 连线 2 -> 3 -->
+  <line x1="266" y1="338" x2="294" y2="338" stroke="#637384" stroke-width="2"/>
+  <polygon points="291,333 300,338 291,343" fill="#637384"/>
+
+  <!-- 主干节点 3（C2 积累态） -->
+  <g transform="translate(300, 300)">
+    <rect x="0" y="0" width="70" height="76" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.8"/>
+    <rect x="12" y="14" width="46" height="8" rx="4" fill="#2d4e73" opacity="0.85"/>
+    <rect x="12" y="29" width="38" height="7" rx="3.5" fill="#196858" opacity="0.85"/>
+    <rect x="12" y="43" width="44" height="7" rx="3.5" fill="#196858" opacity="0.5"/>
+    <rect x="12" y="57" width="30" height="6" rx="3" fill="#984919" opacity="0.85"/>
+  </g>
+
+  <!-- 主干接入中央分叉与预算枢纽 -->
+  <line x1="370" y1="338" x2="410" y2="338" stroke="#2d4e73" stroke-width="2.6"/>
+
+  <!-- 中央：决策分叉点 + 有限预算刻度环（无字几何隐喻） -->
+  <g transform="translate(476, 338)">
+    <!-- 外围测量刻度圆 -->
+    <circle cx="0" cy="0" r="88" fill="none" stroke="#e2d9cc" stroke-width="1.5" stroke-dasharray="3 6"/>
+    <!-- 预算总量底环 -->
+    <circle cx="0" cy="0" r="68" fill="none" stroke="#ebc7a5" stroke-width="5" opacity="0.55"/>
+    <!-- 剩余预算激活弧（约 68% 弧段） -->
+    <path d="M 0 -68 A 68 68 0 1 1 -61.5 29" fill="none" stroke="#984919" stroke-width="5.5" stroke-linecap="round"/>
+    <!-- 内核几何棱镜（决策分叉枢纽） -->
+    <polygon points="0,-48 42,-24 42,24 0,48 -42,24 -42,-24" fill="url(#hubGrad)" stroke="#984919" stroke-width="2.2"/>
+    <polygon points="0,-29 25,-14.5 25,14.5 0,29 -25,14.5 -25,-14.5" fill="#ffffff" fill-opacity="0.7" stroke="#2d4e73" stroke-width="1.4"/>
+    <circle cx="0" cy="0" r="11" fill="#2d4e73"/>
+    <circle cx="0" cy="0" r="4.5" fill="#faf8f4"/>
+  </g>
+
+  <!-- 三条分叉连线：上（剪枝早停）、中（主路递归分叉）、下（旁路探索产出证据） -->
+  <g fill="none" stroke-linecap="round">
+    <!-- 上支：弱化虚线（低收益剪枝） -->
+    <path d="M 526 306 C 568 278, 578 198, 636 198" stroke="#bdcfe1" stroke-width="2" stroke-dasharray="6 5"/>
+    <!-- 中支：松青主路径 -->
+    <path d="M 544 338 L 636 338" stroke="#196858" stroke-width="2.8"/>
+    <!-- 下支：深灰蓝替代探索路径 -->
+    <path d="M 526 370 C 568 398, 578 476, 636 476" stroke="#2d4e73" stroke-width="2.2"/>
+  </g>
+
+  <!-- 上支：浅探索后提前终止 -->
+  <g transform="translate(636, 170)">
+    <rect x="0" y="0" width="90" height="56" rx="12" fill="#ecf2fa" fill-opacity="0.65" stroke="#bdcfe1" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <rect x="14" y="16" width="46" height="7" rx="3.5" fill="#bdcfe1"/>
+    <rect x="14" y="31" width="60" height="7" rx="3.5" fill="#bdcfe1" opacity="0.7"/>
+    <line x1="90" y1="28" x2="128" y2="28" stroke="#bdcfe1" stroke-width="1.8" stroke-dasharray="4 4"/>
+    <!-- 早停符号（止损圆环） -->
+    <circle cx="148" cy="28" r="16" fill="#faf8f4" stroke="#637384" stroke-width="2"/>
+    <line x1="141" y1="21" x2="155" y2="35" stroke="#637384" stroke-width="2" stroke-linecap="round"/>
+    <line x1="155" y1="21" x2="141" y2="35" stroke="#637384" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- 中支：继承主干并二次递归分叉 -->
+  <g transform="translate(636, 304)">
+    <rect x="0" y="0" width="96" height="68" rx="12" fill="#e4f3ed" stroke="#196858" stroke-width="1.8"/>
+    <rect x="14" y="14" width="52" height="8" rx="4" fill="#196858"/>
+    <rect x="14" y="30" width="66" height="7" rx="3.5" fill="#a8d4c4"/>
+    <rect x="14" y="45" width="42" height="7" rx="3.5" fill="#196858" opacity="0.6"/>
+    <circle cx="78" cy="48" r="5" fill="#196858"/>
+  </g>
+
+  <!-- 中支二次分叉点 -->
+  <line x1="732" y1="338" x2="764" y2="338" stroke="#196858" stroke-width="2.4"/>
+  <circle cx="778" cy="338" r="14" fill="#e4f3ed" stroke="#196858" stroke-width="2.2"/>
+  <circle cx="778" cy="338" r="5" fill="#196858"/>
+
+  <!-- 二次分叉连线 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 790 330 C 818 310, 828 268, 868 268" stroke="#196858" stroke-width="2.2"/>
+    <path d="M 790 346 C 818 364, 828 380, 868 380" stroke="#984919" stroke-width="2.8"/>
+  </g>
+
+  <!-- 子分支 2A（稳态探索） -->
+  <g transform="translate(868, 240)">
+    <rect x="0" y="0" width="102" height="56" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.6"/>
+    <rect x="14" y="16" width="54" height="7" rx="3.5" fill="#196858" opacity="0.8"/>
+    <rect x="14" y="31" width="70" height="7" rx="3.5" fill="#a8d4c4"/>
+  </g>
+
+  <!-- 子分支 2B（获益并验证交付的目标路径） -->
+  <g transform="translate(868, 344)">
+    <rect x="0" y="0" width="112" height="72" rx="14" fill="#ffefdf" stroke="#984919" stroke-width="2.2"/>
+    <rect x="16" y="16" width="60" height="8" rx="4" fill="#984919"/>
+    <rect x="16" y="32" width="78" height="7" rx="3.5" fill="#ebc7a5"/>
+    <rect x="16" y="47" width="48" height="7" rx="3.5" fill="#196858"/>
+    <circle cx="92" cy="50" r="5.5" fill="#984919"/>
+  </g>
+
+  <!-- 通往最终验证交付徽章 -->
+  <line x1="980" y1="380" x2="1014" y2="380" stroke="#196858" stroke-width="2.8"/>
+  <g transform="translate(1046, 380)">
+    <circle cx="0" cy="0" r="32" fill="#e4f3ed" stroke="#196858" stroke-width="2.2"/>
+    <circle cx="0" cy="0" r="22" fill="#196858"/>
+    <path d="M -9 0 L -2 7 L 10 -7" fill="none" stroke="#faf8f4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- 下支：替代探索分支 + 产出跨分支证据 -->
+  <g transform="translate(636, 446)">
+    <rect x="0" y="0" width="96" height="60" rx="12" fill="#ecf2fa" stroke="#2d4e73" stroke-width="1.8"/>
+    <rect x="14" y="15" width="54" height="7" rx="3.5" fill="#2d4e73"/>
+    <rect x="14" y="30" width="64" height="7" rx="3.5" fill="#bdcfe1"/>
+    <rect x="14" y="43" width="38" height="6" rx="3" fill="#984919" opacity="0.85"/>
+    <!-- 发现有效证据的焦点菱形 -->
+    <polygon points="82,40 88,46 82,52 76,46" fill="#984919"/>
+  </g>
+
+  <line x1="732" y1="476" x2="778" y2="476" stroke="#bdcfe1" stroke-width="1.8"/>
+  <g transform="translate(778, 450)">
+    <rect x="0" y="0" width="84" height="52" rx="12" fill="#ecf2fa" fill-opacity="0.8" stroke="#bdcfe1" stroke-width="1.5"/>
+    <rect x="14" y="15" width="46" height="7" rx="3.5" fill="#2d4e73" opacity="0.55"/>
+    <rect x="14" y="29" width="54" height="7" rx="3.5" fill="#bdcfe1"/>
+  </g>
+
+  <!-- 跨分支共享证据索引桥（下支证据 -> 中央证据胶囊 -> 汇入获胜子分支 2B） -->
+  <path d="M 718 446 C 724 416, 744 408, 766 406" fill="none" stroke="#984919" stroke-width="2" stroke-dasharray="5 4"/>
+  <g transform="translate(766, 390)">
+    <rect x="0" y="0" width="62" height="30" rx="15" fill="#ffffff" stroke="#ebc7a5" stroke-width="1.8"/>
+    <circle cx="17" cy="15" r="4.5" fill="#2d4e73"/>
+    <circle cx="31" cy="15" r="4.5" fill="#196858"/>
+    <circle cx="45" cy="15" r="4.5" fill="#984919"/>
+  </g>
+  <path d="M 828 405 C 844 404, 852 398, 864 394" fill="none" stroke="#984919" stroke-width="2" stroke-dasharray="5 4"/>
+  <polygon points="859,390 868,393 861,399" fill="#984919"/>
+</svg>

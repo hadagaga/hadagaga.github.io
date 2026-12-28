@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" width="920" height="470">
+  <rect width="920" height="470" rx="16" fill="#faf8f4" stroke="#e2d9cc" stroke-width="1.5"/>
+
+  <!-- 标题 -->
+  <text x="460" y="36" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="16" font-weight="600" fill="#2d4e73">误折叠排查示例：上下文继承树 · 同请求证据关联 · 工作目录隔离</text>
+
+  <!-- 左上卡片：Context Tree 继承历史 -->
+  <rect x="34" y="58" width="414" height="256" rx="14" fill="#e4f3ed" fill-opacity="0.4" stroke="#a8d4c4" stroke-width="1.6"/>
+  <text x="241" y="84" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="600" fill="#196858">左侧：Context Tree（继承哪些排查历史）</text>
+
+  <!-- 根节点 -->
+  <rect x="116" y="98" width="250" height="36" rx="9" fill="#ffffff" stroke="#196858" stroke-width="1.5"/>
+  <text x="241" y="121" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#196858">主会话：复现问题 · 查日志 · 核对请求</text>
+
+  <!-- 分叉门 -->
+  <line x1="241" y1="134" x2="241" y2="152" stroke="#984919" stroke-width="1.8"/>
+  <rect x="108" y="152" width="266" height="24" rx="12" fill="#ffefdf" stroke="#984919" stroke-width="1.4"/>
+  <text x="241" y="168" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" font-weight="600" fill="#984919">在完整工具边界分叉（免复述前序排查）</text>
+
+  <!-- 分叉连线 -->
+  <path d="M 196 176 L 136 202" fill="none" stroke="#196858" stroke-width="1.8"/>
+  <path d="M 286 176 L 346 202" fill="none" stroke="#2d4e73" stroke-width="1.8"/>
+
+  <!-- 分支 A -->
+  <rect x="52" y="202" width="176" height="68" rx="10" fill="#ffffff" stroke="#196858" stroke-width="1.5"/>
+  <text x="140" y="223" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#196858">路线 A · 顺着往下查</text>
+  <text x="140" y="242" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#637384">从工具回执入上下文追踪</text>
+  <text x="140" y="260" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" font-weight="600" fill="#2c3540">结论：前置检查判「够用」</text>
+
+  <!-- 分支 B -->
+  <rect x="254" y="202" width="176" height="68" rx="10" fill="#ffffff" stroke="#2d4e73" stroke-width="1.5"/>
+  <text x="342" y="223" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#2d4e73">路线 B · 从提示往回查</text>
+  <text x="342" y="242" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#637384">从折叠提示倒推触发条件</text>
+  <text x="342" y="260" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" font-weight="600" fill="#2c3540">结论：兜底检查判「超限」</text>
+
+  <text x="241" y="298" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#637384">只看这棵树，仅知从哪一步分开，看不到两处检查是否对准同一请求</text>
+
+  <!-- 右上卡片：按同一请求关联证据 -->
+  <rect x="472" y="58" width="414" height="256" rx="14" fill="#ecf2fa" fill-opacity="0.65" stroke="#bdcfe1" stroke-width="1.6"/>
+  <text x="679" y="84" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="600" fill="#2d4e73">右侧：按同一请求关联证据（跨分支复用）</text>
+
+  <!-- 同一次请求锚点 -->
+  <rect x="562" y="98" width="234" height="32" rx="16" fill="#2d4e73"/>
+  <text x="679" y="119" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#faf8f4">共享锚点：同一次模型请求 #K</text>
+
+  <path d="M 628 130 L 580 152" fill="none" stroke="#2d4e73" stroke-width="1.6"/>
+  <path d="M 730 130 L 778 152" fill="none" stroke="#2d4e73" stroke-width="1.6"/>
+
+  <!-- 前置检查证据 -->
+  <rect x="492" y="152" width="176" height="64" rx="10" fill="#ffffff" stroke="#196858" stroke-width="1.5"/>
+  <text x="580" y="173" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#196858">前置检查输入与结论</text>
+  <text x="580" y="191" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#637384">参与计算的消息与口径</text>
+  <text x="580" y="207" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#2c3540">结果：剩余空间足够</text>
+
+  <!-- 兜底检查证据 -->
+  <rect x="690" y="152" width="176" height="64" rx="10" fill="#ffffff" stroke="#2d4e73" stroke-width="1.5"/>
+  <text x="778" y="173" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#2d4e73">兜底检查输入与结论</text>
+  <text x="778" y="191" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#637384">参与计算的消息与口径</text>
+  <text x="778" y="207" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#2c3540">结果：超出可用窗口</text>
+
+  <!-- 汇合对照 -->
+  <path d="M 580 216 C 580 232, 650 232, 666 244" fill="none" stroke="#984919" stroke-width="1.8"/>
+  <path d="M 778 216 C 778 232, 708 232, 692 244" fill="none" stroke="#984919" stroke-width="1.8"/>
+  <polygon points="662,243 670,247 667,239" fill="#984919"/>
+  <polygon points="696,243 688,247 691,239" fill="#984919"/>
+
+  <rect x="492" y="246" width="374" height="54" rx="10" fill="#ffefdf" stroke="#ebc7a5" stroke-width="1.6"/>
+  <text x="679" y="268" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" fill="#984919">联合对照：区分「中间新增了消息」还是「两处口径不一致」</text>
+  <text x="679" y="288" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#637384">保留原始证据出处供按需核验，而非只交接一句无据结论</text>
+
+  <!-- 底部单列：文件版本与工作目录隔离 -->
+  <rect x="34" y="330" width="852" height="118" rx="14" fill="#ffffff" stroke="#ebc7a5" stroke-width="1.8"/>
+  <text x="54" y="356" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="600" fill="#984919">文件版本与工作目录：复制会话记录 ≠ 恢复硬盘状态</text>
+
+  <rect x="52" y="368" width="394" height="66" rx="10" fill="#faf8f4" stroke="#e2d9cc" stroke-width="1.3"/>
+  <text x="68" y="390" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" fill="#984919">仅复制会话记录（未还原文件）</text>
+  <text x="68" y="411" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#2c3540">历史记录写着 x &lt;= 10，硬盘文件已被改为 x &lt; 10 → 历史与现实失配</text>
+
+  <rect x="474" y="368" width="394" height="66" rx="10" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.4"/>
+  <text x="490" y="390" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" fill="#196858">同步准备对应文件版本 ＋ 各自独立工作目录</text>
+  <text x="490" y="411" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#2c3540">各分支独立改写互不干扰；父节点陷入错假设时仍保留「从零重看」</text>
+</svg>

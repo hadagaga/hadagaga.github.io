@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440">
+  <rect width="920" height="440" rx="16" fill="#faf8f4" stroke="#e2d9cc" stroke-width="1.5"/>
+
+  <!-- 标题 -->
+  <text x="460" y="36" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="16" font-weight="600" fill="#2d4e73">Agent Loop 与成组处理：一次读取两个文件的消息流转</text>
+
+  <!-- 顶部主流程区 -->
+  <!-- 用户输入 U -->
+  <rect x="34" y="106" width="142" height="82" rx="12" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.6"/>
+  <text x="105" y="136" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="600" fill="#2d4e73">用户输入 U</text>
+  <text x="105" y="160" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#637384">帮我排查测试</text>
+  <text x="105" y="177" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#637384">失败的原因</text>
+
+  <line x1="176" y1="147" x2="202" y2="147" stroke="#637384" stroke-width="1.8"/>
+  <polygon points="199,142 207,147 199,152" fill="#637384"/>
+
+  <!-- 成组虚线大框：A1 + T1 + T2 -->
+  <rect x="208" y="64" width="446" height="164" rx="16" fill="#ffefdf" fill-opacity="0.45" stroke="#984919" stroke-width="1.8" stroke-dasharray="6 4"/>
+  <text x="431" y="87" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" fill="#984919">原子消息组（同一事务入库 · 压缩与截断时不可拆散）</text>
+
+  <!-- A1 -->
+  <rect x="224" y="102" width="174" height="108" rx="11" fill="#e4f3ed" stroke="#196858" stroke-width="1.6"/>
+  <text x="311" y="128" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="600" fill="#196858">模型回复 A₁</text>
+  <text x="311" y="152" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#2c3540">发起两次 read_file</text>
+  <text x="311" y="172" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#637384">此时模型尚未看到</text>
+  <text x="311" y="189" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#637384">这两个文件的内容</text>
+
+  <!-- A1 -> T1 / T2 连线 -->
+  <path d="M 398 142 C 414 142, 416 125, 434 125" fill="none" stroke="#196858" stroke-width="1.8"/>
+  <polygon points="430,121 438,125 430,129" fill="#196858"/>
+  <path d="M 398 170 C 414 170, 416 186, 434 186" fill="none" stroke="#196858" stroke-width="1.8"/>
+  <polygon points="430,182 438,186 430,190" fill="#196858"/>
+
+  <!-- T1 & T2 -->
+  <rect x="440" y="102" width="198" height="46" rx="10" fill="#ffffff" stroke="#a8d4c4" stroke-width="1.5"/>
+  <text x="539" y="123" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" fill="#2d4e73">工具回执 T₁</text>
+  <text x="539" y="140" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#637384">FinalHalo 执行返回：测试代码</text>
+
+  <rect x="440" y="164" width="198" height="46" rx="10" fill="#ffffff" stroke="#a8d4c4" stroke-width="1.5"/>
+  <text x="539" y="185" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" fill="#2d4e73">工具回执 T₂</text>
+  <text x="539" y="202" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#637384">FinalHalo 执行返回：函数实现</text>
+
+  <!-- 成组 -> 下一轮推理 -->
+  <line x1="654" y1="147" x2="682" y2="147" stroke="#196858" stroke-width="2"/>
+  <polygon points="679,142 687,147 679,152" fill="#196858"/>
+
+  <rect x="688" y="96" width="198" height="102" rx="12" fill="#e4f3ed" stroke="#196858" stroke-width="1.8"/>
+  <text x="787" y="123" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="600" fill="#196858">下一轮模型请求</text>
+  <text x="787" y="146" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#2c3540">带上 U → A₁ → T₁ → T₂</text>
+  <text x="787" y="167" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#637384">决定跑测试、继续读文件</text>
+  <text x="787" y="184" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#637384">或给出最终答复（循环往复）</text>
+
+  <!-- 底部左右两栏：SQLite 持久化 vs 工作上下文 -->
+  <!-- 左栏：SQLite -->
+  <rect x="34" y="254" width="414" height="158" rx="14" fill="#ecf2fa" fill-opacity="0.7" stroke="#bdcfe1" stroke-width="1.6"/>
+  <text x="54" y="282" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="600" fill="#2d4e73">① SQLite 中保存的记录（持久化层）</text>
+
+  <rect x="54" y="296" width="52" height="30" rx="7" fill="#ffffff" stroke="#bdcfe1" stroke-width="1.3"/>
+  <text x="80" y="316" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-weight="600" fill="#2d4e73">U</text>
+  <rect x="118" y="296" width="212" height="30" rx="7" fill="#ffffff" stroke="#984919" stroke-width="1.5"/>
+  <text x="224" y="316" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#984919">A₁ ＋ T₁ ＋ T₂（同事务落库）</text>
+
+  <text x="54" y="352" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" fill="#2c3540">· 等整批工具执行完毕后统一提交事务，防止中断留下残缺回执</text>
+  <text x="54" y="375" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" fill="#637384">· 注：事务仅保消息完整，不负责撤销工具已做的外部文件修改</text>
+  <text x="54" y="398" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="#2d4e73">作用：保留完整事实档案，供后续排查与 history 回读</text>
+
+  <!-- 右栏：工作上下文 -->
+  <rect x="472" y="254" width="414" height="158" rx="14" fill="#ffffff" stroke="#ebc7a5" stroke-width="1.6"/>
+  <text x="492" y="282" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="600" fill="#984919">② 下一轮请求的工作上下文（信息可见性）</text>
+
+  <rect x="492" y="296" width="44" height="30" rx="7" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+  <text x="514" y="316" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-weight="600" fill="#2d4e73">U</text>
+  <text x="546" y="316" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" fill="#637384">→</text>
+  <rect x="558" y="296" width="48" height="30" rx="7" fill="#e4f3ed" stroke="#196858" stroke-width="1.3"/>
+  <text x="582" y="316" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-weight="600" fill="#196858">A₁</text>
+  <text x="616" y="316" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" fill="#637384">→</text>
+  <rect x="628" y="296" width="48" height="30" rx="7" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.3"/>
+  <text x="652" y="316" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-weight="600" fill="#2d4e73">T₁</text>
+  <text x="686" y="316" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" fill="#637384">→</text>
+  <rect x="698" y="296" width="48" height="30" rx="7" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.3"/>
+  <text x="722" y="316" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-weight="600" fill="#2d4e73">T₂</text>
+
+  <text x="492" y="352" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" fill="#2c3540">· 数据库里有 ≠ 模型实际看到，压缩时若从 T₂ 截断会丢掉配对 A₁</text>
+  <text x="492" y="375" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" fill="#637384">· 必须以「模型回复 ＋ 同批回执」为单位保留、折叠或归档</text>
+  <text x="492" y="398" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="#984919">核心：只有进入本次工作上下文的信息，才影响模型下一步决策</text>
+</svg>

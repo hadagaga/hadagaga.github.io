@@ -1,0 +1,567 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Swarm it？蜂群策略在Agent运行时的实际作用与取舍 · hada 的个人博客</title><meta name="description" content="从并行搜索的概率直觉与四项实证研究出发，讨论固定预算下的动态分支、Context Tree 上下文分叉、预算感知驱动的二阶搜索，以及从 Cairn 图搜索到 Context Tree 加共享证据索引的上层调度边界。"><meta name="author" content="hada"><link rel="canonical" href="https://hada.asia/2026/12/24/Swarm%20it%EF%BC%9F%E8%9C%82%E7%BE%A4%E7%AD%96%E7%95%A5%E5%9C%A8Agent%E8%BF%90%E8%A1%8C%E6%97%B6%E7%9A%84%E5%AE%9E%E9%99%85%E4%BD%9C%E7%94%A8%E4%B8%8E%E5%8F%96%E8%88%8D/"><link rel="icon" type="image/jpeg" href="/img/avatar.jpg"><link rel="apple-touch-icon" href="/img/avatar.jpg"><link rel="alternate" type="application/rss+xml" title="hada 的个人博客" href="/rss.xml"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:title" content="Swarm it？蜂群策略在Agent运行时的实际作用与取舍 · hada 的个人博客"><meta property="og:description" content="从并行搜索的概率直觉与四项实证研究出发，讨论固定预算下的动态分支、Context Tree 上下文分叉、预算感知驱动的二阶搜索，以及从 Cairn 图搜索到 Context Tree 加共享证据索引的上层调度边界。"><meta property="og:url" content="https://hada.asia/2026/12/24/Swarm%20it%EF%BC%9F%E8%9C%82%E7%BE%A4%E7%AD%96%E7%95%A5%E5%9C%A8Agent%E8%BF%90%E8%A1%8C%E6%97%B6%E7%9A%84%E5%AE%9E%E9%99%85%E4%BD%9C%E7%94%A8%E4%B8%8E%E5%8F%96%E8%88%8D/"><meta property="og:site_name" content="hada 的个人博客"><!-- Prevent flash of incorrect color scheme: follow system by default + remember user override --><script>
+      (function () {
+        var saved = localStorage.getItem('hada-color-mode');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var mode = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-mode', mode);
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.Bay5WVyz.css"></head> <body> <div id="progress-bar" aria-hidden="true"></div> <header class="topbar"> <div class="topbar-inner"> <a class="brand" href="/"> <img class="brand-avatar" src="/img/avatar.jpg" alt="hada" width="26" height="26"> <span>hada</span> <span class="brand-domain">hada.asia</span> </a> <nav class="nav-links" aria-label="主导航"> <a class="nav-link" href="/">首页</a> <a class="nav-link" href="/archives/">归档</a> <a class="nav-link" href="/categories/">分类</a> <a class="nav-link" href="/tags/">标签</a> </nav> <div class="nav-actions"> <button type="button" class="search-trigger" id="open-search-btn" aria-label="站内搜索"> <span class="search-trigger-text">搜索文章…</span> <span class="kbd">⌘K</span> </button> <a class="icon-btn" href="/rss.xml" title="RSS 订阅" aria-label="RSS 订阅"> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M4 11a9 9 0 0 1 9 9"></path> <path d="M4 4a16 16 0 0 1 16 16"></path> <circle cx="5" cy="19" r="1"></circle> </svg> </a> <button type="button" class="icon-btn" id="mode-toggle-btn" title="切换浅色/深色模式" aria-label="切换深浅色模式"> <span id="mode-icon">☀️</span> </button> </div> </div> </header> <main>  <div class="article-shell"> <article data-pagefind-body> <header class="article-header"> <div class="article-kicker"> <span class="pill" data-pagefind-meta="category"> AI Agent </span> <time datetime="2026-12-24" data-pagefind-meta="date">2026-12-24</time> <span>·</span> <span>8,669 字</span> <span>·</span> <span>约 21 分钟阅读</span> </div> <h1 data-pagefind-meta="title">Swarm it？蜂群策略在Agent运行时的实际作用与取舍</h1> <div class="article-lead">从并行搜索的概率直觉与四项实证研究出发，讨论固定预算下的动态分支、Context Tree 上下文分叉、预算感知驱动的二阶搜索，以及从 Cairn 图搜索到 Context Tree 加共享证据索引的上层调度边界。</div> <div class="article-tags" data-pagefind-ignore> <a class="tag-chip" href="/tags/#AI">#AI</a><a class="tag-chip" href="/tags/#Multi-Agent">#Multi-Agent</a><a class="tag-chip" href="/tags/#Swarm">#Swarm</a><a class="tag-chip" href="/tags/#Context%20Engineering">#Context Engineering</a> </div> </header> <div class="prose" id="article-prose"><p>Swarm，即蜂群策略。若考虑将其应用在 Agent 中，我首先想到的设计便是通过多个子代理并发执行，对不同的潜在求解路径进行并行探索。若依托一个足够优秀的 Harness 搭配 Swarm 策略，是否有可能显著提升 Agent 解决工程任务的能力？这就是本篇文章要讨论的问题。</p>
+<p>首先，在正式讨论前，我认为这个策略必须考虑三个问题：</p>
+<p><strong>资源问题：</strong> 即使在逻辑上能够创建大量探索分支，物理计算资源也是有限的。无论是模型请求的并发数量，还是工具执行所需的 CPU、内存及环境资源，都存在实际的限制。</p>
+<p><strong>成本问题：</strong> 若采用大规模并行探索的 Swarm 策略，则不可避免地需要承担大量低收益甚至无收益路径的探索成本。即使假设你的 Harness 有极高的缓存命中率和极低的 Token 消耗量，可预见的总体成本也可能非常高。</p>
+<p><strong>能力问题：</strong> 从我的初步理解来看，Swarm 更像是一种通过扩大搜索宽度来提高求解效率的策略。它能够并行探索不同路径，使低收益路径不再阻塞高收益路径的推进，但并没有直接提升底层模型本身的能力。那么，这种策略究竟能否提升 Agent 系统的实际求解能力，还是仅仅在用资源换取时间？</p>
+<h2 id="swarm-带来的实际提升">Swarm 带来的实际提升</h2>
+<p>从计算机科学的角度来看，这里讨论的 Swarm 更接近经典的并行搜索（Parallel Search），而增加求解轨迹的采样数量则属于推理时计算扩展（Test-Time Scaling）的一种实现方式。</p>
+<p>它并非同时计算所有可能的状态，而是并行维持若干条相对独立的求解轨迹。若将搜索过程近似为一棵分支因子为 b、最大搜索深度为 d 的规则搜索树，那么在不进行剪枝的情况下，完整搜索空间的规模为 O(bᵈ)（b > 1）。并行化改变的只是搜索过程的执行方式，而非搜索空间本身的规模。</p>
+<p>假设单条轨迹独立成功的概率为 p，则 n 条轨迹至少出现一个正确解的概率为：</p>
+<p><strong>P = 1 − (1 − p)ⁿ</strong></p>
+<p>以 p=10% 为例：</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>轨迹数</th>
+<th>至少一个正确解的概率</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>10.0%</td>
+</tr>
+<tr>
+<td>4</td>
+<td>34.4%</td>
+</tr>
+<tr>
+<td>8</td>
+<td>57.0%</td>
+</tr>
+<tr>
+<td>16</td>
+<td>81.5%</td>
+</tr>
+</tbody>
+</table></div>
+<p>需要注意的是，这里的概率计算建立在两个理想假设之上：各条轨迹的成功事件相互独立，并且具有相同的成功概率 p。</p>
+<p>现实中，不同任务的求解难度存在差异，同一模型产生的不同求解轨迹也可能受到共同错误倾向的影响，因此这张表只能作为一个理想示例。</p>
+<p>另外，候选集合中存在正确解，并不意味着 Agent 能够识别并交付这个正确解。前者描述的是扩大搜索空间所能达到的潜在收益，后者才是 Agent 系统最终能够实现的实际收益。</p>
+<h2 id="几项与我的假设高度相关的实证研究">几项与我的假设高度相关的实证研究</h2>
+<p><strong>1. <a href="https://blog.doubleword.ai/swe-bench-pro-64-deepseek-agents" target="_blank" rel="noopener noreferrer">Doubleword</a>：64个 DeepSeek Agent 并行解工程问题</strong></p>
+<p>同一 DeepSeek-V4-Pro，使用轻量Agent： mini-SWE-agent，在731个 SWE-bench Pro任务上各执行64次独立尝试。</p>
+<ul>
+<li>单次平均成功率：51.2%</li>
+<li>64次里至少一次成功：70.7%</li>
+<li>提升19.5个百分点，但用了64倍的尝试次数。</li>
+</ul>
+<p>这组实验表明，增加独立求解轨迹的采样数量，能够提高候选结果集合中出现正确解的概率。但需要注意的是，70.7% 对应的是 Pass@64，即 64 次尝试中至少有一次成功的任务占比，而非 Agent 能够自主识别并交付正确解的成功率。</p>
+<p>这里还有一个值得注意的现象。如果我们直接将 51.2% 的平均成功率代入前面的概率公式，那么 64 次独立采样至少产生一个正确解的理论概率在独立同分布假设下约 99.9% 以上，但实际结果只有 70.7%。</p>
+<p>当然，这并不能直接证明各条求解轨迹之间存在统计相关性，因为不同任务本身的求解难度也存在差异。但这至少说明，简单地使用平均成功率来估算扩大搜索宽度所带来的收益，可能会严重高估实际效果。</p>
+<p>这也是为什么我们不能仅凭增加采样次数，就认为 Agent 的求解成功率能够无限趋近于 100%。</p>
+<p><strong>2. Google《Towards a Science of Scaling Agent Systems》</strong></p>
+<p>研究在统一工具、提示词及计算资源控制条件下，对涵盖 6 个 Agent 基准的 260 组系统配置进行了评估。结果发现，多 Agent 架构在部分可并行分解的任务中能够获得显著收益，但在具有较强顺序依赖关系的规划任务中，其表现相较于单 Agent 基线最多下降了 70%。</p>
+<p>这至少说明，多 Agent 架构的收益与任务本身的结构存在密切关系。扩大并发规模并不是一种对所有任务都有效的通用优化手段。<a href="https://arxiv.org/abs/2512.08296v3" target="_blank" rel="noopener noreferrer">论文</a></p>
+<p><strong>3. General AgentBench：验证鸿沟</strong></p>
+<p>研究发现增加采样数会让候选集合更容易包含正确答案，但 Agent 自己不一定能识别它。多采样的理论收益无法自动变成最终质量提升。<a href="https://arxiv.org/abs/2602.18998" target="_blank" rel="noopener noreferrer">论文</a></p>
+<p><strong>4. Meta《Scaling Test-Time Compute for Agentic Coding》</strong></p>
+<p>这项研究并没有停留在增加独立采样次数上，而是进一步尝试对求解过程中产生的信息进行复用。</p>
+<p>其方法通过 RTV（Recursive Tournament Voting，递归锦标赛投票），对候选求解轨迹的摘要进行分组比较和逐级筛选；同时通过 PDR（Parallel-Distill-Refine，并行—提炼—改进），将此前求解轨迹中的假设、进展及失败原因等信息组织为摘要，供后续求解过程使用。</p>
+<p>在 SWE-bench Verified 上，使用 mini-SWE-agent 的 Claude 4.5 Opus，其求解成功率由 70.9% 提升至 77.6%。需要注意的是，这一提升来自候选结果选择与求解过程信息迭代复用的组合框架，而非单纯增加采样次数。</p>
+<p>更有意思的是，论文还指出，部分在初始 16 条求解轨迹中均未能解决的任务，在经过后续的信息复用与求解改进后成功得到了解决。<a href="https://arxiv.org/html/2604.16529v1#appendix.D" target="_blank" rel="noopener noreferrer">论文及附录 D</a></p>
+<p>这里第四项值得单独研究，后续我会再做这一方面的实验。因为从这项研究的思路来看，失败的探索并不一定意味着资源被完全浪费，只要探索过程中产生了能够被后续求解过程利用的运行知识，那么这次探索就仍然可能对最终结果产生贡献。</p>
+<p>将这些运行知识反馈给下一条求解轨迹，实际上是在改变模型后续决策所依据的 Context。此时，新的求解轨迹已经不再是一次完全独立的重复采样。这与单纯堆叠并发数量存在本质区别。</p>
+<h2 id="有限预算下的动态分支">有限预算下的动态分支</h2>
+<p>此前的三个问题分别对应三类约束：</p>
+<ul>
+<li><strong>资源</strong>：对远程模型而言，维持 AgentLoop 不等于维持一个独占CPU的进程。真正需要限制的是同时在途的模型请求、Bash/Python进程、内存和环境读写。逻辑上的候选分支数可以远大于物理并发数，并通过有界队列调度。</li>
+<li><strong>成本</strong>：高缓存命中率只能降低重复输入的费用，无法消除新增输出、不同分支的新上下文及工具执行成本。过高并发甚至可能因为缓存竞争而降低命中率。</li>
+<li><strong>能力</strong>：固定总预算下，分支越多，每条分支能走得越浅。假设单 Agent 获得完整预算时成功概率40%，四个子 Agent 各获得1/4预算后成功概率只有5%，那么四者并行的理想总体成功率也仅18.5%，反而更差。</li>
+</ul>
+<p>因此，我暂时不倾向于直接引入一个大规模并发的蜂群框架。</p>
+<p>在此前针对 FinalHalo 的 S4 实验及后续迭代中，我尝试引入预算感知与动态资源分配机制，使模型能够感知任务目标、当前进展和剩余资源，并根据实际探索情况调整后续的资源投入。</p>
+<p>虽然此前的实验尚不足以证明动态资源分配在不同任务中都具有稳定收益，但其设计思路与我们现在讨论的有限预算下的并行探索存在一定的共通性。因此，我们或许可以在此基础上进一步抽象出以下流程：</p>
+<ol>
+<li>主Agent自主提出相互竞争的求解路径。</li>
+<li>在遇到真正分歧时，才从同一工作状态分叉，而非每一步都分叉。</li>
+<li>给每条分支有限资源，复用现有动态预算机制。</li>
+<li>只共享有证据支撑的事实、失败条件和产物索引，保留各自的独立上下文；若会修改环境，则隔离工作区。</li>
+<li>可验证的有效结果出现时，结束其余探索；无法验证时，由主Agent继续判断。</li>
+</ol>
+<p>Harness 仍然只负责资源调度、状态隔离和事实的可见性，不替代模型决定哪条路径有价值。这符合我之前确立的 Agent 研究准则。</p>
+<p><img src="/img/t09-swarm/01-naive-swarm-vs-dynamic-branch.svg" alt="图 1：固定总预算下：朴素大规模并行 vs 有限预算动态分支" loading="lazy" decoding="async" class="editorial-svg"></p>
+<p>这里有个更有意思的视角：<strong>我的索引式归档机制，是否能够从单Agent的时间维度记忆，扩展成多Agent的空间维度记忆？</strong> 不必把整条失败轨迹塞给其他 Agent，而是让证据可按需回读，避免每个子代理从零探索。</p>
+<h2 id="如何证明-swarm-本身到底有没有收益">如何证明 Swarm 本身到底有没有收益？</h2>
+<p>我建议先定义四组对照，而不是马上写代码或跑大规模实验：</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>组别</th>
+<th>策略</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>单Agent，完整预算，现有 FinalHalo</td>
+</tr>
+<tr>
+<td>B</td>
+<td>多条独立轨迹，串行执行</td>
+</tr>
+<tr>
+<td>C</td>
+<td>与B相同的轨迹预算，并行执行</td>
+</tr>
+<tr>
+<td>D</td>
+<td>并行探索＋按需共享证据＋动态资源分配</td>
+</tr>
+</tbody>
+</table></div>
+<p>此外，为了避免结果选择机制对实验造成干扰，多轨迹实验组应尽可能采用统一的结果验证与选择机制，并将候选结果集合中的 Pass@N 与系统实际交付结果的成功率分别记录。</p>
+<p>其中，结果选择、验证及跨分支信息处理所产生的额外资源消耗，也应计入各组的总预算，而不能仅统计各条求解轨迹本身的成本。</p>
+<p>固定模型版本、初始环境、任务和总成本上限，记录最终通过率、实际成本、完成时间、独立发现的有效事实数量，以及 Pass@N 和最终选择成功率的差距。</p>
+<ul>
+<li>B 对 A：判断扩大搜索宽度是否有收益。</li>
+<li>C 对 B：判断并发是否单纯缩短时间，及其额外资源成本。</li>
+<li>D 对 C：判断信息复用与预算调度是否带来额外收益。</li>
+</ul>
+<p><strong>我的初步结论：Swarm 可以作为 Agent 的可选搜索策略，但还不值得成为默认运行架构。</strong> 真正值得研究的是 D 组，而不是追求数百子代理同时运行。若 D 组在等成本下既没有提高最终成功率，也没有减少完成时间，就应该直接放弃这个机制。</p>
+<h2 id="小结">小结</h2>
+<p>至此，我们基本已经为 Swarm 策略定了一个基调。不过讨论到这里，我突然想到了一个可能更加合理的实现方式。</p>
+<p>我们先前讨论过，在不考虑模型服务端额外持久化状态的情况下，Agent 求解过程的语义连续性主要由 Context 承载，而不是由一次次独立的模型推理调用本身承载。那么，我们是否可以构建一棵 Context 树？当模型在求解过程中发现存在多条值得探索的路径时，不再重新启动一个独立的子代理并向其传递任务，而是直接在当前 Context 上进行分叉。</p>
+<p>各个子 Context 继承同一个父 Context，在此基础上沿不同的路径继续探索，并且允许递归分叉，直至满足必要的终止条件。</p>
+<p>这与前面 Meta 研究中的求解轨迹摘要复用有所不同：我们不再通过提取和重新组织历史信息来建立新的求解轨迹，而是直接继承分叉点之前的原始上下文。它在形式上类似普通的会话分叉，但我们希望将分叉进一步作为 Agent 运行时的一种搜索与调度机制。</p>
+<p>若暂时忽略中途发生 Auto 压缩的情况，这是否可能成为一种更优的蜂群策略？相较于重新启动一个独立的 Agent，它是否能够更好地维持求解过程的连续性，并减少重复探索带来的资源消耗？</p>
+<p>目前这仍然只是一个尚未经过实验验证的设想，下面我们尝试对它进行进一步的分析。</p>
+<h1 id="context-tree可能的更优策略">Context Tree：可能的更优策略</h1>
+<p>这个思路和普通子代理最大的区别，是分叉点之前的探索历史不需要经过摘要再传递。可以按我之前对 Agent 主体的定义，直接把这个问题重新表述。<strong>不再是主Agent创建N个子Agent，而是一条连续的 Context 在某个决策点分化为N条连续的分支。</strong></p>
+<p><img src="/img/t09-swarm/02-context-tree-fork.svg" alt="图 2：Context Tree（上下文分叉）与环境状态一致性 S = (C, E)" loading="lazy" decoding="async" class="editorial-svg"></p>
+<p>设 C₃ 为分叉点，子分支的上下文分别为：</p>
+<p>Cᴬ = C₃ ⊕ Δᴬ
+Cᴮ = C₃ ⊕ Δᴮ</p>
+<p>在分叉瞬间，两者拥有相同的历史信息；按照我们的定义，在获得不同的上下文增量后，它们才成为不同的 Agent。并不需要一个额外的独立思考主体来接收、理解或复述主Agent的工作。</p>
+<p>相较于传统子 Agent 的任务摘要式交接，这个策略在理论上存在三个优势：</p>
+<ul>
+<li><strong>连续性</strong>：直接继承分叉点处已有的 Context，不需要为了任务交接再次进行摘要，从而避免分叉过程引入额外的信息损失。</li>
+<li><strong>成本</strong>：分叉前已经完成的共同探索不需要重复执行，共同的上下文前缀也有机会复用 KV Cache，具体收益取决于模型服务商的缓存机制。</li>
+<li><strong>灵活性</strong>：在保留历史 Context 及其对应环境状态的前提下，可以从此前的决策点重新选择探索方向，而不必每次都从任务起点重新开始。</li>
+</ul>
+<p>还有个巧合：我查到了一个非常接近该思路的研究，叫 <a href="https://arxiv.org/abs/2601.22129v2" target="_blank" rel="noopener noreferrer">SWE-Replay</a>。</p>
+<p>它通过复用此前的求解轨迹，在具有探索价值的中间步骤恢复环境状态并重新分叉，而不是每次都从任务起点重新执行。在 SWE-bench Verified 上，论文报告其相较于朴素的重复采样方法最多降低了 17.4% 的成本，并在部分实验配置下获得最高 3.8% 的性能改善。</p>
+<p>这也说明，基于已有求解轨迹进行分叉探索并非一个全新的概念。我们接下来真正值得研究的，或许是能否将这种机制从针对历史轨迹的重放与再采样，进一步扩展为 Agent 运行过程中由模型自主触发、递归分叉，并结合全局预算进行动态调度的搜索体系。</p>
+<p>不过该设想还需要补充一个变量：<strong>Context 连续，不等于环境状态连续。</strong></p>
+<p>比如分支A修改了文件，分支B虽然继承了修改前的 Context，却读到了A修改后的文件，那么它的历史信息和现实环境就不一致了。</p>
+<p>因此真正可分叉的状态可以表示为：</p>
+<p>S = (C, E)</p>
+<p>其中 C 代表 Agent 当前的 Context，E 代表与该 Context 对应的外部环境状态。</p>
+<p>对于环境保持不变的只读探索任务，各个分支可以共享同一个环境；但对于涉及文件修改、程序执行及其他具有副作用的工程任务，我们不仅需要继承 Context，还需要保证各分支所使用的环境状态与其历史信息相匹配。</p>
+<p>因此，Context Fork 在工程上的实现不能仅仅依赖消息历史的复制，还需要考虑环境快照、状态恢复以及分支间的写入隔离。类似的问题也可以参考 Columbia DAPLab 的 <a href="https://daplab.cs.columbia.edu/general/2026/06/04/statefork-give-agents-a-rewind-button.html" target="_blank" rel="noopener noreferrer">StateFork</a> 研究。</p>
+<p>我暂时先把这个方案称为 <strong>Context Fork（上下文分叉）</strong>，暂时不引入 MCTS、价值模型或 Auto 压缩。它本质上可以是一棵存储公共前缀、各分支仅记录新增消息的持久化树。递归的是 Context 节点，而不是实际进程，因此也不需要解除现有子Agent的深度限制来实现递归搜索。</p>
+<p>唯一不应该彻底取消的是从零探索：因为如果父节点已经陷入错误假设，所有继承者都可能受到同一个错误的影响。所以 Context Fork 更适合已有高价值进展之后遇到的路线分歧，而不是无条件地比全新上下文更好。</p>
+<p>其实到这儿我基本能大胆的确定一个概念：迄今为止绝大多数Agent，作为一个本质上下文管理系统，能做的只有尽可能发挥模型的能力，而做不到强化模型本身的能力，所谓的成功率上升只不过是模型本来就能做到，只是先前的harness设计不足，没能正确给模型正确的信息，或者是给了但由于时间和成本不足，没能在预算内解出来。而Swarm蜂群策略，本质上我可以认为是一种对模型思路的暴力破解。不过这里我认为有一个边界还需要划清：<strong>Harness 不改变 Model 的能力，不等于 Harness 只能释放 Model 已有的解题能力。</strong></p>
+<p>按照我们此前约定的 Agent = Model + Harness，固定模型权重和推理配置，可以将模型抽象为：</p>
+<p>P(Aₜ | Cₜ)</p>
+<p>即在给定 Context 的情况下，模型产生下一步行为的条件概率分布。</p>
+<p>在固定模型权重和推理配置的前提下，Harness 并不会改变模型从 Context 到行为概率分布的映射关系，但它能够改变输入的 Context，从而改变模型在当前状态下产生不同行为的概率。</p>
+<p>与此同时，Harness 还能够通过工具执行、外部信息获取及环境交互，为模型提供其自身无法直接完成的操作能力。</p>
+<p>例如，模型未必能够独立完成大型矩阵运算，却可以通过编写并执行 Python 程序得到准确的计算结果。这不是模型本身的数学计算能力得到了强化，而是由 Model 与 Harness 共同构成的 Agent 系统获得了额外的任务求解能力。</p>
+<p>因此，我倾向于区分三个层次：</p>
+<ul>
+<li><strong>Model 能力</strong>：固定模型自身的推理与生成能力。</li>
+<li><strong>Agent 可达能力</strong>：通过工具、外部信息和多轮交互能够实现的任务范围。</li>
+<li><strong>Agent 实际表现</strong>：在有限时间、成本和 Context 下实现上述能力的概率。</li>
+</ul>
+<p>FinalHalo 此前的上下文压缩、信息可见性管理，以及 S4 动态资源分配，主要是在改善第三层。</p>
+<p>至于 Swarm。更准确地说，它是对模型可能产生的求解轨迹进行搜索。</p>
+<p>假设某个解题思路被模型采纳的概率只有 1%，那么在独立采样的理想条件下，探索 100 次，至少采纳一次的概率就能提升至约 63.4%。模型并没有学会新的东西，只是原本低概率出现的思路获得了更多出现机会。</p>
+<p>而刚才提出的 Context Tree 更进一步：我们不再每次从根节点重新采样，而是在已有有效进展的基础上，对尚未确定的决策进行分支探索。</p>
+<p>不过，只有无差别地展开路径才属于暴力搜索。一旦引入动态预算、提前终止、失败证据共享，就逐渐变成了有引导的搜索。它依然无法保证找到正确答案，尤其是各分支共享错误前提时。</p>
+<p>还有一个值得保留的科学边界：不能因为一个模型在第 100 次尝试中成功，就断言它原本能够在第一次尝试中完成；也不能因为它失败了 100 次，就断言该模型不具备解题能力。</p>
+<p>我认为我们的研究目标可以进一步收敛为：<strong>在固定 Model 和有限资源的条件下，如何通过 Agent 运行机制与上层搜索调度机制，最大化有效求解轨迹被发现、延续和验证的概率。</strong></p>
+<p>其中，上下文管理研究的是如何更有效地延续一条求解轨迹，而 Swarm 研究的是如何更有效地探索多条求解轨迹。Context Tree 则可能成为连接这两个研究方向的一种方式。</p>
+<h1 id="预算机制能否促使模型进行二阶搜索">预算机制能否促使模型进行二阶搜索？</h1>
+<p>到这里，我们已经可以将最朴素的 Swarm 策略理解为一种对模型潜在求解轨迹的暴力搜索。那么，回过头来看我们先前引入的预算机制，它是否已经在一定程度上改善了这种搜索过程？</p>
+<p>当模型能够感知剩余预算时，它可能不再仅仅关注当前路径能否解决问题，而是开始考虑不同求解策略之间的成本与收益，并尝试选择一条能够在有限资源内更快达到目标的路径。</p>
+<p>如果这一假设成立，那么预算机制是否已经在一定程度上促使模型进行了由自身主导的二阶搜索，即对搜索策略本身的搜索？</p>
+<p>既然模型有可能自主调整搜索策略，那么我们是否可以进一步将路径分裂的决策也交给模型？又或者，我们能否通过某种流程编排，改善模型作出这些决策时所拥有的信息条件，从而提高高价值路径被选中的概率？</p>
+<h2 id="预算机制与二阶搜索">预算机制与二阶搜索</h2>
+<p>为了便于讨论，我们暂时将 Agent 求解过程中的搜索划分为两个层次。这里所说的二阶搜索，是本文对模型进行搜索策略选择与调整这一过程的工作性定义，其含义更接近对求解过程本身进行元推理（Meta-Reasoning）。</p>
+<ul>
+<li><strong>一阶搜索</strong>：如何解决问题？例如选择修改函数 A 还是函数 B。</li>
+<li><strong>二阶搜索</strong>：应该采用哪种搜索策略解决问题？例如继续追踪调用链、切换方向，还是并行验证两个假设。</li>
+</ul>
+<p>假设 Agent 当前状态为 S = (C, E, B)，分别代表 Context、环境状态和剩余预算。</p>
+<p>引入预算前，模型主要根据 C 和 E 选择下一步行为；引入预算后，B 成为模型决策所依赖的新信息。</p>
+<p>这使得模型有可能不再单纯追求当前路径的进展，而是开始考虑：继续探索这条路径是否值得？是否存在更低成本的方案？</p>
+<p>在此前 S4 的实验运行过程中，我观察到了一个比较有意思的现象：当模型能够感知任务目标、当前进展以及有限的剩余预算时，它开始主动调整求解顺序，优先选择相对容易完成的任务，并尝试通过总结规律来降低后续求解的资源消耗。</p>
+<p>当然，这只是我在实验运行过程中观察到的现象，并非经过严格消融实验后得出的因果结论。我们暂时无法确定这些行为在多大程度上由预算感知机制所引起，也无法确定这种策略调整是否能够稳定提升最终求解质量。</p>
+<p>不过，这至少为我们提供了一个值得进一步验证的假设：预算作为一种额外的决策信息，是否能够促使模型主动对自身的搜索策略进行评估和调整？</p>
+<p>需要注意的是，预算本身并不构成二阶搜索。只有当模型实际对不同搜索策略进行比较、选择或调整时，二阶搜索才真正发生。过度紧张的预算也可能使模型放弃必要的验证过程，甚至为了追求短期收益而牺牲最终的求解质量。</p>
+<h2 id="让模型自行决定-context-分裂">让模型自行决定 Context 分裂</h2>
+<p>为了实现这一机制，我们需要在 Agent 运行基础设施之上增加必要的搜索调度能力：</p>
+<ul>
+<li>提供全局剩余预算、并发资源及各分支的执行状态。</li>
+<li>根据模型提出的分叉请求创建新的求解分支，并协调环境状态的隔离。</li>
+<li>管理分支的生命周期，强制执行全局预算上限与停止条件。</li>
+<li>管理跨分支的证据可见性，并将相关验证结果及原始证据引用提供给负责决策的模型。</li>
+</ul>
+<p>而底层 Harness 只需要提供 Context 快照与恢复、单 Agent 预算控制、工具执行等通用运行能力。至于探索什么、何时分裂、投入多少资源以及放弃哪条路线，仍然由模型决定。</p>
+<p>假设模型在 C₃ 处发现三条潜在路线：</p>
+<p><img src="/img/t09-swarm/03-second-order-budget-fork.svg" alt="图 3：二阶搜索：模型自主分裂 Context 与两阶段预算分配" loading="lazy" decoding="async" class="editorial-svg"></p>
+<p>模型可以判断只值得投入 A、B 两条路径，并自行分配预算。各分支仍可递归作出同样的决定，直到达到终止条件。</p>
+<h2 id="如何提高优质路径被选中的概率">如何提高优质路径被选中的概率？</h2>
+<p>我认为有一个特别值得尝试的方向：<strong>先进行低成本探索，再根据实际证据分配深度探索预算。</strong></p>
+<p>例如总预算为 100 个单位：</p>
+<ol>
+<li>模型提出 A、B、C 三个候选方向。</li>
+<li>各分支先获得 5 个单位，进行初步探索。</li>
+<li>模型根据各分支得到的新证据，决定如何使用剩余 85 个单位，包括继续单一路径、并行推进或提出全新方向。</li>
+</ol>
+<p>这里关键的变化是，模型最初只能凭已有 Context 判断路径价值；短程探索之后，它能够凭新获得的事实判断路径价值。流程编排改善了决策的信息条件，而非直接替模型决策。当然，有些路径必须经过较长探索才能显现价值，不能单凭早期进展将其淘汰。</p>
+<p>这也给我们提供了一个很干净的消融实验：固定模型、总预算、任务及环境，比较四组：</p>
+<ul>
+<li>A：单 Agent，不暴露剩余预算。</li>
+<li>B：单 Agent，暴露剩余预算。</li>
+<li>C：固定并发 Swarm，暴露预算。</li>
+<li>D：模型自主分裂 Context 并动态分配预算。</li>
+</ul>
+<p>B−A 用于评估预算信息可见性对模型求解行为的影响，D−C 则用于评估 Context 继承、自主分支与动态资源分配等机制的组合收益。</p>
+<p>由于 D 组同时引入了多个变量，因此这一阶段的实验只能用于判断整体策略是否值得进一步研究。如果组合策略确实能够产生稳定收益，再分别对各项机制进行单变量消融。</p>
+<p>我的判断是，Harness 真正值得追求的核心或许并非蜂群规模，而是<strong>使模型能够自主决定在哪里投入额外的推理资源</strong>。Swarm 只是扩大搜索空间的手段，二阶搜索才可能成为我们控制搜索效率的核心。</p>
+<h1 id="从-cairn-的图搜索到-context-tree">从 Cairn 的图搜索到 Context Tree</h1>
+<p>既然我们已经对 Swarm 策略定了一个基调，那么接下来就可以回到我们此前研究过的 Cairn 了。</p>
+<p>Cairn 通过事实与意图构建图结构，并以意图作为探索任务的调度单位。那么，如果我们将前面提出的 Context Tree 引入这种搜索体系，是否有可能进一步消除 Planner 与 Worker 之间固定的角色划分，使规划、执行和路径分裂都发生在连续的 Context 中？</p>
+<p>这里需要先重新明确一下我们的研究边界。</p>
+<p>薄 Harness，也就是我的 FinalHalo，我对它的定位更加趋近于 Agent 的运行基础设施。而 Cairn 的图结构搜索，则更加趋近于建立在 Agent 运行基础设施之上的搜索调度逻辑。</p>
+<p>我们现在讨论的 Swarm 策略、Context Tree 以及 Cairn 的图结构搜索，主要针对的是如何在上层组织和调度 Agent 的求解过程，而不是直接改造 FinalHalo 的内部运行机制。</p>
+<p>至于单个 Agent 内部如何管理 Context、如何调度工具、如何维持长程任务的连续性，这些才属于 FinalHalo 本身的研究范围。</p>
+<h2 id="重新划分研究边界">重新划分研究边界</h2>
+<p>可以把整个体系拆成三层：</p>
+<p><img src="/img/t09-swarm/04-three-layer-architecture.svg" alt="图 4：重新划分研究边界：搜索调度层、Agent 运行层与 Model 层" loading="lazy" decoding="async" class="editorial-svg"></p>
+<p>FinalHalo 研究的是如何让<strong>一个 Agent 更有效地运行</strong>；上层设施研究的是如何让<strong>多个 Agent 更有效地组织求解过程</strong>。这也意味着 FinalHalo 不需要知道自己正被哪一种搜索算法调度，最多需要暴露会话快照、恢复、预算控制等通用能力。</p>
+<h2 id="planner-和-worker-能否融合">Planner 和 Worker 能否融合？</h2>
+<p>可以取消固定的角色，但严格来说，不能直接称为单 Agent。</p>
+<p>我重新核对了 Cairn 的<a href="https://github.com/oritera/Cairn/blob/main/docs/specs/dispatcher-design.md" target="_blank" rel="noopener noreferrer">官方 Dispatcher 设计</a>。</p>
+<p>实际上，Cairn 已经在一定程度上实现了 Worker 身份与任务职责的解耦。同一种 Worker 可以根据配置承担 bootstrap、reason 和 explore 等不同类型的任务，而不必为每一种职责设置完全不同的 Agent。</p>
+<p>不过，Cairn 仍然通过明确的任务类型、输入输出契约及调度条件，对规划与探索行为进行流程上的划分。</p>
+<p>那么，Context Tree 是否可以进一步取消这种预先定义的任务模式，让规划、执行以及路径分裂都成为 Agent 在连续求解过程中自主选择的行为？</p>
+<p>Context Tree 可以进一步取消通过不同任务模式强制分离规划与执行的必要性。Agent 在执行过程中发现歧路时，直接从当前 Context 分叉，子分支既可以继续执行，也可以自行规划下一次分叉。</p>
+<p>按照我们之前的主体定义，分叉之前是同一个 Agent，分叉之后由于 Context 不同，就已经是不同的 Agent。因而更准确的叫法是：<strong>同构、同源、无固定角色的多 Agent 搜索体系</strong>。</p>
+<p>规划和执行仍然是必要的行为，但不一定需要各自对应一个专门的 Agent。</p>
+<h2 id="context-tree-不能完全替代-cairn-的图">Context Tree 不能完全替代 Cairn 的图</h2>
+<p>这里存在一个更本质的差异：二者记录的是不同的对象。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>Cairn Fact-Intent DAG</th>
+<th>Context Tree</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>节点</td>
+<td>事实与探索意图</td>
+<td>完整 Context 的一个版本</td>
+</tr>
+<tr>
+<td>边</td>
+<td>事实依赖与探索关系</td>
+<td>上下文继承关系</td>
+</tr>
+<tr>
+<td>知识传递</td>
+<td>提取事实，通过共享图传递</td>
+<td>直接继承原始上下文</td>
+</tr>
+<tr>
+<td>主要优势</td>
+<td>跨路径复用知识</td>
+<td>同一路径的执行连续性</td>
+</tr>
+</tbody>
+</table></div>
+<p>例如 A、B 两个分支独立探索，各自得到一个有价值的事实，而解决问题必须同时使用两条事实。</p>
+<p>Context Tree 的自然继承关系无法表达这种跨分支的依赖，Cairn 的 DAG 却可以。反过来，Cairn 的事实节点也无法天然保留探索过程中完整的 Context。<a href="https://github.com/oritera/Cairn/blob/main/docs/specs/server-protocol.md" target="_blank" rel="noopener noreferrer">Cairn 协议设计</a>明确将图作为知识和因果关系的表达。</p>
+<p>所以我目前更倾向于保留两个相对独立的概念：</p>
+<ul>
+<li>Context Tree 管理求解轨迹的继承与分叉。</li>
+<li>共享事实或证据引用解决跨轨迹的信息可见性。</li>
+</ul>
+<p>不必一开始就实现完整的 Fact-Intent DAG。可以先用极简的共享证据索引，验证它是否足以支持跨分支知识复用。</p>
+<p>这比把两个结构硬融合成一张巨大的图更符合此前的设计准则。</p>
+<p><img src="/img/t09-swarm/05-context-tree-plus-evidence.svg" alt="图 5：Context Tree 与 Cairn 图结构互补：纵向连续性加横向证据复用" loading="lazy" decoding="async" class="editorial-svg"></p>
+<h2 id="最值得验证的假设">最值得验证的假设</h2>
+<p>上层调度逻辑能否从 Cairn 的：</p>
+<p>发现事实 → 提出 Intent → 发放任务 → 获得新事实 → 重新规划</p>
+<p>转变为：</p>
+<p>连续执行 → 发现值得分叉的决策 → Fork Context → 自主探索 → 共享证据 → 继续执行或终止</p>
+<p>前者以意图为调度单位，后者以上下文分支为调度单位。</p>
+<p>这里不一定需要一个常驻的 Planner。任意分支都可以在需要时进行规划，而资源调度器只是处理请求和约束。只有当某项决策需要全局信息时，才需要将相关信息提供给作出决策的 Agent，不必为此预设一种独立角色。</p>
+<p><strong>我的判断是，这次提出的不是改进 FinalHalo 的内部机制，而是尝试用 Context 的分叉与继承，重新定义上层 Agent 协作的基本单位。</strong> 我认为这值得作为独立的研究方向，且应尽量保持 FinalHalo 基线不变，才能测出调度策略本身的价值。</p></div> <footer class="article-footer" data-pagefind-ignore> <div class="license-box"> <span>
+作者：<strong>hada</strong> · 协议：
+<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">
+CC BY-NC-SA 4.0
+</a> </span> <span>永久链接：hada.asia/2026/12/24/Swarm it？蜂群策略在Agent运行时的实际作用与取舍/</span> </div> <nav class="post-nav-grid" aria-label="文章翻页"> <a class="post-nav-card" href="/2026/12/28/FinalHalo已开源——薄Harness已达瓶颈，转向调度策略研究/"> <div class="post-nav-label">← 较新一篇</div> <div class="post-nav-title">FinalHalo 已开源——薄 Harness 已达瓶颈，转向调度策略研究</div> </a> <a class="post-nav-card" href="/2026/12/22/上下文中的有效信息占比，真的可以计算吗？——从香农信息论到V-Information/"> <div class="post-nav-label">较早一篇 →</div> <div class="post-nav-title">上下文中的有效信息占比，真的可以计算吗？——从香农信息论到 V-Information</div> </a> </nav> </footer> </article> <aside class="toc-aside" aria-label="文章目录" data-pagefind-ignore> <div class="toc-header"> <span class="toc-title">On This Page</span> <span class="toc-count">12</span> </div> <ul class="toc-list" id="toc-list"> <li> <a href="#swarm-带来的实际提升"> Swarm 带来的实际提升 </a> </li><li> <a href="#几项与我的假设高度相关的实证研究"> 几项与我的假设高度相关的实证研究 </a> </li><li> <a href="#有限预算下的动态分支"> 有限预算下的动态分支 </a> </li><li> <a href="#如何证明-swarm-本身到底有没有收益"> 如何证明 Swarm 本身到底有没有收益？ </a> </li><li> <a href="#小结"> 小结 </a> </li><li> <a href="#预算机制与二阶搜索"> 预算机制与二阶搜索 </a> </li><li> <a href="#让模型自行决定-context-分裂"> 让模型自行决定 Context 分裂 </a> </li><li> <a href="#如何提高优质路径被选中的概率"> 如何提高优质路径被选中的概率？ </a> </li><li> <a href="#重新划分研究边界"> 重新划分研究边界 </a> </li><li> <a href="#planner-和-worker-能否融合"> Planner 和 Worker 能否融合？ </a> </li><li> <a href="#context-tree-不能完全替代-cairn-的图"> Context Tree 不能完全替代 Cairn 的图 </a> </li><li> <a href="#最值得验证的假设"> 最值得验证的假设 </a> </li> </ul> </aside> </div> <script>
+    (function () {
+      var bar = document.getElementById('progress-bar');
+      var tocLinks = Array.from(document.querySelectorAll('#toc-list a'));
+      var headings = tocLinks
+        .map(function (a) {
+          var id = decodeURIComponent((a.getAttribute('href') || '').slice(1));
+          return document.getElementById(id);
+        })
+        .filter(Boolean);
+
+      function onScroll() {
+        var st = document.documentElement.scrollTop || document.body.scrollTop;
+        var sh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        if (bar) {
+          bar.style.width = sh > 0 ? Math.min(100, (st / sh) * 100) + '%' : '0%';
+        }
+
+        if (!headings.length) return;
+        var activeId = headings[0].id;
+        for (var i = 0; i < headings.length; i++) {
+          if (headings[i].getBoundingClientRect().top <= 125) {
+            activeId = headings[i].id;
+          } else {
+            break;
+          }
+        }
+        tocLinks.forEach(function (a) {
+          var targetId = decodeURIComponent((a.getAttribute('href') || '').slice(1));
+          var isActive = targetId === activeId;
+          a.classList.toggle('active', isActive);
+          if (isActive) {
+            var aside = a.closest('.toc-aside');
+            if (aside) {
+              var aRect = a.getBoundingClientRect();
+              var sRect = aside.getBoundingClientRect();
+              if (aRect.top < sRect.top + 30 || aRect.bottom > sRect.bottom - 30) {
+                a.scrollIntoView({ block: 'nearest' });
+              }
+            }
+          }
+        });
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    })();
+  </script>  </main> <footer class="site-footer"> <div class="site-footer-inner"> <span>© 2024–2026 hada · Warm Editorial</span> <div class="footer-links"> <a href="/rss.xml">RSS</a> <a href="/sitemap.xml">Sitemap</a> <a href="https://github.com/hadagaga" target="_blank" rel="noopener noreferrer">GitHub ↗</a> </div> </div> </footer> <!-- Cmd+K Spotlight Search Modal --> <div class="modal-backdrop" id="search-modal" role="dialog" aria-modal="true" aria-label="站内搜索"> <div class="search-modal"> <div class="search-input-wrap"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--text-muted);flex-shrink:0;"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <input type="text" class="search-input" id="search-input" placeholder="全文搜索标题、正文、公式关键词、分类或标签…" autocomplete="off"> <span class="kbd">ESC</span> </div> <div class="search-results" id="search-results"></div> </div> </div> <script>
+      (function () {
+        /* 1. Color mode toggle & system preference listener */
+        var modeBtn = document.getElementById('mode-toggle-btn');
+        var modeIcon = document.getElementById('mode-icon');
+
+        function syncModeIcon() {
+          var current = document.documentElement.getAttribute('data-mode') || 'light';
+          if (modeIcon) modeIcon.textContent = current === 'dark' ? '🌙' : '☀️';
+        }
+        syncModeIcon();
+
+        if (modeBtn) {
+          modeBtn.addEventListener('click', function () {
+            var current = document.documentElement.getAttribute('data-mode') || 'light';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-mode', next);
+            localStorage.setItem('hada-color-mode', next);
+            syncModeIcon();
+          });
+        }
+
+        if (window.matchMedia) {
+          window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) {
+            if (!localStorage.getItem('hada-color-mode')) {
+              document.documentElement.setAttribute('data-mode', e.matches ? 'dark' : 'light');
+              syncModeIcon();
+            }
+          });
+        }
+
+        /* 2. Copy code button delegation */
+        document.addEventListener('click', function (e) {
+          var btn = e.target.closest && e.target.closest('[data-copy-code]');
+          if (!btn) return;
+          var win = btn.closest('.code-window');
+          var codeEl = win && win.querySelector('pre code');
+          if (!codeEl) return;
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText(codeEl.innerText);
+          }
+          btn.textContent = 'Copied ✓';
+          setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+        });
+
+        /* 3. Spotlight Cmd+K Search (Pagefind full-text in prod + /search-index.json fallback in dev) */
+        var modal = document.getElementById('search-modal');
+        var input = document.getElementById('search-input');
+        var resultsEl = document.getElementById('search-results');
+        var openBtn = document.getElementById('open-search-btn');
+        var pagefind = null;
+        var pagefindTried = false;
+        var fallbackIndex = null;
+        var selectedIdx = 0;
+
+        async function ensureSearchReady() {
+          if (!pagefindTried) {
+            pagefindTried = true;
+            try {
+              pagefind = await import('/pagefind/pagefind.js');
+              await pagefind.init();
+            } catch (_) {
+              pagefind = null;
+            }
+          }
+          if (!fallbackIndex) {
+            try {
+              var res = await fetch('/search-index.json');
+              if (res.ok) fallbackIndex = await res.json();
+            } catch (_) {
+              fallbackIndex = [];
+            }
+          }
+        }
+
+        function escapeHtml(str) {
+          return String(str).replace(/[&<>"']/g, function (c) {
+            return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+          });
+        }
+
+        async function runSearch(query) {
+          var q = query.trim();
+          selectedIdx = 0;
+
+          if (!q) {
+            var recent = (fallbackIndex || []).slice(0, 8);
+            renderItems(recent.map(function (p) {
+              return {
+                url: p.url,
+                title: p.title,
+                excerpt: p.description,
+                meta: p.date + ' · ' + p.category + ' · ' + p.words,
+              };
+            }));
+            return;
+          }
+
+          if (pagefind) {
+            try {
+              var search = await pagefind.search(q);
+              var data = await Promise.all(search.results.slice(0, 12).map(function (r) { return r.data(); }));
+              if (data.length) {
+                renderItems(data.map(function (d) {
+                  return {
+                    url: d.url,
+                    title: (d.meta && d.meta.title) || d.url,
+                    excerptHtml: d.excerpt,
+                    meta: (d.meta && d.meta.date ? d.meta.date + ' · ' : '') + ((d.meta && d.meta.category) || '全文匹配'),
+                  };
+                }));
+                return;
+              }
+            } catch (_) {}
+          }
+
+          var kw = q.toLowerCase();
+          var hits = (fallbackIndex || []).filter(function (p) {
+            return (
+              p.title.toLowerCase().includes(kw) ||
+              p.description.toLowerCase().includes(kw) ||
+              p.category.toLowerCase().includes(kw) ||
+              (p.tags || []).some(function (t) { return t.toLowerCase().includes(kw); })
+            );
+          }).slice(0, 12);
+
+          renderItems(hits.map(function (p) {
+            return {
+              url: p.url,
+              title: p.title,
+              excerpt: p.description,
+              meta: p.date + ' · ' + p.category + ' · ' + p.words,
+            };
+          }), q);
+        }
+
+        function renderItems(items, query) {
+          if (!resultsEl) return;
+          if (!items.length) {
+            resultsEl.innerHTML = '<div class="search-empty">未找到匹配「' + escapeHtml(query || '') + '」的内容</div>';
+            return;
+          }
+          resultsEl.innerHTML = items.map(function (item, idx) {
+            var excerptBlock = item.excerptHtml
+              ? '<div class="search-item-excerpt">' + item.excerptHtml + '</div>'
+              : item.excerpt
+                ? '<div class="search-item-excerpt">' + escapeHtml(item.excerpt) + '</div>'
+                : '';
+            return (
+              '<a class="search-item' + (idx === 0 ? ' selected' : '') + '" href="' + escapeHtml(item.url) + '">' +
+                '<div class="search-item-title">' + escapeHtml(item.title) + '</div>' +
+                excerptBlock +
+                '<div class="search-item-meta"><span>' + escapeHtml(item.meta) + '</span></div>' +
+              '</a>'
+            );
+          }).join('');
+        }
+
+        async function openSearch() {
+          if (!modal || !input) return;
+          modal.classList.add('open');
+          input.value = '';
+          input.focus();
+          await ensureSearchReady();
+          runSearch('');
+        }
+
+        function closeSearch() {
+          if (modal) modal.classList.remove('open');
+        }
+
+        if (openBtn) openBtn.addEventListener('click', openSearch);
+        if (modal) {
+          modal.addEventListener('click', function (e) {
+            if (e.target === modal) closeSearch();
+          });
+        }
+        if (input) {
+          var timer = null;
+          input.addEventListener('input', function (e) {
+            clearTimeout(timer);
+            timer = setTimeout(function () { runSearch(e.target.value); }, 100);
+          });
+        }
+
+        document.addEventListener('keydown', function (e) {
+          if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+            e.preventDefault();
+            if (modal && modal.classList.contains('open')) closeSearch();
+            else openSearch();
+            return;
+          }
+          if (!modal || !modal.classList.contains('open')) return;
+          if (e.key === 'Escape') {
+            closeSearch();
+            return;
+          }
+          var links = resultsEl ? Array.from(resultsEl.querySelectorAll('.search-item')) : [];
+          if (!links.length) return;
+          if (e.key === 'ArrowDown') {
+            e.preventDefault();
+            selectedIdx = (selectedIdx + 1) % links.length;
+            links.forEach(function (el, i) { el.classList.toggle('selected', i === selectedIdx); });
+            links[selectedIdx].scrollIntoView({ block: 'nearest' });
+          } else if (e.key === 'ArrowUp') {
+            e.preventDefault();
+            selectedIdx = (selectedIdx - 1 + links.length) % links.length;
+            links.forEach(function (el, i) { el.classList.toggle('selected', i === selectedIdx); });
+            links[selectedIdx].scrollIntoView({ block: 'nearest' });
+          } else if (e.key === 'Enter') {
+            e.preventDefault();
+            links[selectedIdx].click();
+          }
+        });
+      })();
+    </script> </body> </html>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 450" width="920" height="450">
+  <rect width="920" height="450" rx="16" fill="#faf8f4" stroke="#e2d9cc" stroke-width="1.5"/>
+
+  <!-- 标题 -->
+  <text x="460" y="38" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="16" font-weight="600" fill="#2d4e73">固定总预算下：朴素大规模并行 vs 有限预算动态分支</text>
+
+  <!-- 左栏：朴素大规模并行 -->
+  <rect x="34" y="60" width="414" height="360" rx="14" fill="#ffffff" stroke="#bdcfe1" stroke-width="1.6"/>
+  <rect x="52" y="76" width="378" height="34" rx="10" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+  <text x="241" y="98" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="600" fill="#2d4e73">朴素并行 Swarm（盲目扩大搜索宽度）</text>
+
+  <!-- 预算稀释对照条 -->
+  <text x="54" y="136" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" fill="#2c3540">① 单 Agent 获完整预算（深度充足）</text>
+  <rect x="54" y="146" width="374" height="28" rx="7" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.4"/>
+  <text x="241" y="165" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#196858">100% 预算 → 理想示例成功率 40.0%</text>
+
+  <text x="54" y="200" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" fill="#2c3540">② 拆成 4 个子 Agent（每路仅 1/4 预算，走得过浅）</text>
+  <rect x="54" y="210" width="88" height="28" rx="6" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.3"/>
+  <text x="98" y="229" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#2d4e73">1/4 · 5%</text>
+  <rect x="149" y="210" width="88" height="28" rx="6" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.3"/>
+  <text x="193" y="229" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#2d4e73">1/4 · 5%</text>
+  <rect x="244" y="210" width="88" height="28" rx="6" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.3"/>
+  <text x="288" y="229" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#2d4e73">1/4 · 5%</text>
+  <rect x="339" y="210" width="88" height="28" rx="6" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.3"/>
+  <text x="383" y="229" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#2d4e73">1/4 · 5%</text>
+
+  <rect x="54" y="248" width="374" height="30" rx="8" fill="#ffefdf" stroke="#ebc7a5" stroke-width="1.3"/>
+  <text x="241" y="268" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#984919">四路并行理想总体成功率仅 18.5%（反不如单路）</text>
+
+  <line x1="54" y1="296" x2="428" y2="296" stroke="#e2d9cc" stroke-width="1"/>
+
+  <!-- 三项瓶颈 -->
+  <text x="58" y="320" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#2c3540">· <tspan font-weight="600" fill="#2d4e73">成本与缓存竞争</tspan>：新增输出与工具调用无法被缓存消除</text>
+  <text x="58" y="346" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#2c3540">· <tspan font-weight="600" fill="#2d4e73">失败经验浪费</tspan>：各分支完全隔离，重复踩同样的坑</text>
+  <text x="58" y="372" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#2c3540">· <tspan font-weight="600" fill="#2d4e73">验证鸿沟</tspan>：Pass@N 升高 ≠ Agent 能自主选出正确解</text>
+
+  <text x="241" y="404" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" fill="#637384">结论：单纯堆高并发规模，在固定预算下未必正向</text>
+
+  <!-- 右栏：有限预算动态分支 -->
+  <rect x="472" y="60" width="414" height="360" rx="14" fill="#ffefdf" fill-opacity="0.32" stroke="#ebc7a5" stroke-width="1.8"/>
+  <rect x="490" y="76" width="378" height="34" rx="10" fill="#ffefdf" stroke="#ebc7a5" stroke-width="1.3"/>
+  <text x="679" y="98" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14" font-weight="600" fill="#984919">有限预算动态分支（D 组研究思路）</text>
+
+  <!-- 4 步受控流程卡片 -->
+  <rect x="492" y="124" width="374" height="48" rx="10" fill="#ffffff" stroke="#e2d9cc" stroke-width="1.3"/>
+  <text x="506" y="145" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="600" fill="#2d4e73">1. 遇真正分歧再分叉</text>
+  <text x="506" y="163" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#637384">由主 Agent 提出竞争路径，从同一状态出发，不每步盲目铺开</text>
+
+  <line x1="679" y1="172" x2="679" y2="184" stroke="#637384" stroke-width="1.4"/>
+  <polygon points="675,181 679,187 683,181" fill="#637384"/>
+
+  <rect x="492" y="187" width="374" height="48" rx="10" fill="#ffffff" stroke="#e2d9cc" stroke-width="1.3"/>
+  <text x="506" y="208" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="600" fill="#2d4e73">2. 有界队列调度 ＋ 动态预算分配</text>
+  <text x="506" y="226" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#637384">逻辑分支数可大于物理并发，限制在途请求、子进程与环境读写</text>
+
+  <line x1="679" y1="235" x2="679" y2="247" stroke="#637384" stroke-width="1.4"/>
+  <polygon points="675,244 679,250 683,244" fill="#637384"/>
+
+  <rect x="492" y="250" width="374" height="48" rx="10" fill="#ffffff" stroke="#a8d4c4" stroke-width="1.5"/>
+  <text x="506" y="271" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="600" fill="#196858">3. 共享证据索引（空间维度记忆）</text>
+  <text x="506" y="289" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#637384">只共享事实、失败条件与产物索引按需回读，写操作隔离工作区</text>
+
+  <line x1="679" y1="298" x2="679" y2="310" stroke="#637384" stroke-width="1.4"/>
+  <polygon points="675,307 679,313 683,307" fill="#637384"/>
+
+  <rect x="492" y="313" width="374" height="48" rx="10" fill="#ffffff" stroke="#e2d9cc" stroke-width="1.3"/>
+  <text x="506" y="334" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" font-weight="600" fill="#984919">4. 可验证即提前终止</text>
+  <text x="506" y="352" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#637384">拿到有效结果即停其余分支；无法验证时交由主 Agent 继续判断</text>
+
+  <!-- 底部总结胶囊 -->
+  <rect x="492" y="376" width="374" height="30" rx="8" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.3"/>
+  <text x="679" y="396" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#196858">Harness 管调度、隔离与可见性，把路径判断权留给模型</text>
+</svg>

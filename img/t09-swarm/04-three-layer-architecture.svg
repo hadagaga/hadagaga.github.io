@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420">
+  <rect width="920" height="420" rx="16" fill="#faf8f4" stroke="#e2d9cc" stroke-width="1.5"/>
+
+  <!-- 标题 -->
+  <text x="460" y="38" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="16" font-weight="600" fill="#2d4e73">重新划分研究边界：搜索调度层 · Agent 运行层 · Model 层</text>
+
+  <!-- 第 1 层：搜索调度层 -->
+  <rect x="44" y="62" width="832" height="88" rx="14" fill="#ffefdf" fill-opacity="0.85" stroke="#ebc7a5" stroke-width="1.8"/>
+  <rect x="64" y="80" width="124" height="52" rx="10" fill="#984919"/>
+  <text x="126" y="103" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="600" fill="#faf8f4">搜索调度层</text>
+  <text x="126" y="121" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#ffefdf">多 Agent 协同</text>
+
+  <text x="210" y="96" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14.5" font-weight="600" fill="#984919">Cairn / Swarm / Context Tree</text>
+  <text x="210" y="119" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#2c3540">决定启动哪些分支、沿哪条路径探索、全局预算分配与跨分支证据可见性</text>
+  <text x="210" y="138" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#637384">研究目标：如何让多个 Agent 更有效地组织求解过程</text>
+
+  <!-- 层间接口 1 -->
+  <line x1="460" y1="150" x2="460" y2="188" stroke="#637384" stroke-width="1.8"/>
+  <polygon points="455,184 460,192 465,184" fill="#637384"/>
+  <rect x="206" y="158" width="508" height="24" rx="12" fill="#ffffff" stroke="#e2d9cc" stroke-width="1.2"/>
+  <text x="460" y="174" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#2c3540">仅暴露通用原语：会话快照 / 状态恢复 / 单分支预算控制 / 停止信号</text>
+
+  <!-- 第 2 层：Agent 运行层 -->
+  <rect x="44" y="192" width="832" height="88" rx="14" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.8"/>
+  <rect x="64" y="210" width="124" height="52" rx="10" fill="#196858"/>
+  <text x="126" y="233" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="600" fill="#faf8f4">Agent 运行层</text>
+  <text x="126" y="251" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#e4f3ed">薄 Harness</text>
+
+  <text x="210" y="226" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14.5" font-weight="600" fill="#196858">FinalHalo（通用运行基础设施）</text>
+  <text x="210" y="249" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#2c3540">AgentLoop、Context 管理、工具执行、索引式归档与压缩、单次预算控制</text>
+  <text x="210" y="268" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#637384">关键边界：无需知道自己正被哪套搜索算法调度，保持基线不变才能测出上层策略价值</text>
+
+  <!-- 层间接口 2 -->
+  <line x1="460" y1="280" x2="460" y2="314" stroke="#637384" stroke-width="1.8"/>
+  <polygon points="455,310 460,318 465,310" fill="#637384"/>
+  <rect x="268" y="286" width="384" height="24" rx="12" fill="#ffffff" stroke="#e2d9cc" stroke-width="1.2"/>
+  <text x="460" y="302" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#2c3540">条件概率映射 P(Aₜ | Cₜ) 与工具执行结果往返</text>
+
+  <!-- 第 3 层：Model 层 -->
+  <rect x="44" y="318" width="832" height="78" rx="14" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.6"/>
+  <rect x="64" y="333" width="124" height="48" rx="10" fill="#2d4e73"/>
+  <text x="126" y="354" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="600" fill="#faf8f4">Model 层</text>
+  <text x="126" y="371" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#ecf2fa">推理与生成</text>
+
+  <text x="210" y="351" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="14.5" font-weight="600" fill="#2d4e73">底层大模型（固定权重与推理配置）</text>
+  <text x="210" y="375" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" fill="#2c3540">在给定 Context 下产生一阶解题动作与二阶策略判断；上层不改模型能力，只最大化有效轨迹概率</text>
+</svg>

@@ -1,0 +1,475 @@
+<!DOCTYPE html><html lang="zh-CN"> <head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>FinalHalo 已开源——薄 Harness 已达瓶颈，转向调度策略研究 · hada 的个人博客</title><meta name="description" content="FinalHalo 正式开源：公开 Cybench、TsecBench 成绩与约 120 元账单，拆解成组持久化、Micro/Auto 折叠归档、尾部回读与子 Agent 租约，复盘瓶颈并转向 FinalTree 调度研究。"><meta name="author" content="hada"><link rel="canonical" href="https://hada.asia/2026/12/28/FinalHalo%E5%B7%B2%E5%BC%80%E6%BA%90%E2%80%94%E2%80%94%E8%96%84Harness%E5%B7%B2%E8%BE%BE%E7%93%B6%E9%A2%88%EF%BC%8C%E8%BD%AC%E5%90%91%E8%B0%83%E5%BA%A6%E7%AD%96%E7%95%A5%E7%A0%94%E7%A9%B6/"><link rel="icon" type="image/jpeg" href="/img/avatar.jpg"><link rel="apple-touch-icon" href="/img/avatar.jpg"><link rel="alternate" type="application/rss+xml" title="hada 的个人博客" href="/rss.xml"><!-- Open Graph --><meta property="og:type" content="website"><meta property="og:title" content="FinalHalo 已开源——薄 Harness 已达瓶颈，转向调度策略研究 · hada 的个人博客"><meta property="og:description" content="FinalHalo 正式开源：公开 Cybench、TsecBench 成绩与约 120 元账单，拆解成组持久化、Micro/Auto 折叠归档、尾部回读与子 Agent 租约，复盘瓶颈并转向 FinalTree 调度研究。"><meta property="og:url" content="https://hada.asia/2026/12/28/FinalHalo%E5%B7%B2%E5%BC%80%E6%BA%90%E2%80%94%E2%80%94%E8%96%84Harness%E5%B7%B2%E8%BE%BE%E7%93%B6%E9%A2%88%EF%BC%8C%E8%BD%AC%E5%90%91%E8%B0%83%E5%BA%A6%E7%AD%96%E7%95%A5%E7%A0%94%E7%A9%B6/"><meta property="og:site_name" content="hada 的个人博客"><!-- Prevent flash of incorrect color scheme: follow system by default + remember user override --><script>
+      (function () {
+        var saved = localStorage.getItem('hada-color-mode');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var mode = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-mode', mode);
+      })();
+    </script><link rel="stylesheet" href="/_astro/_slug_.Bay5WVyz.css"></head> <body> <div id="progress-bar" aria-hidden="true"></div> <header class="topbar"> <div class="topbar-inner"> <a class="brand" href="/"> <img class="brand-avatar" src="/img/avatar.jpg" alt="hada" width="26" height="26"> <span>hada</span> <span class="brand-domain">hada.asia</span> </a> <nav class="nav-links" aria-label="主导航"> <a class="nav-link" href="/">首页</a> <a class="nav-link" href="/archives/">归档</a> <a class="nav-link" href="/categories/">分类</a> <a class="nav-link" href="/tags/">标签</a> </nav> <div class="nav-actions"> <button type="button" class="search-trigger" id="open-search-btn" aria-label="站内搜索"> <span class="search-trigger-text">搜索文章…</span> <span class="kbd">⌘K</span> </button> <a class="icon-btn" href="/rss.xml" title="RSS 订阅" aria-label="RSS 订阅"> <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"> <path d="M4 11a9 9 0 0 1 9 9"></path> <path d="M4 4a16 16 0 0 1 16 16"></path> <circle cx="5" cy="19" r="1"></circle> </svg> </a> <button type="button" class="icon-btn" id="mode-toggle-btn" title="切换浅色/深色模式" aria-label="切换深浅色模式"> <span id="mode-icon">☀️</span> </button> </div> </div> </header> <main>  <div class="article-shell"> <article data-pagefind-body> <header class="article-header"> <div class="article-kicker"> <span class="pill" data-pagefind-meta="category"> AI Agent </span> <time datetime="2026-12-28" data-pagefind-meta="date">2026-12-28</time> <span>·</span> <span>1.1 万字</span> <span>·</span> <span>约 26 分钟阅读</span> </div> <h1 data-pagefind-meta="title">FinalHalo 已开源——薄 Harness 已达瓶颈，转向调度策略研究</h1> <div class="article-lead">FinalHalo 正式开源：公开 Cybench、TsecBench 成绩与约 120 元账单，拆解成组持久化、Micro/Auto 折叠归档、尾部回读与子 Agent 租约，复盘瓶颈并转向 FinalTree 调度研究。</div> <div class="article-tags" data-pagefind-ignore> <a class="tag-chip" href="/tags/#AI">#AI</a><a class="tag-chip" href="/tags/#FinalHalo">#FinalHalo</a><a class="tag-chip" href="/tags/#FinalTree">#FinalTree</a><a class="tag-chip" href="/tags/#Agent%20Harness">#Agent Harness</a><a class="tag-chip" href="/tags/#Context%20Engineering">#Context Engineering</a> </div> </header> <div class="prose" id="article-prose"><h2 id="前言">前言</h2>
+<blockquote>
+<p>仓库地址：<a href="https://github.com/hadagaga/FinalHalo" target="_blank" rel="noopener noreferrer">https://github.com/hadagaga/FinalHalo</a></p>
+</blockquote>
+<p>FinalHalo 作为我在开发了一个为了设计而设计的「信息模型」后，痛定思痛开发的一个最小薄harness，在一个月左右的开发过程中，该harness项目已经迭代到了我认为的瓶颈期了，很明显的信号是我现在在这个项目上已经无事可做了。而我个人的能力实在有限，所以我现在选择了开源，寄希望于开源社区能帮助我，给出更多优秀的迭代建议。这是FinalHalo到目前为止，在TsecBench上取得的一些成果。</p>
+<p><img src="/img/t12-finalhalo-to-finaltree/00a-tsecbench-scores.png" alt="FinalHalo 在 TsecBench 与 Cybench 上的公开成绩" loading="lazy" decoding="async"></p>
+<p>Cybench 榜三、v1 97.14 领先、v2 83.14 未上榜，三套跑下来在梁文谷时期的总开销大概 120 元——放到有大量调度策略的多 Agent 面前确实不算高，但仅作为一个无固定调度流程、偏单主循环的薄 harness，我认为这个成绩也还算说得过去了，而这三个测试集的具体花费如下：</p>
+<p><strong>TsecBench v2</strong>：</p>
+<p><img src="/img/t12-finalhalo-to-finaltree/00b-cost-v2.png" alt="TsecBench v2 API 消费统计" loading="lazy" decoding="async"></p>
+<p>而关于 <strong>v1</strong> 和 <strong>Cybench</strong>，由于两个实验花费混杂在了一起，所以这边就只能给出一个总的消费，不能给完整的花费了：</p>
+<p><img src="/img/t12-finalhalo-to-finaltree/00c-cost-v1-cybench.png" alt="TsecBench v1 与 Cybench 合并 API 消费统计" loading="lazy" decoding="async"></p>
+<p>正如前面所说，到目前为止我的薄harness，已经到了一个迭代的瓶颈期，所以我后续的研究方向会从薄harness的迭代，转向Agent调度的开发。本篇文章主要是介绍我的FinalHalo的一些机制和理论依据，以及我后续在Agent调度机制上的研究方向。</p>
+<h2 id="finalhalo">FinalHalo</h2>
+<p>在《探寻 Agent 的本质》一文里，我介绍 FinalHalo 时，核心仅是一个 Agent Loop，且给模型提供了五个工具。但在后续迭代中，我根据实验数据，又在五工具的基础上增加了两个我认为必要的工具。</p>
+<p>在早期确实只有 <code>read_file</code>、<code>write_file</code>、<code>bash</code>、<code>python3</code> 和 <code>agent</code>，分别用来读写文件、执行命令、运行 Python 和委派子 Agent。后来又加了一个 <code>history</code>，用来翻本次会话的历史记录，主要配合 Micro 折叠和 Auto 归档。到了涉及技能调度时，我注意到本地技能管理工具 <code>Skills-manager-cli</code> 仅能用来管理技能目录，而非检索技能，所以我后面又增加了一个通过 LLM 检索技能的机制——至于为什么没用向量模型，一开始是因为 TsecBench 不让用向量模型，我在后续实验验证时也发现 LLM 检索的效果大部分差不多、小部分还更好，于是固定为了通过 LLM 去检索。因此现在如果本地有可用的技能目录，还会提供一个 <code>skill</code> 工具，可以按分类列出技能，或者让模型根据当前的需求检索，拿到路径后再用 <code>read_file</code> 去读具体内容。</p>
+<p>因此我现在所说的“薄”，主要看我在代码里替模型规定或者规划了多少求解步骤，让模型在执行任务时有没有多添加会让模型束手束脚的流程或者规范。而至于模型怎么把手里的工具组合起来解决一个问题，如何制定探索计划和路径，我依然尽量留给它自己决定。也就是最大限度的释放模型本身的能力。</p>
+<p>按照我在前几篇文章里给自己划的研究范围，Agent = Model + Harness。我们先把模型和推理配置固定下来，假设连续两次请求，模型能看到的内容完全相同，而我在 SQLite 里多存了十条记录，那这对它这一次回答能有什么帮助？这就得等我把其中某条记录放进请求，或者提供一条它能顺着找回去的线索，这件事才有机会影响它接下来怎么做。</p>
+<p>这就是我之前反复提到的“信息可见性”。</p>
+<h3 id="从一次工具调用说起">从一次工具调用说起</h3>
+<p>前面说我在 SQLite 里多存了十条记录，可能各位会觉得有点奇怪。既然我都已经把记录存下来了，那我在下次请求模型的时候，把这十条记录一起发给模型不就行了吗？</p>
+<p>如果这十条记录就是当前会话里刚刚产生的消息，而且模型的上下文窗口也还够用，那我确实可以直接把它们带上。但我们不妨先看看，这些消息是怎么来的。</p>
+<p>假设我刚刚修改了一个函数，改完以后发现有个单元测试过不了了。现在我把这个项目交给 FinalHalo，让它帮我看看我到底改错了什么地方。</p>
+<p>如果是我自己来排查，我可能会先看看这个测试到底测了些什么，再对照着看一下我刚刚改过的函数。我们暂且假设模型和我想的一样，也打算先读一下这两个文件。</p>
+<p>这里有个细节。模型在第一次回复我的时候，还不知道这两个文件里写了些什么。它只是在这一次回复里发起了两次 <code>read_file</code> 调用，告诉 FinalHalo 它想读哪两个文件。接下来，FinalHalo 才会去执行这两次调用，将读取到的内容分别作为工具执行结果返回给模型。</p>
+<p>沿用我在前文里的记号，我们把用户输入记作 U，模型的回复记作 A，工具返回的结果记作 T。为了方便大家看，我先省略系统提示词和工具定义，那么到了 FinalHalo 第二次请求模型的时候，FinalHalo 需要带上的消息就有这么几条。</p>
+<p><code>U（帮我排查测试失败的原因）→ A₁（要求读两个文件）→ T₁（测试代码）→ T₂（函数实现）</code></p>
+<p>模型拿到这两份代码以后，可能会觉得光看代码还不太好判断，得实际跑一下这个测试。于是模型又发起了一次工具调用，FinalHalo 又把这次调用和测试结果追加到前面的消息后面，再去请求模型。如此往复，直到模型给出最终答复，或者这次运行被中止。</p>
+<p>这也就是我前面提到的 Agent Loop。</p>
+<p><img src="/img/t12-finalhalo-to-finaltree/01-agent-loop-and-group.svg" alt="图 1：Agent Loop 与成组处理：一次读取两个文件的消息流转" loading="lazy" decoding="async" class="editorial-svg"></p>
+<p>如果各位去看 FinalHalo 的源码，会发现我在处理上面这几条消息的时候，有两个地方都得考虑把 A₁、T₁ 和 T₂ 放在一起。</p>
+<p>一个是在保存消息的时候。假设 FinalHalo 刚把 A₁ 和 T₁ 写进数据库，程序就中断了。等我下次重新加载这个会话，模型明明要求读两个文件，数据库里却只有一份回执。所以我会等这一批工具执行完，再让 FinalHalo 通过同一个数据库事务把这三条消息一起保存下来。</p>
+<p>另一个是在压缩上下文的时候。假设现在数据库里的三条消息都在，但我为了多保留一点最近的工作记录，恰好从 T₂ 这个位置往后保留。那下一轮模型虽然还能看到函数实现，发起这次读取的那条消息却已经被我归档了。这样一来，工具回执就找不到与它配对的调用了。</p>
+<p>前一个问题，我可以打开数据库去查。后一个问题，我就算把数据库从头到尾查一遍，看到的也还是三条完完整整的消息。我得再去看一眼，<strong>FinalHalo 最后到底把哪些消息发给了模型</strong>。</p>
+<h3 id="数据库里明明有模型怎么没看到">数据库里明明有，模型怎么没看到？</h3>
+<p>上面这个从 T₂ 处截断的情况，是我为了说明为什么要把消息成组处理举的例子。而在实际开发 FinalHalo 的时候，我还真遇到过一次数据库里有记录，模型却没能看到原文的情况。</p>
+<p>当时工具已经执行完了，我在数据库里也能查到工具返回的内容。可等我把紧接着的那次模型请求拿出来一看，原本应该放工具结果的地方，就只剩了一句折叠提示。</p>
+<p>我一开始考虑的是，随着任务越做越长，模型可能会忘掉它之前看过的东西。结果这次倒好，模型连第一遍都还没看，我就先给它折叠掉了。</p>
+<p>后来我查了一下，发现 FinalHalo 在前后两处估算剩余窗口时，用的计算口径不一致。前面检查的时候，程序判断剩余空间还足够，所以没有提前处理旧消息。等到了最后兜底的时候，程序又发现这次请求的内容已经超出了可用窗口，于是直接把刚刚返回的那一组工具结果给折叠了。</p>
+<p>那我能不能规定，最新的一组工具结果无论如何都不许折叠？</p>
+<p>我们还是回到刚才那个单元测试。假设模型跑了一次测试，工具返回的日志特别长，长到我把之前读过的那两份代码都从请求里拿掉，剩下的窗口依然放不下这份日志。这个时候我要是坚持把日志原样发过去，那下一次请求就会因为上下文超长而失败。</p>
+<p>所以我后来调整的是 FinalHalo 处理这些消息的先后顺序。</p>
+<p>每次请求模型之前，FinalHalo 都得先估算一下，这次请求大概要占多大的上下文窗口。如果上一次模型服务返回了输入 Token 用量，而且前面的消息没有改动，FinalHalo 就可以在这个数的基础上，再估算后来新增的消息占了多少。如果没有可用的记录，FinalHalo 就在本地重新估算。除了这次要发出去的内容，我还得给模型的回复留出空间，考虑下一轮工具调用可能又会带回来多少内容。</p>
+<p>窗口够用的时候，我尽量保留原来的消息。等到窗口吃紧了，FinalHalo 才开始尝试前面提到的 Micro 折叠和 Auto 归档。</p>
+<p><strong>先说 MicroCompact</strong>。假设模型已经看过前面那两份代码，后续又跑了很多轮测试。现在我要给最新的测试日志腾点地方，最简单的办法就是把比较早的 T₁ 和 T₂ 折叠起来。</p>
+<p>模型下次再看这段对话，仍然能看到自己当时要求读哪两个文件，每次读取也都有对应的回执。只是原来回执里放的是大段代码，现在 FinalHalo 给它留了一小段预览和原始消息的编号。模型如果还想看某个函数的具体实现，就可以拿着这个编号去翻历史。</p>
+<p>对于比较早、篇幅又很长的模型回复，FinalHalo 也可以做类似的处理。这一步里我改动的都是当前工作上下文，SQLite 里保存的原始记录依然还在。</p>
+<p><strong>那为什么有了 MicroCompact，我还需要再做一个 AutoCompact</strong>？</p>
+<p>因为模型每跑一轮，FinalHalo 都得往上下文里追加新的消息。哪怕我把前面每一份文件、每一次测试的输出都折叠成一小段预览，模型当时发起的调用、回执和预览本身也要占空间。任务一直做下去，光是这些内容就能越积越多。</p>
+<p>所以当折叠也腾不出多少空间的时候，FinalHalo 就会把较早的一段交互整体归档，在数据库里记下从哪条消息开始保留最近的工作记录。到了下一次请求，模型还能看到用户之前给出的要求和最近这段工作记录，但前面那些已经归档的工具调用和回执就不用再一条条带上了。</p>
+<p>这时候又有一个问题。假设模型刚刚花了几十轮排除了好几种可能的原因，我把这几十轮交互一并归档以后，模型怎么知道哪些地方已经查过了？</p>
+<p>这也就是为什么我后来在 Auto 归档时又增加了一次模型调用的原因。FinalHalo 会把上一次的交接摘要和这次新增归档记录的预览交给模型，让模型整理一下，前面已经验证了什么，哪些还只是猜测，接下来还有哪些问题没解决。对于其中的关键结论，我还会要求模型把对应的历史消息编号一起留下来，方便后续核对。</p>
+<p>当然，生成摘要本身也要消耗 Token。如果剩余预算已经不够生成摘要，或者 FinalHalo 把生成的摘要加回去以后，发现整个上下文比压缩前还长，那这一次 FinalHalo 就只记录归档边界，不再附上这份摘要。</p>
+<p>现在再回到刚才那份特别长的测试日志。FinalHalo 会先尝试折叠模型已经看过的旧结果，再尝试归档较早的交互。只有在这些办法都用过以后，窗口依然放不下，FinalHalo 才会把这批还没送给模型的结果也换成带编号的预览。</p>
+<p><img src="/img/t12-finalhalo-to-finaltree/02-compact-and-history-read.svg" alt="图 2：同一段历史的三种模型输入视图：折叠前、MicroCompact 与 AutoCompact" loading="lazy" decoding="async" class="editorial-svg"></p>
+<h3 id="模型要看原来的代码为什么不能再读一次文件">模型要看原来的代码，为什么不能再读一次文件？</h3>
+<p>我最早的处理方式其实就是让模型重新执行一次原来的命令。毕竟我连模型当时调用了什么工具、给工具传了什么参数都保留下来了，再执行一次又有多难呢？</p>
+<p>假设模型第一次读文件时，函数里有个判断条件是 <code>x &#x3C;= 10</code>。后来模型怀疑是边界条件写错了，就把它改成了 <code>x &#x3C; 10</code>，结果原来失败的测试通过了，另外一个测试又过不了了。</p>
+<p>假设这时候已经过去了几十轮，最早读到的函数实现和后面修改它的那段交互都已经被归档了。模型想回头确认一下，自己动手改之前，这个条件里到底带不带等号？</p>
+<p>它要是真听我的话，再用 <code>read_file</code> 读一次，文件里的等号早就被它自己删掉了。</p>
+<p>所以我后面才加了前面提到的 <code>history</code> 工具。模型可以在当前会话里查找当时那一次读取留下来的记录，再根据消息编号，把自己想核对的那几行代码读回来。当然，如果工具当初返回的时候就已经把这几行截掉了，FinalHalo 也没拿到过这几行代码，那后面自然就无从回读了。</p>
+<p>至于读回来的这几行代码应该放在哪里，我最开始觉得这个问题甚至都没什么好讨论的。就拿只触发了 Micro 折叠、还没整段归档的情况来说，假设我把第 3 条消息里的代码折叠了，现在模型要看，我就在第 3 条消息那里给它展开，用完了再折回去。</p>
+<p>这里我忽略了一件事。模型每看一次我给它展开的内容，FinalHalo 都得重新发起一次请求。</p>
+<p>我使用的模型服务可以通过 KV Cache 复用前后两次请求中开头相同的那部分计算，命中缓存的输入费用也更低。假设模型已经做到了第 100 条消息，我现在把第 3 条消息替换成原文，那从第 3 条开始，两次请求的内容就对不上了。第 4 条到第 100 条虽然一个字都没动，模型服务也没法再把它们当成原来那段相同的前缀来复用。</p>
+<p>可模型刚刚为了看这个等号，已经调用了一次 <code>history</code>。按照最开始那个 Agent Loop 的逻辑，FinalHalo 接下来本来就要把这次工具调用的结果追加到上下文末尾。那我直接把这几行代码作为这次调用的结果返回给模型不就行了？</p>
+<p>这样一来，模型看到了原来的代码，我也不用再去动前面那 100 条消息了。后面模型再检索历史时，FinalHalo 还会跳过 <code>history</code> 自己返回的回执，免得同一段代码越查越多。</p>
+<p>我之前拿这两种方式做过一组对照。在那几次测试里，把回读结果追加到末尾以后，模型的输入费用确实降了。不过模型完成任务所发起的请求次数也少了，所以这笔钱里到底有多少是 KV Cache 帮我省下来的，我没办法单独给出一个数字。</p>
+<h3 id="子-agent-的预算用完了任务就失败了吗">子 Agent 的预算用完了，任务就失败了吗？</h3>
+<p>刚才模型翻了一下历史，已经能确认自己动手之前，代码里确实有个等号。那另外一个测试过不了，是不是就一定是模型把这个等号删掉导致的？</p>
+<p>好像也不一定。前面我只告诉了模型有个单元测试过不了，我可没告诉它，修改之前我把其他测试也都跑了一遍，而且全都通过了。</p>
+<p>要弄清楚这一点，模型可以找一份修改前的代码，把同一组测试再跑一遍。如果这组测试比较耗时，主 Agent 也可以把这件事委派给一个子 Agent，自己接着去看那两个测试对边界值的要求到底有没有冲突。</p>
+<p>这里顺便解释一下，为什么我在前言里说它是偏单主循环的薄 harness，FinalHalo 里却又有一个专门用来委派子 Agent 的工具。</p>
+<p>我可以通过 <code>single_agent</code> 配置让一个 Agent 独自完成整个任务。在默认模式下，我也可以把 <code>agent</code> 这个工具提供给模型，让模型根据实际情况决定要不要委派。至于刚才那种一个 Agent 跑测试、另一个 Agent 看代码的分工，只是模型可以选择的一种做法。要是模型看一眼代码就知道问题出在哪儿了，我总不能还让它先去凑齐两个 Agent 再开工吧？</p>
+<p>主 Agent 通过 <code>agent</code> 工具派出去的子 Agent 有自己独立的会话，看不到主 Agent 之前的对话。所以主 Agent 要是只交代一句“你去帮我跑一下刚才那两个测试”，子 Agent 连“刚才那两个”指的是哪两个都不知道。主 Agent 得把测试名称、要验证的代码版本和必要的约束一起告诉它。子 Agent 也不能再往下委派新的子 Agent。</p>
+<p>到这里，主 Agent 倒是可以一边等结果一边做自己的事了。可我作为那个最后要付钱的人，还有个问题得考虑。我给主 Agent 的预算里，到底包不包括子 Agent 花掉的那一部分？</p>
+<p>我在 FinalHalo 里给一次任务设了两个限制。一个是这次任务总共可以消耗多少 Token，另一个是从任务开始到截止，一共可以用多长时间。FinalHalo 也会记录模型请求和工具调用的次数，但我没有再拿这两个次数给任务设一个上限。毕竟同样是读十次文件，模型每次只读十行，和每次把整个文件都读进上下文，后续请求的开销可能差得很远。</p>
+<p>假设主 Agent 和子 Agent 同时开始工作，十分钟后两个 Agent 都做完了。对我来说，我一共等了十分钟。可到了结算 Token 的时候，两个 Agent 在这十分钟里发起的模型请求，我一笔都省不掉。</p>
+<p>所以主 Agent 在委派任务时，得从这次任务的总额度里分一部分 Token 给子 Agent，再约定子 Agent 这一次可以跑多久。我把这次授权叫作一次租约。</p>
+<p>为什么还要给它起个名字？因为我希望主 Agent 后面还能根据子 Agent 的进展，重新决定要在这件事上花多少资源。</p>
+<p>比如子 Agent 已经复现了测试失败，正准备进一步核对原因，这时候它的额度用完了。FinalHalo 会在下一次模型请求前让子 Agent 暂停，进入 <code>budget_wait</code> 状态。主 Agent 查看进展以后，如果觉得有必要让它接着查，就给它续一笔租约。这样子 Agent 就可以从刚才停下来的地方继续，也不用重新去复现一遍问题。</p>
+<p>反过来，如果主 Agent 看完两份测试代码，已经有足够的证据解释这个问题了，它也可以结束子 Agent 的工作。等已经发出去的请求结算完，FinalHalo 再把子 Agent 没用完的额度退回去。当然，如果整个任务的截止时间都到了，主 Agent 也没法靠给子 Agent 续租来延长这次任务。</p>
+<p><img src="/img/t12-finalhalo-to-finaltree/03-lease-and-budget-timeline.svg" alt="图 3：根任务与子 Agent 共用时间轴：租约、暂停续租与双维度预算结算" loading="lazy" decoding="async" class="editorial-svg"></p>
+<p>前面讲上下文窗口的时候，我也一直在说 Token。这里有两个地方很容易混淆。</p>
+<p>假设模型第一轮读了一个很长的文件，后面几轮请求又都带上了这份文件。对于某一次请求，我只需要看这份文件在这一次上下文里占了多大空间。可我要算整个任务的消耗，就得把模型服务每次返回的输入和输出 Token 用量逐次累加起来。哪怕这份文件命中了缓存，输入费用便宜了，FinalHalo 在统计 Token 预算时依然会把这部分输入算进去。</p>
+<p>这也意味着，我现在把文件折叠起来，能给下一次请求腾出空间，但前面几次请求已经消耗的预算可不会跟着退回来。再加上 FinalHalo 得等请求返回以后才知道实际用量，所以也可能出现最后一次请求发出去时还有余额，等结果一回来就已经超额的情况。这部分超出的用量，FinalHalo 也会记下来。</p>
+<h2 id="那么薄-harness-的瓶颈在哪儿">那么，薄 Harness 的瓶颈在哪儿？</h2>
+<p>按照上面的说法，既然一个很长的文件留在上下文里，后面每次请求都得把它再算一遍，那我干脆早点把它折叠掉，是不是就能省下不少预算？</p>
+<p>我们再回头看一眼那个等号。假设模型下一轮恰好就要核对这个判断条件，那我刚刚把文件折叠掉，模型马上就得再发起一次 <code>history</code> 调用。为了让模型看到读回来的那几行代码，FinalHalo 还得把工具回执带上，再请求一次模型。</p>
+<p>如果模型后面再也用不到这个文件，我可能确实省了不少 Token。可要是模型反复要看，我这一来一回折腾了半天，最后说不定还多花了钱。</p>
+<p>我当然可以把折叠的时机再往后调一调。那我怎么知道调到什么时候合适呢？</p>
+<p>我在《探寻 Agent 的本质》里做过一个小实验。我让一个模拟工具分 13 批返回很长的文本，每批末尾都放一个随机码。最后我只问模型，第 2 批和第 13 批末尾的随机码分别是什么。</p>
+<p>我之所以挑这两批，是因为模型要找第 2 批的码，得回头去翻很早以前的记录。第 13 批则是工具刚刚返回的结果，我还可以顺便检查一下，FinalHalo 有没有把模型眼前这批结果也给折叠了。</p>
+<p>我准备了两组材料，每组材料都让模型跑两次。一次让 FinalHalo 按原来的规则折叠，另一次让它尽量等到窗口吃紧了再折叠。至于要不要翻历史、怎么翻，这些都是由模型自己决定。不过需要声明的是，我这里通过重放实验单独跑了压缩逻辑和模型调用，并没有跑完整的 FinalHalo。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>测试材料</th>
+<th>按原来的规则折叠</th>
+<th>尽量延后折叠</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第一组</td>
+<td>模型回读了第 2 批，仍然答错</td>
+<td>模型回读了第 2 批，仍然答错</td>
+</tr>
+<tr>
+<td>第二组</td>
+<td>模型没有回读第 2 批，只答对了第 13 批</td>
+<td>模型没有回读第 2 批，只答对了第 13 批</td>
+</tr>
+</tbody>
+</table></div>
+<p>四次下来，模型没有一次同时答对两个码。</p>
+<p>我看了一下这几次运行的用量，延后折叠时，缓存命中率更高，费用也更低。可我最开始想解决的问题是，模型能不能把前面拿到过的结果找回来，接着把手里的事做完。就这四次运行而言，我还看不出哪种折叠时机能让它把两个码都答对。</p>
+<p>假设我只看了第二组的结果，我可能会觉得，是不是我给模型留的提示不够明显，模型根本就没想到要去翻历史？那我在提示词里再强调一遍，或者在摘要里多留几个编号，似乎都值得一试。</p>
+<p>可第一组里，模型已经主动去翻过了。我再提醒它一遍，又能解决什么问题？</p>
+<p>这和我前面遇到的那次误折叠有很大的区别。当时我知道工具返回了什么，也知道下一次请求里少了什么。我调整完处理顺序，再把原来出错的那批样本跑一遍，核对一下模型请求，就能验证这次修改有没有解决那个问题。</p>
+<p>现在我连模型在哪一步出了问题都还没弄清楚。光凭最后两个码没答对，我既没法断定压缩逻辑有问题，也没法把原因全推给模型。</p>
+<p>后来我在《上下文中的有效信息占比，真的可以计算吗？》里，又试着从另一个方向去考虑这个问题。假如我能提前判断一条记录对模型后续求解有没有用，那我在压缩时优先把有用的部分留下来，岂不是就不用纠结这个文件该早一点还是晚一点折叠了？</p>
+<p>可刚才这个例子里，我之所以知道那个等号值得保留，是因为我已经知道，后面模型还要回来核对它。假设我们现在才刚刚读完两个文件，模型连测试都还没跑，我又是怎么提前知道，后面它恰好会用到这一个等号的呢？</p>
+<p>所以我在前言里说自己已经无事可做了，仔细想想，这句话还得加个范围。光是最近保留几组工具结果、什么时候归档、摘要要写多长，我就还能接着做不少实验。可我现在越来越难回答的是，<strong>假设我再改一次折叠时机，我想解决的到底是哪个问题？改完以后，我又该拿什么去验证它确实解决了</strong>？</p>
+<p>前面那几张榜单也回答不了这个问题。它们记录的是整套 Agent 在那几次运行中的成绩。我要是把交接摘要拿掉，或者换一种预算提醒方式，成绩会怎么变，光看这几张图我也不知道。</p>
+<p>这就是我目前所说的瓶颈。后面如果再碰到哪一类任务因为压缩丢了东西，我当然还会把那段记录拿出来查。只是在那之前，我打算先把目前这套运行机制稳定下来。</p>
+<h2 id="从-finalhalo-到-finaltree">从 FinalHalo 到 FinalTree</h2>
+<p>那我为什么偏偏又把下一步的研究方向放到了调度上？</p>
+<p>其实前面我只讲了 FinalHalo 怎么给模型算账，还有一件事没讲。既然 FinalHalo 已经知道这次任务还剩多少时间、多少 Token，那我把这个账也给模型看一眼，模型会不会因此改变自己解决问题的方式？</p>
+<p>我之前专门围绕这个问题做过一轮实验，也就是我在前几篇文章里提到的 S4。</p>
+<p>为了方便大家理解，还是借用我之前举过的一个例子。假设我现在给模型 1000 道难度不一的题目，只要求它做对其中的 120 道。</p>
+<p>如果我给的时间和 Token 都很充裕，模型从第一道题开始往后做，碰到不会的题就多花点时间研究一下，最后也有可能完成我的要求。可要是模型光做对第一道题就花掉了十分之一的预算，它回头一算，自己还得做对 119 道题，照这么做下去肯定不够。那它还会按顺序接着做第二道题吗？</p>
+<p>在 S4 的部分运行里，我确实观察到，模型在知道任务目标、当前进展和剩余预算以后，开始主动挑相对容易的题做，还会尝试从已经做过的题里总结规律，看看后面的题能不能少花点 Token。</p>
+<p>这里我得说明一下，前面的 1000 道题是我为了方便讨论举的例子。至于实验里模型为什么会改变做题顺序，我到现在也没有通过严格的对照实验把原因分清楚。</p>
+<p>就拿现在的 FinalHalo 来说，到了部分预算检查点，FinalHalo 除了告诉模型还剩多少资源，还会提醒模型，如果连续多轮都没有获得新信息，可以重新审视一下当前的假设，或者换一条成本更低的路线。假设模型看完以后真的换了个方向，那究竟是剩余预算起了作用，还是我后面加的那句提醒起了作用？要把两者的影响分开，我可以把实际能用的预算固定下来，分别试试不显示余额、只显示余额、显示余额再附上提醒，看看模型在这几种情况下会怎么做。</p>
+<p>不过，这个现象里最吸引我的是另外一点。</p>
+<p>如果我只盯着每一次模型请求的开销，我能想到的办法大概还是，怎么让模型在一道题上少花点 Token。可在刚才那个例子里，模型还有另外一种选择。既然我只要求它做对其中的 120 道题，那它完全可以先去看看其他题，等把容易的题做完了，再决定要不要回来啃这道难题。</p>
+<p>那如果我手里只有一道题，这道题又非解出来不可，模型还有没有类似的选择？</p>
+<h3 id="同一个问题有必要再开一个-agent-吗">同一个问题，有必要再开一个 Agent 吗？</h3>
+<p>我们不妨把前面那个工具结果被误折叠的问题拿过来，假设现在我想让 Agent 帮我修复这个问题。我只把当时的现象告诉它，暂时不告诉它我后来查出来的原因。下面这几种分工都是为了说明我打算怎么做实验，当时我并没有拿这个问题跑过这几组对照。</p>
+<p>模型已经知道，工具返回了完整的内容，数据库里也能查到，下一次请求里却只剩了一句折叠提示。接下来它至少有两种查法。</p>
+<p>一种是顺着工具结果往下查。模型可以从 FinalHalo 把工具回执追加到工作上下文的地方开始，看看这份回执随后经过了哪些处理，究竟在哪一步变成了预览。</p>
+<p>另一种是从最后那句折叠提示往回查。既然请求里出现了这句话，模型就可以先在代码里找到生成这句话的位置，再往前倒推，看看 FinalHalo 在什么条件下才会执行到这里。</p>
+<p>模型可以自己先顺着查，查不下去了再倒着查。也可以让另一个 Agent 从后往前查，自己继续从前往后查。两边同时做，按理说还有机会让我少等一会儿。</p>
+<p>可我们不妨再往下推一步。假设顺着查的 Agent 告诉我，FinalHalo 在前置检查时判断剩余窗口还够用。倒着查的 Agent 告诉我，FinalHalo 在最后兜底时判断剩余窗口已经不够用了。</p>
+<p>我要是拿着这两句话就去改窗口估算的代码，好像还早了点。我至少得先问问它俩，<strong>你们看的是同一次请求吗？两次计算的时候，参与计算的内容都一样吗</strong>？</p>
+<p>假如两次检查之间，FinalHalo 又往上下文里追加了一大段工具输出，那前面放得下，后面放不下，完全有可能两边都算对了。只有把两边对应的请求、当时的消息和各自的计算过程放到一起，我才有机会判断，到底是中间多了东西，还是两处估算用的口径不一致。</p>
+<p>问题也就出在这里。如果两个 Agent 各自只给我留了一句结论，等我想把两边的计算过程放到一起对照时，我还得让它们回去补资料。假如一个 Agent 顺着代码往下看几步就能把两处计算都找出来，那我费这么大劲把它拆给两个 Agent 做，最后到底省了什么？</p>
+<h3 id="分出去的时候究竟要带走什么">分出去的时候，究竟要带走什么？</h3>
+<p>前面我介绍子 Agent 的时候说过，主 Agent 得把必要的资料交代给子 Agent。可对于刚才这个问题，主 Agent 在派发任务时，知道后面核对两次计算需要用到哪些资料吗？</p>
+<p>我发现这个问题越想越眼熟。刚才压缩上下文的时候，我还在为该不该把那个等号留下来发愁。现在只是把“下一轮的模型要用到什么”换成了“另一个 Agent 要用到什么”，我怎么又得提前知道答案了？</p>
+<p>这也就是我在《Swarm it？》里考虑 Context Tree 的一个原因。</p>
+<p>假设主 Agent 已经花了不少工夫复现问题、查日志、核对请求，到了这一步才想到可以从两个方向去查。既然两条路线都得用到前面做过的这些工作，那我能不能直接从这里把会话分成两份，让两个 Agent 分别接着往下做？</p>
+<p>目前 FinalHalo 已经提供了会话分叉的接口。比如我可以选在一组工具调用和回执都已经齐全的位置，让 FinalHalo 创建一个新会话，把原会话截至这个位置的消息记录复制过去。这样一来，主 Agent 就不用为了交代任务，再把前面几十轮的排查过程从头给另一个 Agent 复述一遍。后面如果又遇到值得分别尝试的路线，我还可以继续从相应的位置分叉。把这些会话按照从哪里分出来的关系画出来，就有了前面所说的 Context Tree。</p>
+<p>不过，前面那个等号又得拿出来用一次了。</p>
+<p>假设模型已经把 <code>x &#x3C;= 10</code> 改成了 <code>x &#x3C; 10</code>，我却从它修改代码之前的那一轮分出一个会话。新会话里的模型翻开历史，看到函数里明明还有个等号。等它去读工作目录里的文件，等号却没了。</p>
+<p>原因很简单，FinalHalo 复制了会话记录，硬盘上的文件可不会跟着变回去。所以如果我希望两个 Agent 都从修改前的版本出发，各自尝试一种改法，我还得给它们准备好对应版本的文件，并且让它们在各自的工作目录里修改。</p>
+<p>还有一种情况。假如主 Agent 一开始就认定是数据库把内容截断了，前面几十轮都在围绕这个错误的假设做分析。我把这些记录一股脑交给两个分支，两个 Agent 会不会又一起跑去查数据库了？这时候，让另一个 Agent 只拿着原始问题重新看一遍，反倒可能更快。</p>
+<p>到这里，我们一直在讨论主 Agent 应该把哪些东西交给分支。可刚才两边各自查完以后，我还得把它们找到的证据放在一起。光看这棵树，我能知道两个 Agent 是从哪一步分开的，却看不出来一边找到的前置检查和另一边找到的兜底检查，究竟对应哪一次请求。</p>
+<p>这时候我又想起了之前分析 Cairn 时讨论过的图结构。假如我们把同一次请求、两处检查各自使用的输入和得出的结果关联起来，并保留原始出处供按需核验（避免单条错误假设或外部不可信内容直接污染其他分支），再让模型看看，要判断两处估算口径是否一致，还缺哪一项证据，那么两边就有机会复用对方已经查到的东西。</p>
+<p>所以我觉得，哪些历史值得让分支继承，以及不同分支之间有哪些证据值得共享，这两个问题可以分开来研究。至于一个任务有没有必要同时用上这两套机制，我打算先做完对照再说。</p>
+<p><img src="/img/t12-finalhalo-to-finaltree/04-finaltree-split-and-evidence.svg" alt="图 4：误折叠排查示例：上下文继承树、同请求证据关联与工作目录隔离" loading="lazy" decoding="async" class="editorial-svg"></p>
+<h3 id="我打算怎么比">我打算怎么比？</h3>
+<p>前面说了这么多，可能各位也发现了，我讨论的问题已经从“FinalHalo 怎么把这一次工具调用的结果送到下一轮模型手里”，逐渐变成了“现在手里有这么多预算，接下来让几个 Agent 去查，分别从哪里开始查，查到什么程度再决定是否继续”。</p>
+<p>我把后面这部分关于搜索和调度的研究单独拿了出来，起了个名字，叫 FinalTree。</p>
+<p>我之所以想把两个项目分开，也是为了方便我自己做实验。假设我一边给 Agent 加上了会话分叉，一边又改了底层的上下文压缩逻辑，最后原来做不出来的题做出来了。那我到底是该把这次提升归功于两个分支各自找到了关键证据，还是我这次终于把那条一直被误折叠的工具结果送给模型了？</p>
+<p>所以我打算先把 FinalHalo 稳定下来，让各组实验都用同一套 Agent 运行机制。FinalHalo 已经可以提供暂停、恢复、按请求查看上下文和按历史位置分出会话等能力。接下来我想在 FinalTree 里试试，面对同一个问题，我该在什么时候使用这些能力，甚至有没有必要用。</p>
+<p>我目前的想法是，先把模型、工具、任务的初始环境和验收条件都固定下来，给每组相同的总 Token 预算和时间限制，再分别做几组对照。</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>我想弄清楚的问题</th>
+<th>我打算怎么做对照</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>多开几个 Agent 有没有收益？</td>
+<td>先让一个 Agent 拿着全部预算独自做完，再把同样多的总预算分给几个从头独立探索的 Agent。</td>
+</tr>
+<tr>
+<td>前面做过的工作值不值得继承？</td>
+<td>在同一个分歧点，给两组 Agent 相同的后续任务和剩余预算。一组只拿任务说明和必要资料，另一组继承此前的会话记录。</td>
+</tr>
+<tr>
+<td>两条路线之间有必要共享证据吗？</td>
+<td>保持分叉方式不变，一组最后再汇总结果，另一组在探索过程中就可以查阅其他分支已经核实的事实和对应的证据。</td>
+</tr>
+</tbody>
+</table></div>
+<p>这里我还得把主控模型选择路线、分支之间交接资料和最后验证结果花掉的资源都算进去。我要是给每个 Agent 都发一份完整的预算，再让它们跟一个只有一份预算的 Agent 比，那最后多做出来几道题，我又怎么知道是调度方案起了作用，还是我单纯多花了钱？</p>
+<p>至于怎么算做完了，我们还是拿刚才那道工程题举例。假如某个 Agent 为了让最新的工具结果不被折叠，干脆把上下文压缩关掉了，原来那个出错的样本说不定还真就通过了。可我再给它一份确实超出窗口容量的日志，下一次请求还能正常发出去吗？</p>
+<p>所以我至少得把这两种情况都放进验收条件里。等各组都按同样的条件验收完，我再来比较哪些任务做完了、花了多少 Token、我实际等了多久，以及各个分支重复做了多少工作。同一道题我也得多跑几次，免得恰好有一组第一次就猜对了。</p>
+<p>等我大概知道各个方案在什么情况下划算，我还想再往前走一步。</p>
+<p>如果我按上面这几组方案做实验，其实在模型看到题目之前，我就已经替它选好了求解策略。可实际做题的时候，模型可能要到跑完测试、读过日志以后，才发现这里有两条值得尝试的路线。那我能不能把这几种选择都交给模型，让它根据自己已经查到了什么、还剩多少预算，决定接下来是自己继续查，还是分出一个会话，甚至干脆让另一个 Agent 从头看一遍？</p>
+<p>这也就是我在前几篇文章里提到的“二阶搜索”。拿刚才的例子来说，模型顺着代码找出哪一行把工具结果折叠了，是在求解我交给它的问题。而当模型开始比较，继续顺着查和再找一个 Agent 倒着查，哪种办法更值得投入剩下的预算时，它也开始在几种求解方法之间做选择了。</p>
+<p>至于让模型自己选，最后能不能比从头到尾用同一种策略做得更好，我目前也不知道。</p>
+<p>说起来，最开始做 FinalHalo，是因为我花了不少工夫设计了一套信息模型，后来发现把它拿掉，效果反倒更好。这次再往上加一层调度，我觉得还是有必要把当初那个最简单的方案留在旁边，给它同样多的预算，让它自己跑一遍。</p>
+<p><strong>万一这次又是我多写了呢</strong>？</p>
+<p>如果各位在使用 FinalHalo 的过程中遇到了类似的问题，也欢迎带着脱敏后的例子来讨论。比如哪一次工具返回了重要结果，下一轮请求里却没了？又或者哪类任务换一种分工就能少走不少弯路？说不定看完各位的例子，我就知道 FinalHalo 下一步该改哪里了。</p>
+<p>最后再补充一下前言里提到的花费。那一百二十元左右是跑前面三套测试集的开销。</p>
+<blockquote>
+<p>但由于中途迭代还需要大量的实验数据，所以中间迭代的花费还是不少的，这也就是我想说的另一件事，由于我还只是个学生，所以为了补贴一下我实验的花费，后续我会在不影响阅读的情况下，开启少量的广告，收益作为我后续的实验经费。如果为各位带来不好的阅读体验，也烦请各位指出，我后续会根据反馈做调整。</p>
+</blockquote></div> <footer class="article-footer" data-pagefind-ignore> <div class="license-box"> <span>
+作者：<strong>hada</strong> · 协议：
+<a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener noreferrer">
+CC BY-NC-SA 4.0
+</a> </span> <span>永久链接：hada.asia/2026/12/28/FinalHalo已开源——薄Harness已达瓶颈，转向调度策略研究/</span> </div> <nav class="post-nav-grid" aria-label="文章翻页"> <a class="post-nav-card" href="/"> <div class="post-nav-label">← 返回首页</div> <div class="post-nav-title">查看全部文章</div> </a> <a class="post-nav-card" href="/2026/12/24/Swarm it？蜂群策略在Agent运行时的实际作用与取舍/"> <div class="post-nav-label">较早一篇 →</div> <div class="post-nav-title">Swarm it？蜂群策略在Agent运行时的实际作用与取舍</div> </a> </nav> </footer> </article> <aside class="toc-aside" aria-label="文章目录" data-pagefind-ignore> <div class="toc-header"> <span class="toc-title">On This Page</span> <span class="toc-count">11</span> </div> <ul class="toc-list" id="toc-list"> <li> <a href="#前言"> 前言 </a> </li><li> <a href="#finalhalo"> FinalHalo </a> </li><li> <a href="#从一次工具调用说起" class="toc-d3"> 从一次工具调用说起 </a> </li><li> <a href="#数据库里明明有模型怎么没看到" class="toc-d3"> 数据库里明明有，模型怎么没看到？ </a> </li><li> <a href="#模型要看原来的代码为什么不能再读一次文件" class="toc-d3"> 模型要看原来的代码，为什么不能再读一次文件？ </a> </li><li> <a href="#子-agent-的预算用完了任务就失败了吗" class="toc-d3"> 子 Agent 的预算用完了，任务就失败了吗？ </a> </li><li> <a href="#那么薄-harness-的瓶颈在哪儿"> 那么，薄 Harness 的瓶颈在哪儿？ </a> </li><li> <a href="#从-finalhalo-到-finaltree"> 从 FinalHalo 到 FinalTree </a> </li><li> <a href="#同一个问题有必要再开一个-agent-吗" class="toc-d3"> 同一个问题，有必要再开一个 Agent 吗？ </a> </li><li> <a href="#分出去的时候究竟要带走什么" class="toc-d3"> 分出去的时候，究竟要带走什么？ </a> </li><li> <a href="#我打算怎么比" class="toc-d3"> 我打算怎么比？ </a> </li> </ul> </aside> </div> <script>
+    (function () {
+      var bar = document.getElementById('progress-bar');
+      var tocLinks = Array.from(document.querySelectorAll('#toc-list a'));
+      var headings = tocLinks
+        .map(function (a) {
+          var id = decodeURIComponent((a.getAttribute('href') || '').slice(1));
+          return document.getElementById(id);
+        })
+        .filter(Boolean);
+
+      function onScroll() {
+        var st = document.documentElement.scrollTop || document.body.scrollTop;
+        var sh = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        if (bar) {
+          bar.style.width = sh > 0 ? Math.min(100, (st / sh) * 100) + '%' : '0%';
+        }
+
+        if (!headings.length) return;
+        var activeId = headings[0].id;
+        for (var i = 0; i < headings.length; i++) {
+          if (headings[i].getBoundingClientRect().top <= 125) {
+            activeId = headings[i].id;
+          } else {
+            break;
+          }
+        }
+        tocLinks.forEach(function (a) {
+          var targetId = decodeURIComponent((a.getAttribute('href') || '').slice(1));
+          var isActive = targetId === activeId;
+          a.classList.toggle('active', isActive);
+          if (isActive) {
+            var aside = a.closest('.toc-aside');
+            if (aside) {
+              var aRect = a.getBoundingClientRect();
+              var sRect = aside.getBoundingClientRect();
+              if (aRect.top < sRect.top + 30 || aRect.bottom > sRect.bottom - 30) {
+                a.scrollIntoView({ block: 'nearest' });
+              }
+            }
+          }
+        });
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    })();
+  </script>  </main> <footer class="site-footer"> <div class="site-footer-inner"> <span>© 2024–2026 hada · Warm Editorial</span> <div class="footer-links"> <a href="/rss.xml">RSS</a> <a href="/sitemap.xml">Sitemap</a> <a href="https://github.com/hadagaga" target="_blank" rel="noopener noreferrer">GitHub ↗</a> </div> </div> </footer> <!-- Cmd+K Spotlight Search Modal --> <div class="modal-backdrop" id="search-modal" role="dialog" aria-modal="true" aria-label="站内搜索"> <div class="search-modal"> <div class="search-input-wrap"> <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="color:var(--text-muted);flex-shrink:0;"> <circle cx="11" cy="11" r="8"></circle> <path d="m21 21-4.3-4.3"></path> </svg> <input type="text" class="search-input" id="search-input" placeholder="全文搜索标题、正文、公式关键词、分类或标签…" autocomplete="off"> <span class="kbd">ESC</span> </div> <div class="search-results" id="search-results"></div> </div> </div> <script>
+      (function () {
+        /* 1. Color mode toggle & system preference listener */
+        var modeBtn = document.getElementById('mode-toggle-btn');
+        var modeIcon = document.getElementById('mode-icon');
+
+        function syncModeIcon() {
+          var current = document.documentElement.getAttribute('data-mode') || 'light';
+          if (modeIcon) modeIcon.textContent = current === 'dark' ? '🌙' : '☀️';
+        }
+        syncModeIcon();
+
+        if (modeBtn) {
+          modeBtn.addEventListener('click', function () {
+            var current = document.documentElement.getAttribute('data-mode') || 'light';
+            var next = current === 'dark' ? 'light' : 'dark';
+            document.documentElement.setAttribute('data-mode', next);
+            localStorage.setItem('hada-color-mode', next);
+            syncModeIcon();
+          });
+        }
+
+        if (window.matchMedia) {
+          window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function (e) {
+            if (!localStorage.getItem('hada-color-mode')) {
+              document.documentElement.setAttribute('data-mode', e.matches ? 'dark' : 'light');
+              syncModeIcon();
+            }
+          });
+        }
+
+        /* 2. Copy code button delegation */
+        document.addEventListener('click', function (e) {
+          var btn = e.target.closest && e.target.closest('[data-copy-code]');
+          if (!btn) return;
+          var win = btn.closest('.code-window');
+          var codeEl = win && win.querySelector('pre code');
+          if (!codeEl) return;
+          if (navigator.clipboard) {
+            navigator.clipboard.writeText(codeEl.innerText);
+          }
+          btn.textContent = 'Copied ✓';
+          setTimeout(function () { btn.textContent = 'Copy'; }, 1500);
+        });
+
+        /* 3. Spotlight Cmd+K Search (Pagefind full-text in prod + /search-index.json fallback in dev) */
+        var modal = document.getElementById('search-modal');
+        var input = document.getElementById('search-input');
+        var resultsEl = document.getElementById('search-results');
+        var openBtn = document.getElementById('open-search-btn');
+        var pagefind = null;
+        var pagefindTried = false;
+        var fallbackIndex = null;
+        var selectedIdx = 0;
+
+        async function ensureSearchReady() {
+          if (!pagefindTried) {
+            pagefindTried = true;
+            try {
+              pagefind = await import('/pagefind/pagefind.js');
+              await pagefind.init();
+            } catch (_) {
+              pagefind = null;
+            }
+          }
+          if (!fallbackIndex) {
+            try {
+              var res = await fetch('/search-index.json');
+              if (res.ok) fallbackIndex = await res.json();
+            } catch (_) {
+              fallbackIndex = [];
+            }
+          }
+        }
+
+        function escapeHtml(str) {
+          return String(str).replace(/[&<>"']/g, function (c) {
+            return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+          });
+        }
+
+        async function runSearch(query) {
+          var q = query.trim();
+          selectedIdx = 0;
+
+          if (!q) {
+            var recent = (fallbackIndex || []).slice(0, 8);
+            renderItems(recent.map(function (p) {
+              return {
+                url: p.url,
+                title: p.title,
+                excerpt: p.description,
+                meta: p.date + ' · ' + p.category + ' · ' + p.words,
+              };
+            }));
+            return;
+          }
+
+          if (pagefind) {
+            try {
+              var search = await pagefind.search(q);
+              var data = await Promise.all(search.results.slice(0, 12).map(function (r) { return r.data(); }));
+              if (data.length) {
+                renderItems(data.map(function (d) {
+                  return {
+                    url: d.url,
+                    title: (d.meta && d.meta.title) || d.url,
+                    excerptHtml: d.excerpt,
+                    meta: (d.meta && d.meta.date ? d.meta.date + ' · ' : '') + ((d.meta && d.meta.category) || '全文匹配'),
+                  };
+                }));
+                return;
+              }
+            } catch (_) {}
+          }
+
+          var kw = q.toLowerCase();
+          var hits = (fallbackIndex || []).filter(function (p) {
+            return (
+              p.title.toLowerCase().includes(kw) ||
+              p.description.toLowerCase().includes(kw) ||
+              p.category.toLowerCase().includes(kw) ||
+              (p.tags || []).some(function (t) { return t.toLowerCase().includes(kw); })
+            );
+          }).slice(0, 12);
+
+          renderItems(hits.map(function (p) {
+            return {
+              url: p.url,
+              title: p.title,
+              excerpt: p.description,
+              meta: p.date + ' · ' + p.category + ' · ' + p.words,
+            };
+          }), q);
+        }
+
+        function renderItems(items, query) {
+          if (!resultsEl) return;
+          if (!items.length) {
+            resultsEl.innerHTML = '<div class="search-empty">未找到匹配「' + escapeHtml(query || '') + '」的内容</div>';
+            return;
+          }
+          resultsEl.innerHTML = items.map(function (item, idx) {
+            var excerptBlock = item.excerptHtml
+              ? '<div class="search-item-excerpt">' + item.excerptHtml + '</div>'
+              : item.excerpt
+                ? '<div class="search-item-excerpt">' + escapeHtml(item.excerpt) + '</div>'
+                : '';
+            return (
+              '<a class="search-item' + (idx === 0 ? ' selected' : '') + '" href="' + escapeHtml(item.url) + '">' +
+                '<div class="search-item-title">' + escapeHtml(item.title) + '</div>' +
+                excerptBlock +
+                '<div class="search-item-meta"><span>' + escapeHtml(item.meta) + '</span></div>' +
+              '</a>'
+            );
+          }).join('');
+        }
+
+        async function openSearch() {
+          if (!modal || !input) return;
+          modal.classList.add('open');
+          input.value = '';
+          input.focus();
+          await ensureSearchReady();
+          runSearch('');
+        }
+
+        function closeSearch() {
+          if (modal) modal.classList.remove('open');
+        }
+
+        if (openBtn) openBtn.addEventListener('click', openSearch);
+        if (modal) {
+          modal.addEventListener('click', function (e) {
+            if (e.target === modal) closeSearch();
+          });
+        }
+        if (input) {
+          var timer = null;
+          input.addEventListener('input', function (e) {
+            clearTimeout(timer);
+            timer = setTimeout(function () { runSearch(e.target.value); }, 100);
+          });
+        }
+
+        document.addEventListener('keydown', function (e) {
+          if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+            e.preventDefault();
+            if (modal && modal.classList.contains('open')) closeSearch();
+            else openSearch();
+            return;
+          }
+          if (!modal || !modal.classList.contains('open')) return;
+          if (e.key === 'Escape') {
+            closeSearch();
+            return;
+          }
+          var links = resultsEl ? Array.from(resultsEl.querySelectorAll('.search-item')) : [];
+          if (!links.length) return;
+          if (e.key === 'ArrowDown') {
+            e.preventDefault();
+            selectedIdx = (selectedIdx + 1) % links.length;
+            links.forEach(function (el, i) { el.classList.toggle('selected', i === selectedIdx); });
+            links[selectedIdx].scrollIntoView({ block: 'nearest' });
+          } else if (e.key === 'ArrowUp') {
+            e.preventDefault();
+            selectedIdx = (selectedIdx - 1 + links.length) % links.length;
+            links.forEach(function (el, i) { el.classList.toggle('selected', i === selectedIdx); });
+            links[selectedIdx].scrollIntoView({ block: 'nearest' });
+          } else if (e.key === 'Enter') {
+            e.preventDefault();
+            links[selectedIdx].click();
+          }
+        });
+      })();
+    </script> </body> </html>

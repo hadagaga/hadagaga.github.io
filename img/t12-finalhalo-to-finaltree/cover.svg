@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf8f4"/>
+      <stop offset="100%" stop-color="#f4efe7"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#e2d9cc" stroke-width="0.7" opacity="0.65"/>
+    </pattern>
+    <linearGradient id="haloFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e4f3ed" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#ecf2fa" stop-opacity="0.82"/>
+    </linearGradient>
+    <linearGradient id="gateGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffefdf"/>
+      <stop offset="100%" stop-color="#faf8f4"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 暖米白纸感底 + 精密工程网格 -->
+  <rect width="1200" height="675" fill="url(#bgGrad)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect x="28" y="28" width="1144" height="619" rx="16" fill="none" stroke="#e2d9cc" stroke-width="1.5"/>
+
+  <!-- 核心元素全部位于公众号 2.35:1 安全区（y: 120 ~ 555） -->
+
+  <!-- 左侧容器：FinalHalo 稳定极简薄 Harness 单主循环基线 -->
+  <rect x="92" y="168" width="366" height="340" rx="22" fill="#ffffff" fill-opacity="0.52" stroke="#bdcfe1" stroke-width="1.5" stroke-dasharray="6 5"/>
+
+  <!-- 底部稳定基座条（象征冻结为稳定运行基础设施） -->
+  <rect x="136" y="466" width="278" height="14" rx="7" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.2"/>
+  <rect x="148" y="470" width="96" height="6" rx="3" fill="#2d4e73"/>
+  <rect x="254" y="470" width="76" height="6" rx="3" fill="#196858"/>
+  <rect x="340" y="470" width="60" height="6" rx="3" fill="#984919" opacity="0.85"/>
+
+  <!-- FinalHalo 极简核心光环（单主循环 + 7 枚工具节点） -->
+  <g transform="translate(275, 326)">
+    <circle cx="0" cy="0" r="112" fill="none" stroke="#e2d9cc" stroke-width="1.4" stroke-dasharray="3 6"/>
+    <circle cx="0" cy="0" r="88" fill="url(#haloFill)" stroke="#196858" stroke-width="2.6"/>
+    <circle cx="0" cy="0" r="56" fill="#ffffff" fill-opacity="0.72" stroke="#a8d4c4" stroke-width="1.6"/>
+    <!-- 环路流向三处微箭头 -->
+    <polygon points="0,-95 9,-88 0,-81" fill="#196858"/>
+    <polygon points="82,42 71,48 75,36" fill="#196858"/>
+    <polygon points="-76,47 -83,35 -70,40" fill="#196858"/>
+    <!-- 核心模型与上下文核 -->
+    <circle cx="0" cy="0" r="24" fill="#2d4e73"/>
+    <circle cx="0" cy="0" r="9.5" fill="#faf8f4"/>
+    <!-- 外圈 7 枚极简工具胶囊（5 核心 + history + skill） -->
+    <rect x="-11" y="-124" width="22" height="14" rx="5" fill="#ecf2fa" stroke="#2d4e73" stroke-width="1.6"/>
+    <rect x="78" y="-82" width="22" height="14" rx="5" fill="#ecf2fa" stroke="#2d4e73" stroke-width="1.6"/>
+    <rect x="104" y="10" width="22" height="14" rx="5" fill="#e4f3ed" stroke="#196858" stroke-width="1.6"/>
+    <rect x="46" y="92" width="22" height="14" rx="5" fill="#ffefdf" stroke="#984919" stroke-width="1.6"/>
+    <rect x="-68" y="92" width="22" height="14" rx="5" fill="#ffefdf" stroke="#984919" stroke-width="1.6"/>
+    <rect x="-126" y="10" width="22" height="14" rx="5" fill="#e4f3ed" stroke="#196858" stroke-width="1.6"/>
+    <rect x="-100" y="-82" width="22" height="14" rx="5" fill="#ecf2fa" stroke="#2d4e73" stroke-width="1.6"/>
+  </g>
+
+  <!-- 中央过渡桥梁：从薄 Harness 暴露原语迈向 FinalTree 调度层 -->
+  <line x1="458" y1="338" x2="496" y2="338" stroke="#2d4e73" stroke-width="2.6"/>
+  <line x1="564" y1="338" x2="608" y2="338" stroke="#984919" stroke-width="2.8"/>
+  <polygon points="602,332 614,338 602,344" fill="#984919"/>
+
+  <g transform="translate(530, 338)">
+    <circle cx="0" cy="0" r="46" fill="none" stroke="#ebc7a5" stroke-width="1.6" stroke-dasharray="4 4"/>
+    <polygon points="0,-34 30,-17 30,17 0,34 -30,17 -30,-17" fill="url(#gateGrad)" stroke="#984919" stroke-width="2.2"/>
+    <circle cx="0" cy="0" r="10" fill="#984919"/>
+    <circle cx="0" cy="0" r="4" fill="#faf8f4"/>
+  </g>
+
+  <!-- 右侧容器：FinalTree 上层搜索与调度树 + 共享证据桥 -->
+  <rect x="614" y="154" width="492" height="368" rx="22" fill="#ffffff" fill-opacity="0.48" stroke="#e2d9cc" stroke-width="1.5" stroke-dasharray="6 5"/>
+
+  <!-- 树根分叉节点 -->
+  <g transform="translate(656, 338)">
+    <circle cx="0" cy="0" r="20" fill="#ffefdf" stroke="#984919" stroke-width="2.2"/>
+    <circle cx="0" cy="0" r="7" fill="#984919"/>
+  </g>
+
+  <!-- 树干分叉曲线 -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M 672 324 C 708 292, 714 214, 756 214" stroke="#bdcfe1" stroke-width="2" stroke-dasharray="5 4"/>
+    <path d="M 676 338 L 756 338" stroke="#196858" stroke-width="2.8"/>
+    <path d="M 672 352 C 708 384, 714 456, 756 456" stroke="#2d4e73" stroke-width="2.2"/>
+  </g>
+
+  <!-- 上支：暂停/等待租约（budget_wait 双竖杠） -->
+  <g transform="translate(756, 186)">
+    <rect x="0" y="0" width="96" height="56" rx="12" fill="#ecf2fa" fill-opacity="0.7" stroke="#bdcfe1" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <rect x="14" y="16" width="48" height="7" rx="3.5" fill="#bdcfe1"/>
+    <rect x="14" y="31" width="64" height="7" rx="3.5" fill="#bdcfe1" opacity="0.7"/>
+    <line x1="96" y1="28" x2="128" y2="28" stroke="#bdcfe1" stroke-width="1.8" stroke-dasharray="4 4"/>
+    <circle cx="146" cy="28" r="16" fill="#ffefdf" stroke="#984919" stroke-width="1.8"/>
+    <rect x="140" y="21" width="4" height="14" rx="1.5" fill="#984919"/>
+    <rect x="148" y="21" width="4" height="14" rx="1.5" fill="#984919"/>
+  </g>
+
+  <!-- 中支：主路径继续二次递归分叉 -->
+  <g transform="translate(756, 304)">
+    <rect x="0" y="0" width="98" height="68" rx="12" fill="#e4f3ed" stroke="#196858" stroke-width="1.8"/>
+    <rect x="14" y="14" width="54" height="8" rx="4" fill="#196858"/>
+    <rect x="14" y="30" width="68" height="7" rx="3.5" fill="#a8d4c4"/>
+    <rect x="14" y="45" width="44" height="7" rx="3.5" fill="#196858" opacity="0.65"/>
+    <circle cx="80" cy="48" r="5" fill="#196858"/>
+  </g>
+
+  <line x1="854" y1="338" x2="880" y2="338" stroke="#196858" stroke-width="2.4"/>
+  <circle cx="892" cy="338" r="12" fill="#e4f3ed" stroke="#196858" stroke-width="2"/>
+  <circle cx="892" cy="338" r="4.5" fill="#196858"/>
+
+  <g fill="none" stroke-linecap="round">
+    <path d="M 902 330 C 924 312, 932 284, 960 284" stroke="#196858" stroke-width="2.2"/>
+    <path d="M 902 346 C 924 364, 932 378, 960 378" stroke="#984919" stroke-width="2.6"/>
+  </g>
+
+  <!-- 二次子分支上 -->
+  <g transform="translate(960, 258)">
+    <rect x="0" y="0" width="92" height="52" rx="11" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.6"/>
+    <rect x="14" y="15" width="48" height="7" rx="3.5" fill="#196858" opacity="0.8"/>
+    <rect x="14" y="29" width="62" height="7" rx="3.5" fill="#a8d4c4"/>
+  </g>
+
+  <!-- 二次子分支下（汇合证据并达成验证） -->
+  <g transform="translate(960, 344)">
+    <rect x="0" y="0" width="116" height="68" rx="14" fill="#ffefdf" stroke="#984919" stroke-width="2.2"/>
+    <rect x="14" y="15" width="54" height="8" rx="4" fill="#984919"/>
+    <rect x="14" y="31" width="76" height="7" rx="3.5" fill="#ebc7a5"/>
+    <rect x="14" y="45" width="42" height="7" rx="3.5" fill="#196858"/>
+    <circle cx="94" cy="48" r="11" fill="#196858"/>
+    <path d="M 89.5 48 L 92.8 51.2 L 99 44.8" fill="none" stroke="#faf8f4" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- 下支：旁路探索产出跨分支证据 -->
+  <g transform="translate(756, 426)">
+    <rect x="0" y="0" width="98" height="60" rx="12" fill="#ecf2fa" stroke="#2d4e73" stroke-width="1.8"/>
+    <rect x="14" y="15" width="54" height="7" rx="3.5" fill="#2d4e73"/>
+    <rect x="14" y="29" width="66" height="7" rx="3.5" fill="#bdcfe1"/>
+    <rect x="14" y="42" width="40" height="6" rx="3" fill="#984919" opacity="0.85"/>
+    <polygon points="84,40 90,46 84,52 78,46" fill="#984919"/>
+  </g>
+
+  <!-- 跨分支共享证据索引桥 -->
+  <path d="M 838 426 C 850 402, 864 402, 876 402" fill="none" stroke="#984919" stroke-width="2" stroke-dasharray="5 4"/>
+  <g transform="translate(876, 388)">
+    <rect x="0" y="0" width="54" height="28" rx="14" fill="#ffffff" stroke="#ebc7a5" stroke-width="1.8"/>
+    <circle cx="15" cy="14" r="4" fill="#2d4e73"/>
+    <circle cx="27" cy="14" r="4" fill="#196858"/>
+    <circle cx="39" cy="14" r="4" fill="#984919"/>
+  </g>
+  <path d="M 930 402 C 942 402, 948 394, 958 389" fill="none" stroke="#984919" stroke-width="2" stroke-dasharray="5 4"/>
+  <polygon points="953,386 961,388 955,394" fill="#984919"/>
+</svg>

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 480" width="920" height="480">
+  <rect width="920" height="480" rx="16" fill="#faf8f4" stroke="#e2d9cc" stroke-width="1.5"/>
+
+  <!-- 标题 -->
+  <text x="460" y="36" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="16" font-weight="600" fill="#2d4e73">同一段历史的三种模型输入视图：折叠前 · MicroCompact · AutoCompact</text>
+
+  <!-- 泳道 1：折叠前 -->
+  <rect x="34" y="56" width="852" height="72" rx="12" fill="#ffffff" stroke="#bdcfe1" stroke-width="1.5"/>
+  <rect x="46" y="70" width="126" height="44" rx="9" fill="#2d4e73"/>
+  <text x="109" y="90" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" fill="#faf8f4">① 折叠前</text>
+  <text x="109" y="106" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" fill="#ecf2fa">窗口充裕</text>
+
+  <rect x="188" y="72" width="46" height="40" rx="8" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.3"/>
+  <text x="211" y="97" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-weight="600" fill="#2d4e73">U</text>
+
+  <rect x="246" y="72" width="166" height="40" rx="8" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.3"/>
+  <text x="329" y="96" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#2d4e73">A₁·T₁/T₂ 全量代码原文</text>
+
+  <rect x="424" y="72" width="166" height="40" rx="8" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.3"/>
+  <text x="507" y="96" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#2d4e73">多轮测试与排查全量日志</text>
+
+  <rect x="602" y="72" width="42" height="40" rx="8" fill="#faf8f4" stroke="#e2d9cc" stroke-width="1.2"/>
+  <text x="623" y="97" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13" fill="#637384">…</text>
+
+  <rect x="656" y="70" width="214" height="44" rx="9" fill="#ffefdf" stroke="#984919" stroke-width="1.8"/>
+  <text x="763" y="90" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#984919">待送达的最新工具组</text>
+  <text x="763" y="106" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" fill="#637384">优先完整保留，防未看先折</text>
+
+  <!-- 泳道 2：MicroCompact -->
+  <rect x="34" y="140" width="852" height="72" rx="12" fill="#ffffff" stroke="#a8d4c4" stroke-width="1.5"/>
+  <rect x="46" y="154" width="126" height="44" rx="9" fill="#196858"/>
+  <text x="109" y="174" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" fill="#faf8f4">② Micro 折叠</text>
+  <text x="109" y="190" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" fill="#e4f3ed">窗口开始吃紧</text>
+
+  <rect x="188" y="156" width="46" height="40" rx="8" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.3"/>
+  <text x="211" y="181" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-weight="600" fill="#2d4e73">U</text>
+
+  <rect x="246" y="156" width="144" height="40" rx="8" fill="#faf8f4" stroke="#bdcfe1" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="318" y="174" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="#2d4e73">A₁·T₁/T₂ 预览</text>
+  <text x="318" y="190" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" fill="#637384">保留调用结构 ＋ 编号 #3</text>
+
+  <rect x="402" y="156" width="144" height="40" rx="8" fill="#faf8f4" stroke="#bdcfe1" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="474" y="174" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="#2d4e73">旧日志 / 长回复预览</text>
+  <text x="474" y="190" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" fill="#637384">带原始消息编号可回查</text>
+
+  <rect x="558" y="156" width="86" height="40" rx="8" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.2"/>
+  <text x="601" y="180" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#196858">近期记录</text>
+
+  <rect x="656" y="154" width="214" height="44" rx="9" fill="#ffefdf" stroke="#984919" stroke-width="1.8"/>
+  <text x="763" y="174" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#984919">待送达的最新工具组</text>
+  <text x="763" y="190" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" fill="#637384">先折旧结果，确保本批完整送达</text>
+
+  <!-- 泳道 3：AutoCompact + history 尾部回读 -->
+  <rect x="34" y="224" width="852" height="96" rx="12" fill="#ffffff" stroke="#ebc7a5" stroke-width="1.6"/>
+  <rect x="46" y="238" width="126" height="44" rx="9" fill="#984919"/>
+  <text x="109" y="258" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" fill="#faf8f4">③ Auto 归档</text>
+  <text x="109" y="274" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" fill="#ffefdf">折叠仍不够用</text>
+
+  <rect x="188" y="240" width="46" height="40" rx="8" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.3"/>
+  <text x="211" y="265" text-anchor="middle" font-family="Georgia, serif" font-size="12.5" font-weight="600" fill="#2d4e73">U</text>
+
+  <rect x="246" y="240" width="194" height="40" rx="8" fill="#e4f3ed" stroke="#196858" stroke-width="1.4" stroke-dasharray="5 3"/>
+  <text x="343" y="258" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="#196858">可选交接摘要（附编号）*</text>
+  <text x="343" y="274" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" fill="#637384">已验证结论 / 猜测 / 未解问题</text>
+
+  <!-- 归档边界竖线 -->
+  <line x1="452" y1="234" x2="452" y2="286" stroke="#984919" stroke-width="2" stroke-dasharray="4 3"/>
+  <text x="452" y="299" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10" font-weight="600" fill="#984919">归档边界</text>
+
+  <rect x="466" y="240" width="122" height="40" rx="8" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.3"/>
+  <text x="527" y="264" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#2d4e73">最近工作记录</text>
+
+  <rect x="598" y="240" width="128" height="40" rx="8" fill="#ffefdf" stroke="#ebc7a5" stroke-width="1.5"/>
+  <text x="662" y="264" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="#984919">待送达最新组</text>
+
+  <rect x="736" y="240" width="134" height="40" rx="8" fill="#e4f3ed" stroke="#196858" stroke-width="1.8"/>
+  <text x="803" y="258" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="600" fill="#196858">history 回读追加</text>
+  <text x="803" y="274" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10" fill="#196858">不动前文，保 KV Cache</text>
+
+  <text x="46" y="311" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#637384">* 若预算不足或加回摘要反而更长，则仅记归档边界不附摘要；待送达最新组仅在穷尽折叠与归档仍放不下时才降为预览</text>
+
+  <!-- 底部不变的 SQLite 原始记录层 -->
+  <rect x="34" y="352" width="852" height="106" rx="14" fill="#ecf2fa" fill-opacity="0.75" stroke="#2d4e73" stroke-width="1.8"/>
+  <text x="54" y="378" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="600" fill="#2d4e73">SQLite 不变的原始记录层（所有历史消息完整留存，支持按编号精确回读）</text>
+
+  <rect x="54" y="392" width="66" height="48" rx="8" fill="#ffffff" stroke="#bdcfe1" stroke-width="1.3"/>
+  <text x="87" y="421" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#2d4e73">#1 U</text>
+
+  <rect x="132" y="392" width="82" height="48" rx="8" fill="#ffffff" stroke="#bdcfe1" stroke-width="1.3"/>
+  <text x="173" y="421" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#2d4e73">#2 A₁</text>
+
+  <rect x="226" y="392" width="194" height="48" rx="8" fill="#ffefdf" stroke="#984919" stroke-width="1.8"/>
+  <text x="323" y="414" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#984919">#3 T₁/T₂ 原始函数实现</text>
+  <text x="323" y="431" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="10.5" fill="#637384">保留改动前原文（如 x &lt;= 10）</text>
+
+  <rect x="432" y="392" width="214" height="48" rx="8" fill="#ffffff" stroke="#bdcfe1" stroke-width="1.3"/>
+  <text x="539" y="421" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" fill="#637384">#4 ~ #99 历次交互与归档边界标记</text>
+
+  <rect x="658" y="392" width="116" height="48" rx="8" fill="#ffffff" stroke="#a8d4c4" stroke-width="1.4"/>
+  <text x="716" y="421" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="600" fill="#196858">#100 最新组</text>
+
+  <!-- 回读弧线：从 #3 原始记录 -> 泳道 3 最右端 history 回读追加 -->
+  <path d="M 323 392 C 323 330, 803 346, 803 284" fill="none" stroke="#196858" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <polygon points="798,288 803,280 808,288" fill="#196858"/>
+  <rect x="488" y="324" width="256" height="22" rx="11" fill="#e4f3ed" stroke="#196858" stroke-width="1.2"/>
+  <text x="616" y="339" text-anchor="middle" font-family="-apple-system, 'PingFang SC', sans-serif" font-size="11" font-weight="600" fill="#196858">按编号回读原文并追加末尾（非原地展开）</text>
+</svg>

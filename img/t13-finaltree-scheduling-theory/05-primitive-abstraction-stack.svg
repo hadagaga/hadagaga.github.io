@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 475" width="920" height="475">
+  <defs>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#637384"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2d4e73"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#196858"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#984919"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="475" rx="18" fill="#faf8f4" stroke="#e2d9cc" stroke-width="1.5"/>
+  <text x="44" y="40" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#2b333b">编程语言类比：求解原语的四层抽象栈与三层搜索空间</text>
+  <text x="44" y="64" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#637384">向下拆解厘清独立语义，向上封装降低推理成本；能拆解不等于该从接口消失</text>
+
+  <!-- LEFT: 4-tier Stack (x: 36..610) -->
+  <!-- L3: 求解架构 -->
+  <rect x="36" y="94" width="576" height="68" rx="12" fill="#f2ede4" stroke="#d9cfbf" stroke-width="1.6"/>
+  <rect x="52" y="109" width="118" height="38" rx="8" fill="#ffffff" stroke="#d9cfbf" stroke-width="1.4"/>
+  <text x="111" y="126" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#2b333b">L3 求解架构</text>
+  <text x="111" y="141" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#637384">完整应用形态</text>
+  <text x="190" y="125" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#2b333b">Context Tree  ·  Cairn 图搜索  ·  分层组织  ·  多路竞争</text>
+  <text x="190" y="146" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#637384">不再享有特殊理论地位，只是底层操作表达出的具体解法</text>
+
+  <!-- L2: 策略操作 -->
+  <rect x="36" y="176" width="576" height="68" rx="12" fill="#ffefdf" stroke="#ebc7a5" stroke-width="1.6"/>
+  <rect x="52" y="191" width="118" height="38" rx="8" fill="#984919"/>
+  <text x="111" y="208" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">L2 策略操作</text>
+  <text x="111" y="223" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#fde3cb">含求解意图</text>
+  <text x="190" y="207" font-family="'SFMono-Regular', 'Menlo', 'Consolas', monospace" font-size="11.2" font-weight="600" fill="#984919">IndependentReview · ParallelExplore · Backtrack · Debate</text>
+  <text x="190" y="228" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#2b333b">已内置信息共享时机、探索广度或复核偏好（须受 Q9 审查）</text>
+
+  <!-- L1: 组合原语（函数） -->
+  <rect x="36" y="258" width="576" height="68" rx="12" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.8"/>
+  <rect x="52" y="273" width="118" height="38" rx="8" fill="#196858"/>
+  <text x="111" y="290" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">L1 组合原语</text>
+  <text x="111" y="305" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#d4ece3">高频复用函数</text>
+  <text x="190" y="289" font-family="'SFMono-Regular', 'Menlo', 'Consolas', monospace" font-size="11.5" font-weight="600" fill="#196858">Fork(原子快照) · Send · Delegate · Share · Merge</text>
+  <text x="190" y="310" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#2b333b">可由底层拼出，但保留它能省推理成本、守住原子性与一致性</text>
+
+  <!-- L0: 基础原语 -->
+  <rect x="36" y="340" width="576" height="68" rx="12" fill="#ecf2fa" stroke="#2d4e73" stroke-width="1.8"/>
+  <rect x="52" y="355" width="118" height="38" rx="8" fill="#2d4e73"/>
+  <text x="111" y="372" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">L0 基础原语</text>
+  <text x="111" y="387" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11" fill="#d9e5f3">最小独立语义</text>
+  <text x="190" y="371" font-family="'SFMono-Regular', 'Menlo', 'Consolas', monospace" font-size="11" font-weight="600" fill="#2d4e73">Allocate/Release · Read/Write · Infer/Execute · Schedule/Auth</text>
+  <text x="190" y="392" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#2b333b">在选定运行时边界内不可等价构造（注意别漏掉 Infer 与 Execute）</text>
+
+  <!-- RIGHT PANEL: Three Search Spaces (x: 636..884) -->
+  <rect x="636" y="94" width="248" height="314" rx="14" fill="#ffffff" stroke="#e2d9cc" stroke-width="1.6"/>
+  <text x="760" y="122" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="14.5" font-weight="700" fill="#2b333b">对应的三层搜索空间</text>
+  <line x1="656" y1="134" x2="864" y2="134" stroke="#e2d9cc" stroke-width="1.2"/>
+
+  <!-- Space 1 -->
+  <rect x="654" y="148" width="212" height="68" rx="10" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.4"/>
+  <text x="670" y="172" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#2d4e73">1. 解空间（一阶）</text>
+  <text x="670" y="193" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#2b333b">哪个具体答案能通过验收？</text>
+
+  <!-- Space 2 -->
+  <rect x="654" y="228" width="212" height="72" rx="10" fill="#ffefdf" stroke="#ebc7a5" stroke-width="1.4"/>
+  <text x="670" y="252" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#984919">2. 策略空间（伪二阶）</text>
+  <text x="670" y="273" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#2b333b">哪种原语组合更适合当前题？</text>
+  <text x="670" y="290" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#637384">对应 L2 / L3 动态切换</text>
+
+  <!-- Space 3 -->
+  <rect x="654" y="312" width="212" height="80" rx="10" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.4"/>
+  <text x="670" y="336" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#196858">3. 抽象空间（封装演化）</text>
+  <text x="670" y="357" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#2b333b">哪些高频序列值得封装为函数？</text>
+  <text x="670" y="376" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#637384">让策略空间本身也能生长</text>
+
+  <!-- Bottom warning bar -->
+  <rect x="36" y="420" width="848" height="40" rx="10" fill="#f2ede4" stroke="#e2d9cc" stroke-width="1.2"/>
+  <text x="460" y="445" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12.8" font-weight="600" fill="#2b333b">警惕过度剃刀：继续拆成 Sₜ₊₁ = F(Sₜ, Aₜ) 会剃掉权限与一致性边界；正如会写汇编，依然需要排序函数</text>
+</svg>

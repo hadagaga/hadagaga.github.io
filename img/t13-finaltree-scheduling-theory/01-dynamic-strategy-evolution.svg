@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440">
+  <defs>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#637384"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#2d4e73"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#196858"/>
+    </marker>
+    <marker id="arr-terra" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#984919"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="920" height="440" rx="18" fill="#faf8f4" stroke="#e2d9cc" stroke-width="1.5"/>
+  <text x="44" y="40" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#2b333b">策略随证据动态演化：S₀ → S₁ → S₂ → S₃ → S₄</text>
+  <text x="44" y="64" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13.5" fill="#637384">主控刚拿题时了解最少，不该提前写死架构；随着新证据出现，实时重组拓扑、预算与上下文</text>
+
+  <!-- Stage 0: Bootstrap -->
+  <rect x="34" y="102" width="136" height="238" rx="14" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.6"/>
+  <rect x="52" y="114" width="100" height="26" rx="8" fill="#2d4e73"/>
+  <text x="102" y="132" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#ffffff">S₀ · 试探</text>
+  <circle cx="102" cy="196" r="24" fill="#ffffff" stroke="#2d4e73" stroke-width="2.2"/>
+  <text x="102" y="201" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#2d4e73">主控</text>
+  <text x="102" y="250" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#2b333b">Bootstrap</text>
+  <text x="102" y="272" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#637384">先直接动手</text>
+  <text x="102" y="292" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#637384">发现三处疑点</text>
+  <rect x="46" y="308" width="112" height="22" rx="6" fill="#ffffff" stroke="#bdcfe1" stroke-width="1"/>
+  <text x="102" y="323" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#2d4e73">单节点 · 串行</text>
+
+  <!-- Arrow 0->1 -->
+  <line x1="172" y1="215" x2="196" y2="215" stroke="#637384" stroke-width="2" marker-end="url(#arr-muted)"/>
+
+  <!-- Stage 1: Parallel Explore -->
+  <rect x="200" y="102" width="160" height="238" rx="14" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.6"/>
+  <rect x="224" y="114" width="112" height="26" rx="8" fill="#196858"/>
+  <text x="280" y="132" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#ffffff">S₁ · 并行排查</text>
+  <!-- A, B, C nodes -->
+  <rect x="218" y="156" width="124" height="32" rx="8" fill="#ffffff" stroke="#637384" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="280" y="177" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#637384">路径 A（暂未命中）</text>
+  <rect x="218" y="198" width="124" height="34" rx="8" fill="#ffefdf" stroke="#984919" stroke-width="2"/>
+  <text x="280" y="220" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#984919">路径 B（稳定复现）</text>
+  <rect x="218" y="242" width="124" height="32" rx="8" fill="#ffffff" stroke="#637384" stroke-width="1.4" stroke-dasharray="4 3"/>
+  <text x="280" y="263" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#637384">路径 C（暂未命中）</text>
+  <rect x="214" y="308" width="132" height="22" rx="6" fill="#ffffff" stroke="#a8d4c4" stroke-width="1"/>
+  <text x="280" y="323" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#196858">星状 · 三路并行</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="362" y1="215" x2="386" y2="215" stroke="#984919" stroke-width="2" marker-end="url(#arr-terra)"/>
+
+  <!-- Stage 2: Reallocate -->
+  <rect x="390" y="102" width="144" height="238" rx="14" fill="#ffefdf" stroke="#ebc7a5" stroke-width="1.6"/>
+  <rect x="408" y="114" width="108" height="26" rx="8" fill="#984919"/>
+  <text x="462" y="132" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#ffffff">S₂ · 预算回收</text>
+  <rect x="408" y="160" width="108" height="28" rx="7" fill="#f2ede4" stroke="#637384" stroke-width="1.2"/>
+  <text x="462" y="179" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#637384">暂停 A / C ✕</text>
+  <line x1="462" y1="190" x2="462" y2="212" stroke="#984919" stroke-width="2" marker-end="url(#arr-terra)"/>
+  <rect x="408" y="216" width="108" height="44" rx="8" fill="#ffffff" stroke="#984919" stroke-width="2"/>
+  <text x="462" y="236" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#984919">收回未用额度</text>
+  <text x="462" y="253" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#2b333b">集中投入 B</text>
+  <rect x="402" y="308" width="120" height="22" rx="6" fill="#ffffff" stroke="#ebc7a5" stroke-width="1"/>
+  <text x="462" y="323" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#984919">剪枝 · 预算聚焦</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="536" y1="215" x2="560" y2="215" stroke="#196858" stroke-width="2" marker-end="url(#arr-teal)"/>
+
+  <!-- Stage 3: Context Fork -->
+  <rect x="564" y="102" width="154" height="238" rx="14" fill="#e4f3ed" stroke="#a8d4c4" stroke-width="1.6"/>
+  <rect x="583" y="114" width="116" height="26" rx="8" fill="#196858"/>
+  <text x="641" y="132" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#ffffff">S₃ · 切点分叉</text>
+  <rect x="598" y="158" width="86" height="28" rx="7" fill="#ffefdf" stroke="#984919" stroke-width="1.8"/>
+  <text x="641" y="177" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#984919">B 复现切点</text>
+  <path d="M 624 186 L 604 218" fill="none" stroke="#196858" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <path d="M 658 186 L 678 218" fill="none" stroke="#196858" stroke-width="2" marker-end="url(#arr-teal)"/>
+  <rect x="576" y="222" width="60" height="54" rx="8" fill="#ffffff" stroke="#196858" stroke-width="1.8"/>
+  <text x="606" y="245" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#196858">B1</text>
+  <text x="606" y="264" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#637384">改法一</text>
+  <rect x="646" y="222" width="60" height="54" rx="8" fill="#ffffff" stroke="#196858" stroke-width="1.8"/>
+  <text x="676" y="245" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#196858">B2</text>
+  <text x="676" y="264" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#637384">改法二</text>
+  <rect x="576" y="308" width="130" height="22" rx="6" fill="#ffffff" stroke="#a8d4c4" stroke-width="1"/>
+  <text x="641" y="323" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#196858">Context Fork</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="720" y1="215" x2="744" y2="215" stroke="#2d4e73" stroke-width="2" marker-end="url(#arr-blue)"/>
+
+  <!-- Stage 4: Verify & Submit -->
+  <rect x="748" y="102" width="138" height="238" rx="14" fill="#ecf2fa" stroke="#bdcfe1" stroke-width="1.6"/>
+  <rect x="758" y="114" width="118" height="26" rx="8" fill="#2d4e73"/>
+  <text x="817" y="132" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#ffffff">S₄ · 交叉验收</text>
+  <rect x="768" y="168" width="98" height="44" rx="9" fill="#ffffff" stroke="#2d4e73" stroke-width="1.8"/>
+  <text x="817" y="188" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12.5" font-weight="700" fill="#2d4e73">B1 ⇄ B2</text>
+  <text x="817" y="205" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#637384">独立交叉验证</text>
+  <line x1="817" y1="214" x2="817" y2="238" stroke="#2d4e73" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <rect x="774" y="242" width="86" height="32" rx="16" fill="#196858"/>
+  <text x="817" y="263" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#ffffff">提交最终解</text>
+  <rect x="760" y="308" width="114" height="22" rx="6" fill="#ffffff" stroke="#bdcfe1" stroke-width="1"/>
+  <text x="817" y="323" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="11.5" fill="#2d4e73">收敛 · 外部验收</text>
+
+  <!-- Bottom takeaway strip -->
+  <rect x="34" y="362" width="852" height="52" rx="12" fill="#f2ede4" stroke="#e2d9cc" stroke-width="1.2"/>
+  <text x="460" y="385" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="700" fill="#2b333b">关键发问：这道题从头到尾究竟用了哪一种“预设架构”？</text>
+  <text x="460" y="405" text-anchor="middle" font-family="'PingFang SC', 'Hiragino Sans GB', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#637384">都不是——它是一串随证据动态演化的机制组合；预先打包写死五种方案，本质上是在替模型做策略决策</text>
+</svg>
